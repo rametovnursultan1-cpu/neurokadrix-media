@@ -1,0 +1,34 @@
+# Mistakes & fixes — read before every run, add new ones every run
+
+## Owner's rules (never break)
+- Higgsfield ONLY for voiceover. No Higgsfield image/video generation (12-04: ~29 credits were spent on character art before the owner said no).
+- Instagram = Russian, YouTube = English. Reels ≤ 60 s. Must be gripping, bright, never boring.
+- Nothing goes public without the owner's "да" in that day's chat.
+
+## Voice
+- Robotic TTS voices were rejected. Use the Grady preset (e2a2d2e6-9ed2-59cd-82af-feaa27f8a678, ElevenLabs). Trim silence, speed up 1.05–1.07 (reels) / 1.10 (long English).
+- Write numbers in words in TTS text ("двадцать один"), keep lines short, one line per scene → easy sync.
+- Higgsfield batch: max 8 jobs running at once; submit in groups.
+
+## Content
+- Explainers without a viewer task get ~200–400 views; interactive reels (count / choose 1-2-3 / find your level / name the colour) get 2000+. Every reel needs a task + "пиши цифру в комментариях".
+- Hook in first 2 s; something changes every 2–3 s; captions always on screen.
+- Check every fact with a web search; cite sources in YouTube descriptions.
+
+## Animation QA (always render a contact sheet and LOOK at it)
+- Elements overlapping (calendar over the big number, 96-person grid over captions) → schedule entrances after the previous element leaves; keep the 1600–1760 px band for captions.
+- Text clipped in stickers → size text with fit() and widen stickers.
+- Polygon shapes looked crude (brain) → use 90+ points; the paper fire looked like a volcano → use multi-tongue flames.
+- Title cards covering the face → move them up/smaller.
+- Countdown rings overlapping captions → lift them above 1500 px.
+
+## Long video (YouTube)
+- English TTS paced ~130 wpm → 1.1× speed; target 7–12 min total.
+- Whisper models can't be downloaded (HuggingFace blocked) → align captions by pauses with films/gur/align.py.
+- Upload limit 100 MB → 2-pass x264 ~920 kbps for 11–12 min.
+- Thumbnail and .srt can't be set via the API → send them to the owner; custom thumbnails need a phone-verified channel (youtube.com/verify).
+- Mux of a 12-min film takes ~25 min, render ~27 min: start the long video first on YouTube days.
+
+## Publishing
+- Both APIs need a public URL → push to branch media-YYYYMMDD, use raw.githubusercontent.com links.
+- Instagram publishes immediately (no scheduling) → use send_later at each slot.

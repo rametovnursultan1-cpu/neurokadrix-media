@@ -18,7 +18,8 @@ The owner is Нурсултан; talk to him in Russian, short and clear.
 ## Public video URLs (required by both APIs)
 Push finished files to a branch `media-YYYYMMDD` of this repo (orphan branch, only the video files), then use
 `https://raw.githubusercontent.com/rametovnursultan1-cpu/neurokadrix-media/media-YYYYMMDD/<file>`.
-Delete `media-*` branches older than 3 days (`git push origin --delete media-...`). Keep `main` code-only.
+Also put a `manifest.json` in that branch: `[{"file": "x.mp4", "folder": "instagram"|"youtube", "name": "YYYY-MM-DD Название.mp4"}]` (YouTube: also the thumbnail .jpg and .srt). The desktop-sync task copies these to the owner's laptop folders «Видео для Instagram» / «Видео для YouTube».
+Delete `media-*` branches older than 14 days (`git push origin --delete media-...`). Keep `main` code-only.
 
 ## Schedule (Asia/Almaty, UTC+5)
 - Daily: 3 reels → 12:00, 18:00, 21:00.
@@ -28,14 +29,17 @@ Delete `media-*` branches older than 3 days (`git push origin --delete media-...
 
 ## Daily procedure
 1. **Setup:** `sh studio/setup.sh` (installs lemo-opuscar into `$HOME/lemo-opuscar`, copies our films). Tools: `studio/scripts/build.sh`, `sheet.sh`, `vo.sh`.
-2. **Analyze:** pull last 14 days of Instagram stats. Compare views/reach/shares/comments per reel. Update `state/learnings.md` (what works / what doesn't, in a few lines) — keep it short, roll old notes into a summary.
-3. **Plan 3 reels:** pick topics from the mix (психология, саморазвитие, бизнес, головоломки), weighted by `state/learnings.md`. Don't repeat anything in `state/published.md`. Each reel: hook in the first 2 s, visual change every 2–3 s, viewer must DO something (count, choose, answer) and write a number/answer in comments.
-4. **Script + fact-check**, then voice lines via Higgsfield batch (one line per scene), `vo.sh` each into `films/<id>/vo/<n>.wav`.
-5. **Animate:** copy the closest template (`r1` habits/data, `r2` interactive test, `r3` choose-an-option business, `psy6` counting puzzle, `psy5` HUD puzzle) into a new film folder, rewrite scenes. Use `films/pop-common/pop.js` (stickers, wipes, confetti, captions). Vary palette and visual devices so reels don't look identical. Fonts: Montserrat + Russo (Cyrillic).
-6. **QA:** `sheet.sh` contact sheet at 10–18 time points, look at it, fix overlaps/clipped text/empty frames. Then `build.sh <film> <name> <key> synth`. Loudness must be about −14 LUFS.
-7. **YouTube days:** long video in the `gur` style ("Ask a Caveman" — Gur answers questions; or a new character/topic if stats say so). Use `films/gur` (film.js, align.py, mix.py, `img/` art already drawn). Pipeline: script.json/seq.json → TTS → `align.py` → render 1920×1080 → `mix.py` → mux → 2-pass encode under 100 MB → thumbnail (1280×720) + .srt. Chapters + sources in the description.
-8. **Send for approval:** `SendUserFile` the videos + covers, and a message with each caption and planned time. Ask: «Публикую по расписанию?»
-9. **After "yes":** push to `media-YYYYMMDD`, then schedule each publication with `send_later` at its time (message = exact execute_action params). After each publish, append to `state/published.md` (date, time, title, media id/URL, topic, format). Commit `state/` to `main`.
+2. **Learn:** read `state/mistakes.md` first and avoid every listed mistake. At the end of the run, add any new mistake/fix you hit today.
+   **Trends:** web-search this week's Instagram Reels trends (formats, hooks, topics, audio) in the Russian-speaking/Kazakh segment, log 3–5 in `state/trends.md`, and build at least one of today's reels on a current trend.
+   **Skills:** use the installed skills where they fit — reels-script, hook-writer, caption-writer, trend-jacking, instagram-seo, viral-reverse-engineering, youtube-long-form, youtube-publishing-and-metadata, ai-film-script-storyboard.
+3. **Analyze:** pull last 14 days of Instagram stats. Compare views/reach/shares/comments per reel. Update `state/learnings.md` (what works / what doesn't, in a few lines) — keep it short, roll old notes into a summary.
+4. **Plan 3 reels:** pick topics from the mix (психология, саморазвитие, бизнес, головоломки), weighted by `state/learnings.md`. Don't repeat anything in `state/published.md`. Each reel: hook in the first 2 s, visual change every 2–3 s, viewer must DO something (count, choose, answer) and write a number/answer in comments.
+5. **Script + fact-check**, then voice lines via Higgsfield batch (one line per scene), `vo.sh` each into `films/<id>/vo/<n>.wav`.
+6. **Animate:** copy the closest template (`r1` habits/data, `r2` interactive test, `r3` choose-an-option business, `psy6` counting puzzle, `psy5` HUD puzzle) into a new film folder, rewrite scenes. Use `films/pop-common/pop.js` (stickers, wipes, confetti, captions). Vary palette and visual devices so reels don't look identical. Fonts: Montserrat + Russo (Cyrillic).
+7. **QA:** `sheet.sh` contact sheet at 10–18 time points, look at it, fix overlaps/clipped text/empty frames. Then `build.sh <film> <name> <key> synth`. Loudness must be about −14 LUFS.
+8. **YouTube days:** long video in the `gur` style ("Ask a Caveman" — Gur answers questions; or a new character/topic if stats say so). Use `films/gur` (film.js, align.py, mix.py, `img/` art already drawn). Pipeline: script.json/seq.json → TTS → `align.py` → render 1920×1080 → `mix.py` → mux → 2-pass encode under 100 MB → thumbnail (1280×720) + .srt. Chapters + sources in the description.
+9. **Send for approval:** `SendUserFile` the videos + covers, and a message with each caption and planned time. Ask: «Публикую по расписанию?»
+10. **After "yes":** push to `media-YYYYMMDD`, then schedule each publication with `send_later` at its time (message = exact execute_action params). After each publish, append to `state/published.md` (date, time, title, media id/URL, topic, format). Commit `state/` to `main`.
 
 ## Caption style (Instagram, Russian)
 First line = hook question/provocation + emoji. 1–2 lines of value. CTA asking for a number/answer in comments 👇. 4–5 hashtags.

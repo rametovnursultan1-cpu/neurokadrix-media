@@ -23,7 +23,7 @@ Delete `media-*` branches older than 3 days (`git push origin --delete media-...
 ## Schedule (Asia/Almaty, UTC+5)
 - Daily: 3 reels → 12:00, 18:00, 21:00.
 - Mon / Wed / Fri: + 1 YouTube long video (publish ~19:00, or `private` + `publish_at`).
-- Run starts in the morning; previews must reach the owner before ~10:00.
+- Run starts in the morning; previews must reach the owner by ~11:00.
 - Before planning times, read `state/published.md`: rows marked `scheduled` already hold their slot. Never double-book a slot; put extra reels into the next free slots (next day if needed) and say so in the approval message.
 
 ## Daily procedure

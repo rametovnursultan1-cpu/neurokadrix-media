@@ -2,7 +2,7 @@
 
 ## Owner's rules (never break)
 - Higgsfield ONLY for voiceover. No Higgsfield image/video generation (12-04: ~29 credits were spent on character art before the owner said no).
-- Instagram = Russian, YouTube = English. Reels ≤ 60 s. Must be gripping, bright, never boring.
+- Instagram = Russian, YouTube = RUSSIAN (since 2026-12-05; English YouTube video 04.12 got only 4 views, channel audience ~80% Kazakhstan). Follow "YouTube (RU) v2" in PLAYBOOK.md. Reels <= 60 s. Must be gripping, bright, never boring.
 - Nothing goes public without the owner's "да" in that day's chat.
 
 ## Voice

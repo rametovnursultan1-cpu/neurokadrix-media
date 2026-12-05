@@ -2,3 +2,11 @@
 
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
+
+## 2026-12-05
+1. «5 stages of being…» — пять клипов от уверенности к панике (Later, 13.11). → использован: «5 стадий конца года».
+2. Итоги года / «I feel like I haven't done much this year» + year-end recap (Later 20.11; mean.ceo Dec 2026). → использован в «5 стадий конца года» (год загружен на 93%).
+3. Hidden-message reels — зритель пересматривает, чтобы найти скрытое (mean.ceo Dec 2026). → использован: «Найди всех снеговиков» (9-й спрятан в субтитрах).
+4. Festive edits — зимняя палитра, новогодние детали; аудио «Last Christmas» (Wham!) в Dear Santa-трендах. Аудио через API не добавить — можно вручную в приложении.
+5. RU-сегмент: форматы «ошибка → решение», «миф и реальность», хук-вопрос / неожиданная цифра (vc.ru). → «Задача для Гарварда» (ошибка большинства → верный ответ).
+Sources: later.com/blog/instagram-reels-trends, blog.mean.ceo/instagram-trends-december-2026, vc.ru/marketing/3051666

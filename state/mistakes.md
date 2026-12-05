@@ -32,3 +32,12 @@
 ## Publishing
 - Both APIs need a public URL → push to branch media-YYYYMMDD, use raw.githubusercontent.com links.
 - Instagram publishes immediately (no scheduling) → use send_later at each slot.
+
+## 2026-12-05
+- build.sh crashed at the mix step: music tier (numba for pluck.py) wasn't installed → setup.sh now runs `deps music`.
+- First timing of «Задача для Гарварда» came out at 62 s → compute DUR from voice lengths BEFORE animating; trim gaps (.25 s) and pause countdowns (3 s) to stay ≤ 60 s.
+- Hidden-object reel: the «СЧЁТ ПОШЁЛ!» sticker covered a hidden snowman → overlays must never sit on hiding spots; put them in empty sky.
+- Side stickers («ОБРАЗЕЦ», «УРОВЕНЬ») landed on the character's hat/arms; a chart badge hid the «+33%» label → check every sticker against the hero object/labels on the contact sheet.
+- Drew a crimson shield with three books — too close to a real university's coat of arms → never imitate real logos/crests; use generic icons (graduation cap).
+- CTA scene had ~4 s of empty middle before elements popped → first CTA element must appear within 1 s of the scene start.
+- WebFetch of Wikipedia needed a permission prompt (unattended run, no answer) → use other sources (publisher PDFs, university pages) for fact-checks.

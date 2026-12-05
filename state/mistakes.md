@@ -41,3 +41,4 @@
 - Drew a crimson shield with three books — too close to a real university's coat of arms → never imitate real logos/crests; use generic icons (graduation cap).
 - CTA scene had ~4 s of empty middle before elements popped → first CTA element must appear within 1 s of the scene start.
 - WebFetch of Wikipedia needed a permission prompt (unattended run, no answer) → use other sources (publisher PDFs, university pages) for fact-checks.
+- Branch `media-test` is still used by already-scheduled posts → never delete non-dated media branches until their posts are out; the 14-day cleanup applies only to `media-YYYYMMDD`.

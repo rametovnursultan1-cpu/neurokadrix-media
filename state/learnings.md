@@ -1,6 +1,14 @@
 # Learnings (update daily, keep short)
 
-## 2026-12-05 (14-day data, 9 reels)
+## 2026-12-06 (14-day data, 12 reels)
+- Counting puzzles are the engine: «Сколько треугольников?» 2646 views / **58 comments** in 1 day; «Сколько квадратов?» 2686 / 10. A single-number answer with a known trap («8? 12?») drives arguments in comments.
+- «5 уровней мышления» 2400 views, 20 shares, 13 saves — "pick your level 1–5" is the best share/save format → reuse the mechanic on new situations.
+- «Назови цвет» grew to 1559 views (still only 3 comments). «Эффект приманки» 1162 views but 0 comments — business "choose 1/2/3" needs a debatable answer, not a preference.
+- «Снеговики» 578 views / 5 comments in the first day — weaker than geometry puzzles (hidden-object needs sharp eyes on a phone).
+- Explainers without a task still 217–453.
+- Today: advent-calendar rectangles (count, answer 30), «Переделай» levels 1–5, phone-trading riddle (answer 20 000, debatable).
+
+## 2026-12-05 (summary)
 - Top still interactive: «Сколько квадратов?» 2672 views (9 comments), «5 уровней мышления» 2365 (20 shares, 12 saves, 12 comments — best share/save rate).
 - «Назови цвет» (Струп-тест) 821 views but only 2 comments: a test with no single number to write gets fewer comments → ask for ONE concrete number/answer.
 - «21 день — ложь» (myth + question at the end) 217 views: the task came only in the last seconds → the viewer task must be set in the first 3 s.

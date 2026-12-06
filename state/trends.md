@@ -10,3 +10,11 @@ Trending audio can't be attached via the API — if a trend depends on audio, te
 4. Festive edits — зимняя палитра, новогодние детали; аудио «Last Christmas» (Wham!) в Dear Santa-трендах. Аудио через API не добавить — можно вручную в приложении.
 5. RU-сегмент: форматы «ошибка → решение», «миф и реальность», хук-вопрос / неожиданная цифра (vc.ru). → «Задача для Гарварда» (ошибка большинства → верный ответ).
 Sources: later.com/blog/instagram-reels-trends, blog.mean.ceo/instagram-trends-december-2026, vc.ru/marketing/3051666
+
+## 2026-12-06
+1. «Comment "December" to manifest» (Lana Del Rey – Cinnamon Girl), peak 1.1M — CTA «напиши слово/число в комментах» усиливает охват (SocialPilot, 2–10.12). → у всех трёх рилсов CTA «пиши число».
+2. Festive/Christmas-tree visuals (Christmas Tree Filming Hack — огни в темноте), «Deck The Halls (Jazz)» в пике. → «Адвент-календарь: сколько прямоугольников?» (ночь, гирлянда, снег). Аудио можно добавить вручную.
+3. «Give Me a Sign» — вопрос на экране → ответ-раскрытие (SocialPilot). → структура «задача → таймер → разбор» во всех трёх.
+4. «Christmas list / idk what to get you» и «I feel like I haven't done much this year» (Later, 20.11–04.12) — итоги года ещё в тренде.
+5. «Get up, diva» — камбэк после неудачи (Later 20.11). → «Начальник сказал: переделай» (реакция на критику, уровни 1–5).
+Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends

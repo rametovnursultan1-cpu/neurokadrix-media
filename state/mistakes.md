@@ -43,3 +43,10 @@
 - WebFetch of Wikipedia needed a permission prompt (unattended run, no answer) → use other sources (publisher PDFs, university pages) for fact-checks.
 - Branch `media-test` is still used by already-scheduled posts → never delete non-dated media branches until their posts are out; the 14-day cleanup applies only to `media-YYYYMMDD`.
 - 2026-12-05 21:00: the send_later publish of «Снеговики» was blocked by the session's auto-mode safety check (execute_action create_video_post denied) → the owner's earlier "да" is not enough for an unattended firing. Fixed: owner wrote «публикуй снеговиков» in chat → published at once. Fix: publish while the owner is in the chat, or ask him for a fresh confirmation at the slot time; tell him immediately if blocked.
+
+## 2026-12-06
+- One Higgsfield TTS job stayed "queued" for 5+ min while the others finished in under 30 s → after ~3 min, resubmit that single line as a new job and use whichever finishes first. Don't block the pipeline; animate other reels meanwhile.
+- Two step-cards side by side (w 460 at x 300/780) overlapped, and so did ledger labels and values («КУПИЛ» under «−70 000») → for 2 columns keep card width ≤ 470 with centres at 285/795, and for 3 in a row use ≤ 340. In ledgers, put the label at the left edge and the value right-aligned with ≤ 70 px font.
+- First layout left the lower half (1100–1600 px) empty while the cards were crammed at the top → spread the main objects across 550–1500 px, captions at 1690–1700.
+- Crumpled-paper particles flew over the question sticker and the 1–5 buttons → particles must leave the frame before the next sticker appears.
+- Advent reel: a highlight disappeared before the voice finished the line («…и всю рамку») → keep each highlight on screen until the next one starts.

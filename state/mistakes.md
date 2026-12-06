@@ -50,3 +50,4 @@
 - First layout left the lower half (1100–1600 px) empty while the cards were crammed at the top → spread the main objects across 550–1500 px, captions at 1690–1700.
 - Crumpled-paper particles flew over the question sticker and the 1–5 buttons → particles must leave the frame before the next sticker appears.
 - Advent reel: a highlight disappeared before the voice finished the line («…и всю рамку») → keep each highlight on screen until the next one starts.
+- 2026-12-06: both send_later publishes again needed the owner live; «5 стадий» slipped from 12:00 to 18:05 and went out together with «Задача» (two reels at once split reach). Fix for next runs: schedule send_later as a REMINDER that pings the owner at the slot and publishes only after his reply in chat; never pre-schedule direct publishes.

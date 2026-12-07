@@ -80,3 +80,15 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 - Photoreal live-action look (real people, not animation); English for any on-screen text; care for cutting, realism, light, character, details, extras/background.
 - Do not generate anything before the contest starts. On start: adapt the beat that carries the secret assignment, then follow empty_chair.md.
 - Budget: awaiting owner's choice (800 cap / ~970 for 720p / ~1870 for 1080p). Balance 2026-12-08: 1258.9.
+
+### 1080p cost check (2026-12-08, estimate_video_cost, 6 s, 16:9)
+- Kling 4.0 1080p image-to-video: 22.5 cr (3.75/s) — start/end frame, up to 10 refs, elements, HDR, video-edit.
+- MAGI-2 1080p: 15 cr (2.5/s) — first/last frame, refs, native audio, slower.
+- Seedance 2.5: 1080p 96 cr (16/s), 720p 42, draft 18. Cinema Studio Video 3.0 1080p: 78 cr.
+→ Plan: 1080p with Kling 4.0 (main) — ~77 s × 3.75 × 2 takes ≈ 580 + images 60 + audio 30 ≈ 670 credits (fits 800). First in the window: test the same hard shot (Arthur close-up laugh) on Kling 4.0, MAGI-2 and a Seedance draft; pick the most realistic model, then generate all shots on it. If the official rules restrict the Contest Project to certain models, use the best allowed one.
+
+### Compliance checklist to verify on the official RUN:TIME rules at start (before any generation)
+- [ ] length 45–90 s (ours ~75 s incl. title)  - [ ] horizontal 16:9 (letterbox inside 16:9 OK)  - [ ] all generations in the Contest Project, inside the 48 h
+- [ ] allowed models / any resolution or file requirements  - [ ] watermark / packshot requirement  - [ ] all audio AI-generated and uploaded to the project
+- [ ] no real people's likeness, no protected IP, no logos  - [ ] minors depicted only as fictional AI characters, nothing inappropriate
+- [ ] public X post: title + «Made in @higgsfield» (+ any required hashtag)  - [ ] submit link on the contest page; solo entry

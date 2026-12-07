@@ -92,3 +92,5 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 - [ ] allowed models / any resolution or file requirements  - [ ] watermark / packshot requirement  - [ ] all audio AI-generated and uploaded to the project
 - [ ] no real people's likeness, no protected IP, no logos  - [ ] minors depicted only as fictional AI characters, nothing inappropriate
 - [ ] public X post: title + «Made in @higgsfield» (+ any required hashtag)  - [ ] submit link on the contest page; solo entry
+
+### OWNER APPROVAL (2026-12-08): «давай с 1080р, даю полный доступ» — 1080p plan approved (Kling 4.0 main, ~670 credits, cap 800). The watcher session may start generating immediately after the contest opens, without asking again (except if the cost would exceed 800 or the rules force a pricier model — then ask).

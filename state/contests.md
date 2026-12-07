@@ -55,7 +55,7 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 - Wordless or near-wordless storytelling that works in any language; sound (AI score + designed effects) carries emotion.
 - A recurring object/action that escalates (the sheep on the roof keeps coming back) → rhythm + payoff.
 - Craft: consistent geography and camera path, consistent light; fix bad frames surgically instead of accepting artefacts; 3–5 generations per usable clip are normal.
-- Originality: a fresh setting from the author's own culture (Argentine gaucho, Japanese plant, Korean fable) — authenticity reads as originality. For us: a Kazakh/steppe/Almaty setting is a real advantage.
+- Originality: winners took a fresh, specific world (gaucho farm, nuclear plant, folded-paper world) and a very specific character.
 
 ### Technical facts (Higgsfield, checked 2026-12-08)
 - Seedance 2.5 (default video model): 4–30 s per clip; modes t2v / omni_reference (start_image, end_image, up to 30 image refs, video & audio refs) / video_edit (regenerate part of a clip) / video_extension; native audio on/off; 480p draft → finalize later.
@@ -65,8 +65,13 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 - Camera: dolly-in for intimacy (not zoom), slow constant speed with a gentle settle at the end; one move per shot; lock lens/body/movement wording across shots.
 
 ### Updated plan for RUN:TIME (45–90 s)
-- Story: one character (+ at most one partner/animal/object), one location (max two), wordless, one recurring object/action that escalates and pays off in the last image. Prefer a setting from Kazakhstan / the steppe for originality.
+- Story: one character (+ at most one partner/animal/object), one location (max two), wordless, one recurring object/action that escalates and pays off in the last image.
 - Pre-production first: hero sheet + location sheet + prop sheet (images), named @char_ / @loc_ / @prop_ tags.
 - 10–12 shots × 5–6 s (= 60–70 s). Draft each at 480p (15 cr), pick the best, final at 720p (35 cr); use video_edit to fix only broken frames.
 - Budget ≈ images 60 + drafts 12×2×15 = 360 + finals 12×35 = 420 → ~800 (tight: cut drafts to 1–2 per shot as needed, never exceed 800 without asking the owner).
 - Sound: AI score + designed SFX; a 1-s silence before the final image; no dialogue or 1 line.
+
+### OWNER DECISIONS (2026-12-08) — override everything above
+- NOT about Kazakhstan, NOT a historical theme.
+- The story belongs to the MAIN HERO: a personal arc — who he is at the start, what he wants/fears, what he loses or risks, how he changes by the last image. The assignment is the frame; the hero's inner change is the heart. Universal, contemporary or timeless setting.
+- Ignore the "Seed ideas" above that use a steppe/Kazakh setting; write 3 new loglines around a hero's personal transformation.

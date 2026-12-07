@@ -72,3 +72,10 @@ Start frames (cinematic_studio_2_5): 1 dfaa6018 · 2 1af664ea · 3 1bb0af15 · 4
 Videos (cinematic_studio_video_4_0, 720p, omni_reference): 1 bb715e7c · 5 7b84193b · 2 4b0b5f5c · 3 bb0d1a6b · 4 783a5042 · 6 573b888f · 7 4693d382 · 8 b49dd9f7 · 9 de8e8f23 · 10 ef204642
 Music (elevenlabs_music_v2_5, 80 s): m1 1413fcf1, m2 b08aadd4
 Note: CS 4.0 generate_audio=true costs the SAME — use it (AI ambience/laugh). Shots 1–10 were made silent → AI ambience beds via cheap t2v clips.
+
+## Edit (2026-12-08)
+- Retakes: 1 92061416, 2 0573e0b3, 5 dde26ea1, 8 466a53c2. Ambience beds (AI, t2v 480p audio): va1 7bd00754 autumn, va2 7511ec3c rain, va3 caf5ce7e snow.
+- Owner rule: chess pieces must never jump/slide; glitches appear when a hand occludes the board → trim to clean ranges (see build_edit.py SHOTS) and QC 3–6 fps board crops.
+- Build: `python3 build_edit.py <clips_dir> <wm.png>` → edit.json + amb.wav; then `contest_edit.py edit.json film.mp4` (lanczos 720p→1080p + unsharp, cine grade, watermark overlay, title + credits PNG via credits.py).
+- Credits (owner): DIRECTED BY RAMETOV NURSULTAN; tools; AI-only disclaimer. Watermark: owner-provided RUN:TIME 16:9 PNG (top-right).
+- Credits spent ≈ 840 of 950 approved (800 + 150 for retakes).

@@ -19,12 +19,13 @@ E = json.load(open(sys.argv[1])); OUT = sys.argv[2]; base = os.path.dirname(os.p
 W, H = E.get('size', [1920, 1080]); FPS = E.get('fps', 24)
 GR = {'cine': 'eq=contrast=1.06:saturation=0.92,curves=preset=medium_contrast,colorbalance=rs=.03:bs=-.03:rh=-.02:bh=.04',
       'warm': 'eq=contrast=1.05:saturation=1.05,colorbalance=rs=.06:bs=-.05', 'cold': 'eq=contrast=1.05:saturation=.9,colorbalance=rs=-.04:bs=.06', 'none': 'null'}[E.get('grade', 'cine')]
+SH = ',unsharp=5:5:0.5:5:5:0.0' if E.get('sharpen') else ''
 p = lambda f: f if os.path.isabs(f) else os.path.join(base, f)
 args = [FF, '-y', '-loglevel', 'error']; fc = []; prev = None; tl = 0.0
 for i, s in enumerate(E['shots']):
     args += ['-i', p(s['file'])]
     d = (s['out'] - s['in']) / s.get('speed', 1.0)
-    fc.append(f"[{i}:v]trim={s['in']}:{s['out']},setpts=(PTS-STARTPTS)/{s.get('speed', 1.0)},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},format=yuv420p,setsar=1[v{i}]")
+    fc.append(f"[{i}:v]trim={s['in']}:{s['out']},setpts=(PTS-STARTPTS)/{s.get('speed', 1.0)},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS}{SH},format=yuv420p,setsar=1,settb=AVTB[v{i}]")
     if prev is None: prev, tl = f'v{i}', d
     else:
         x = s.get('xfade', 0.0)
@@ -32,7 +33,7 @@ for i, s in enumerate(E['shots']):
         else: fc.append(f"[{prev}][v{i}]concat=n=2:v=1:a=0[c{i}]"); tl += d
         prev = f'c{i}'
 eb = E.get('end_black', 1.0)
-fc.append(f"[{prev}]tpad=stop_mode=add:stop_duration={eb}:color=black,{GR}[g]"); tl += eb; prev = 'g'
+fc.append(f"[{prev}]settb=AVTB,tpad=stop_mode=add:stop_duration={eb}:color=black,{GR}[g]"); tl += eb; prev = 'g'
 if E.get('letterbox'):
     bh = int((H - W / E['letterbox']) / 2); fc.append(f"[{prev}]drawbox=x=0:y=0:w={W}:h={bh}:color=black:t=fill,drawbox=x=0:y={H - bh}:w={W}:h={bh}:color=black:t=fill[lb]"); prev = 'lb'
 font = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -41,6 +42,11 @@ for lf in [os.path.expanduser('~/lemo-opuscar/films/psy-common/fonts/Montserrat.
 from PIL import Image, ImageDraw, ImageFont
 n = len(E['shots']); cardIn = []
 for j, c in enumerate(E.get('cards', [])):
+    if c.get('image'):
+        fn = p(c['image']); args += ['-loop', '1', '-t', str(c['dur']), '-i', fn]; k = n; n += 1
+        fc.append(f"[{k}:v]format=rgba,scale={W}:{H},fade=t=in:st=0:d=0.6:alpha=1,fade=t=out:st={c['dur'] - 0.6}:d=0.6:alpha=1,setpts=PTS+{c['at']}/TB[ci{j}]")
+        fc.append(f"[{prev}][ci{j}]overlay=eof_action=pass:enable='between(t,{c['at']},{c['at'] + c['dur']})'[t{j}]"); prev = f't{j}'
+        continue
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(font, c.get('size', 54))
     try: f.set_variation_by_axes([800])
     except Exception: pass
@@ -51,6 +57,12 @@ for j, c in enumerate(E.get('cards', [])):
     args += ['-loop', '1', '-t', str(c['dur']), '-i', fn]; k = n; n += 1
     fc.append(f"[{k}:v]format=rgba,fade=t=in:st=0:d=0.5:alpha=1,fade=t=out:st={c['dur'] - 0.5}:d=0.5:alpha=1,setpts=PTS+{c['at']}/TB[ci{j}]")
     fc.append(f"[{prev}][ci{j}]overlay=eof_action=pass:enable='between(t,{c['at']},{c['at'] + c['dur']})'[t{j}]"); prev = f't{j}'
+wm = E.get('watermark')
+if wm:
+    args += ['-loop', '1', '-t', f'{tl:.3f}', '-i', p(wm['file'])]; k = n; n += 1
+    ww = wm.get('w', W)
+    fc.append(f"[{k}:v]format=rgba,scale={ww}:-1,colorchannelmixer=aa={wm.get('opacity', 1.0)}[wmk]")
+    fc.append(f"[{prev}][wmk]overlay=x={wm.get('x', 0)}:y={wm.get('y', 0)}:eof_action=repeat[wmo]"); prev = 'wmo'
 aud = []
 def addA(f, at, gdb, extra=''):
     global n

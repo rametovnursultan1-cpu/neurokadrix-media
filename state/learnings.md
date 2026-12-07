@@ -1,5 +1,12 @@
 # Learnings (update daily, keep short)
 
+## 2026-12-07 (14-day data, 15 reels)
+- Counting puzzles keep winning: «Сколько треугольников?» 3000 views / **72 comments**; «Адвент-календарь (30)» 1761 / 25 comments in 1 day; «Сколько квадратов?» 2714 / 10. A single-number answer with a named trap («8? 18?») = the comment engine.
+- «Задача для Гарварда» flopped: 164 views / 0 comments — it went out at the same minute as «5 стадий» (959 views, 0 comments). Two reels at once split reach; a "pick your stage" without a number got no comments.
+- «Снеговики» grew to 1072 / 13 comments; «Эффект приманки» 1300 / 0 comments (no debatable answer); «Назови цвет» 1568.
+- Explainers still 219–456. The owner's own horror AI-film post did 7569 views / 15 saves — story/visual spectacle also travels.
+- Today: gift-stack puzzle (14), memory test (which item vanished — one-word answer), discount trap (60%, not 70%).
+
 ## 2026-12-06 (14-day data, 12 reels)
 - Counting puzzles are the engine: «Сколько треугольников?» 2646 views / **58 comments** in 1 day; «Сколько квадратов?» 2686 / 10. A single-number answer with a known trap («8? 12?») drives arguments in comments.
 - «5 уровней мышления» 2400 views, 20 shares, 13 saves — "pick your level 1–5" is the best share/save format → reuse the mechanic on new situations.

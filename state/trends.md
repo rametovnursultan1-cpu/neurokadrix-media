@@ -18,3 +18,11 @@ Sources: later.com/blog/instagram-reels-trends, blog.mean.ceo/instagram-trends-d
 4. «Christmas list / idk what to get you» и «I feel like I haven't done much this year» (Later, 20.11–04.12) — итоги года ещё в тренде.
 5. «Get up, diva» — камбэк после неудачи (Later 20.11). → «Начальник сказал: переделай» (реакция на критику, уровни 1–5).
 Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends
+
+## 2026-12-07
+1. Christmas Tree Filming Hack (огни ёлки в темноте, «The Polar Express» audio) — свежий шаблон недели (SocialPilot, 2–10.12). → праздничная тёмная палитра с гирляндой в «Сколько подарков?».
+2. «Christmas list / Dear Santa» — список подарков, вишлист (Later, 20.11–04.12). → «Сколько подарков в куче?» (головоломка на подарках, ответ 14).
+3. «Give Me a Sign» / «This Right Here? 10/10» — вопрос → раскрытие на экране (SocialPilot). → «Тест на память: какой предмет пропал?» (вопрос → перемешивание → раскрытие).
+4. «Comment "December" to manifest» — CTA одним словом/числом в комментах (SocialPilot). → во всех трёх CTA: одно слово или число.
+5. Новогодние распродажи + формат «ошибка → решение» (vc.ru) → «Скидка 50% + 20% = ?» (ответ 60%).
+Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends, vc.ru/marketing/3051666

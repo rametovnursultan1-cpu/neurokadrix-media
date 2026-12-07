@@ -51,3 +51,10 @@
 - Crumpled-paper particles flew over the question sticker and the 1–5 buttons → particles must leave the frame before the next sticker appears.
 - Advent reel: a highlight disappeared before the voice finished the line («…и всю рамку») → keep each highlight on screen until the next one starts.
 - 2026-12-06: both send_later publishes again needed the owner live; «5 стадий» slipped from 12:00 to 18:05 and went out together with «Задача» (two reels at once split reach). Fix for next runs: schedule send_later as a REMINDER that pings the owner at the slot and publishes only after his reply in chat; never pre-schedule direct publishes.
+
+## 2026-12-07
+- Higgsfield: a second batch of 8 TTS jobs sent while the first was still running → 1 job rejected («max 8 concurrent»). Fix: wait for a batch (jobs_wait) before sending the next; resubmit rejected lines.
+- Long-video mix (pyrmix.py) was OOM-killed (exit 137) while the 1080p render ran in parallel (7 GB RAM) → run the mix only after video.mjs finishes.
+- First YouTube encode was 100.6 MB (limit 100) → for ~7 min use 2-pass x264 at 1550 kbps (got 97 MB).
+- Contact sheet of the long video: chapter cards overlapped line titles at chapter starts → titles shift down while a chapter card is on screen; a tiny Gur and a big Gur were on screen together → one Gur per shot; compass label «В» hid behind Gur; rope pullers floated in the sky → put people on the ground/platform. Always check 40+ points on hsheet.sh (new script for 16:9 sheets).
+- Reels: lower half empty in the first drafts (memo grid, gift stack too small) → scale the hero object to fill 550–1500 px.

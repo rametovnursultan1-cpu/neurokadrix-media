@@ -1,9 +1,47 @@
-[{"file": "gifts.mp4", "folder": "instagram", "name": "2026-12-07 Сколько подарков.mp4"},
- {"file": "memo.mp4", "folder": "instagram", "name": "2026-12-08 Тест на память.mp4"},
- {"file": "sale.mp4", "folder": "instagram", "name": "2026-12-08 Скидка 50 плюс 20.mp4"},
- {"file": "pyramids.mp4", "folder": "youtube", "name": "2026-12-07 Как построили пирамиды.mp4"},
- {"file": "thumb_A.jpg", "folder": "youtube", "name": "2026-12-07 Пирамиды обложка A.jpg"},
- {"file": "thumb_B.jpg", "folder": "youtube", "name": "2026-12-07 Пирамиды обложка B.jpg"},
- {"file": "thumb_C.jpg", "folder": "youtube", "name": "2026-12-07 Пирамиды обложка C.jpg"},
- {"file": "pyramids_ru.srt", "folder": "youtube", "name": "2026-12-07 Пирамиды ru.srt"},
- {"file": "description_ru.txt", "folder": "youtube", "name": "2026-12-07 Пирамиды описание.txt"}]
+[
+ {
+  "file": "gifts.mp4",
+  "folder": "instagram",
+  "name": "2026-12-07 Сколько подарков.mp4"
+ },
+ {
+  "file": "pyramids.mp4",
+  "folder": "youtube",
+  "name": "2026-12-07 Как построили пирамиды.mp4"
+ },
+ {
+  "file": "thumb_A.jpg",
+  "folder": "youtube",
+  "name": "2026-12-07 Пирамиды обложка A.jpg"
+ },
+ {
+  "file": "thumb_B.jpg",
+  "folder": "youtube",
+  "name": "2026-12-07 Пирамиды обложка B.jpg"
+ },
+ {
+  "file": "thumb_C.jpg",
+  "folder": "youtube",
+  "name": "2026-12-07 Пирамиды обложка C.jpg"
+ },
+ {
+  "file": "pyramids_ru.srt",
+  "folder": "youtube",
+  "name": "2026-12-07 Пирамиды ru.srt"
+ },
+ {
+  "file": "description_ru.txt",
+  "folder": "youtube",
+  "name": "2026-12-07 Пирамиды описание.txt"
+ },
+ {
+  "file": "disc.mp4",
+  "folder": "instagram",
+  "name": "2026-12-08 Мотивация или дисциплина.mp4"
+ },
+ {
+  "file": "money.mp4",
+  "folder": "instagram",
+  "name": "2026-12-08 Тратить или копить.mp4"
+ }
+]

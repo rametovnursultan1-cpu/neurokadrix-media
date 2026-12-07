@@ -3,10 +3,10 @@ import { W, H, TAU, clamp, lerp, seg, eo, eio, hash, init, ctx, C, POSE, mix, fi
 init(document.getElementById('c').getContext('2d'));
 const S = { s1: 0, s2: 4.4, s3: 11.0, s4: 18.0, s5: 24.0 }, DUR = 30.5;
 const SP = C.red, SV = C.mint, SPC = '#FFC9CF', GOLD = C.gold;
-// FV of 30 000 ₸/month for 10 years at 10%/year (monthly compounding) = 6 145 250 ₸; contributions 3 600 000 ₸
-const r = .1 / 12, FV = m => 30000 * (Math.pow(1 + r, m) - 1) / r;
-const fmt = v => Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₸';
-function coin(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s * Math.max(.15, Math.abs(Math.cos(rot))), s); ctx.shadowColor = GOLD; ctx.shadowBlur = 18; ctx.fillStyle = GOLD; ctx.beginPath(); ctx.arc(0, 0, 26, 0, TAU); ctx.fill(); ctx.shadowBlur = 0; ctx.strokeStyle = '#B8860B'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(0, 0, 18, 0, TAU); ctx.stroke(); ctx.fillStyle = '#B8860B'; ctx.font = '900 24px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('₸', 0, 1); ctx.restore(); }
+// FV of $200/month for 10 years at 10%/year (monthly compounding) ≈ $40,969; contributions $24,000; salary $2,000
+const r = .1 / 12, FV = m => 200 * (Math.pow(1 + r, m) - 1) / r;
+const fmt = v => '$' + Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+function coin(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s * Math.max(.15, Math.abs(Math.cos(rot))), s); ctx.shadowColor = GOLD; ctx.shadowBlur = 18; ctx.fillStyle = GOLD; ctx.beginPath(); ctx.arc(0, 0, 26, 0, TAU); ctx.fill(); ctx.shadowBlur = 0; ctx.strokeStyle = '#B8860B'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(0, 0, 18, 0, TAU); ctx.stroke(); ctx.fillStyle = '#B8860B'; ctx.font = '900 24px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('$', 0, 1); ctx.restore(); }
 function ground(t, y = 1640) { const g = ctx.createLinearGradient(0, y, 0, H); g.addColorStop(0, '#22263A'); g.addColorStop(1, '#0E1018'); ctx.fillStyle = g; ctx.fillRect(-60, y, W + 120, H - y + 60); ctx.fillStyle = 'rgba(255,255,255,.07)'; ctx.fillRect(-60, y, W + 120, 5); }
 function divider(k = 1) { ctx.save(); ctx.globalAlpha = .35 * k; ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.setLineDash([16, 14]); ctx.beginPath(); ctx.moveTo(540, 380); ctx.lineTo(540, 1700); ctx.stroke(); ctx.restore(); }
 function coinRain(t, t0, x0, x1, n = 24, yEnd = 1300) { for (let i = 0; i < n; i++) { const u = (t - t0 - hash(i) * .8) / 1.1; if (u < 0 || u > 1) continue; coin(lerp(x0, x1, hash(i * 3)), lerp(250, yEnd, eio(u)), .8, t * 8 + i); } }
@@ -23,7 +23,7 @@ function s1(t) {
   nightSky(t, '#0B0F1E', '#161C30'); city(t, 1640, t * 15, .9); ground(t); spotlight(300, 0, 1500, 260, .16); spotlight(780, 0, 1500, 260, .16);
   coinRain(t, .6, 200, 400); coinRain(t, .6, 680, 880);
   const sp = figure(300, 1660, 165, POSE.stand(t), { col: SPC, glow: SP }), sv = figure(780, 1660, 165, POSE.stand(t + 1), { dir: -1, glow: SV });
-  const val = fmt(lerp(0, 300000, eo(seg(t, .8, 2.2))));
+  const val = fmt(lerp(0, 2000, eo(seg(t, .8, 2.2))));
   tag(sp.head[0], sp.head[1] - 120, 'SPENDER', SP, eo(seg(t, .3, .6)), val); tag(sv.head[0], sv.head[1] - 120, 'SAVER', SV, eo(seg(t, .5, .8)), val);
   chip(540, 300, 'PAYDAY', fade(t, .1, S.s2, .25), GOLD, 44);
   caption('SAME SALARY.', 560, fade(t, 2.3, S.s2, .25));
@@ -32,15 +32,15 @@ function s1(t) {
 function s2(t) {
   const a = S.s2; nightSky(t, '#0B0F1E', '#161C30'); city(t, 1640, 60 + t * 15, .9); ground(t); divider();
   // spender: items pop one by one, balance falls to 0
-  const buys = [['coffee', 2000, .4], ['shoe', 60000, 1.4], ['bag', 38000, 2.4], ['phone', 200000, 3.4]];
-  let bal = 300000; buys.forEach(([k, p, dt], i) => { const kk = eo(seg(t, a + dt, a + dt + .3)) * (1 - seg(t, a + dt + .75, a + dt + .95)); if (t > a + dt) bal -= p * eo(seg(t, a + dt, a + dt + .5)); item(270, 640, k, kk * 1.3); if (kk > .5) { ctx.save(); ctx.font = '900 44px Montserrat'; ctx.textAlign = 'center'; ctx.fillStyle = SP; ctx.shadowColor = SP; ctx.shadowBlur = 16; ctx.fillText('−' + fmt(p), 270, 760); ctx.restore(); } });
+  const buys = [['coffee', 5, .4], ['shoe', 195, 1.4], ['bag', 300, 2.4], ['phone', 1500, 3.4]];
+  let bal = 2000; buys.forEach(([k, p, dt], i) => { const kk = eo(seg(t, a + dt, a + dt + .3)) * (1 - seg(t, a + dt + .75, a + dt + .95)); if (t > a + dt) bal -= p * eo(seg(t, a + dt, a + dt + .5)); item(270, 640, k, kk * 1.3); if (kk > .5) { ctx.save(); ctx.font = '900 44px Montserrat'; ctx.textAlign = 'center'; ctx.fillStyle = SP; ctx.shadowColor = SP; ctx.shadowBlur = 16; ctx.fillText('−' + fmt(p), 270, 760); ctx.restore(); } });
   const happy = Math.sin(t * 6) > 0; const sp = figure(270, 1660, 160, t < a + 4.6 ? POSE.cheer(t) : POSE.sad(t), { col: SPC, glow: SP });
   tag(270, sp.head[1] - 170, 'SPENDER', SP, 1, fmt(Math.max(0, bal)));
   // saver: coins into jar, then a fraction stays
   const put = seg(t, a + .8, a + 3.2); for (let i = 0; i < 6; i++) { const u = clamp((t - a - .8 - i * .35) / .5); if (u <= 0 || u >= 1) continue; coin(lerp(760, 920, u), lerp(1300, 1460, u) - Math.sin(u * Math.PI) * 120, .7, t * 9); }
   jar(920, 1560, put * .3);
   const sv = figure(720, 1660, 160, put > 0 && put < 1 ? POSE.give(Math.abs(Math.sin(t * 5))) : POSE.stand(t), { glow: SV });
-  tag(720, sv.head[1] - 170, 'SAVER', SV, 1, fmt(300000 - 30000 * eo(put)));
+  tag(720, sv.head[1] - 170, 'SAVER', SV, 1, fmt(2000 - 200 * eo(put)));
   chip(880, 1340, '10% → INVEST', fade(t, a + .8, S.s3, .25), SV, 30);
   chip(540, 300, 'MONTH 1', fade(t, a, S.s3, .25), '#fff', 40);
 }
@@ -52,12 +52,12 @@ function s3(t) {
   // chart on the saver side
   ctx.save(); ctx.translate(600, 990); ctx.strokeStyle = 'rgba(255,255,255,.2)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(420, 0); ctx.moveTo(0, 0); ctx.lineTo(0, -520); ctx.stroke();
   ctx.strokeStyle = SV; ctx.lineWidth = 9; ctx.shadowColor = SV; ctx.shadowBlur = 24; ctx.beginPath(); for (let m = 0; m <= months; m++) { const x = m / 120 * 420, y = -FV(m) / FV(120) * 500; m ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke();
-  ctx.strokeStyle = 'rgba(255,255,255,.45)'; ctx.lineWidth = 4; ctx.shadowBlur = 0; ctx.setLineDash([12, 10]); ctx.beginPath(); for (let m = 0; m <= months; m++) { const x = m / 120 * 420, y = -30000 * m / FV(120) * 500; m ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); ctx.restore();
+  ctx.strokeStyle = 'rgba(255,255,255,.45)'; ctx.lineWidth = 4; ctx.shadowBlur = 0; ctx.setLineDash([12, 10]); ctx.beginPath(); for (let m = 0; m <= months; m++) { const x = m / 120 * 420, y = -200 * m / FV(120) * 500; m ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); ctx.restore();
   const sv = figure(760, 1660, 150, POSE.walk(t * 7), { glow: SV }); tag(sv.head[0], sv.head[1] - 150, 'SAVER', SV, 1, fmt(FV(months)));
   // spender: each "month" coins come and go
   const ph = ((t - a) * 2.2) % 1; for (let i = 0; i < 5; i++) { const uu = clamp(ph * 2 - i * .1); if (uu > 0 && uu < 1) coin(260 + (i - 2) * 40, lerp(500, 1250, uu), .7, t * 9); }
   for (let i = 0; i < 4; i++) { const uu = clamp(ph * 2 - 1 - i * .1); if (uu > 0 && uu < 1) item(260 + (i - 1.5) * 90, lerp(1250, 620, uu), ['coffee', 'shoe', 'phone', 'bag'][i], .7); }
-  const sp = figure(270, 1660, 150, Math.floor((t - a) * 2.2) % 2 ? POSE.cheer(t) : POSE.stand(t), { col: SPC, glow: SP }); tag(sp.head[0], sp.head[1] - 150, 'SPENDER', SP, 1, fmt(ph < .5 ? 300000 * (ph * 2) : 300000 * (2 - ph * 2)));
+  const sp = figure(270, 1660, 150, Math.floor((t - a) * 2.2) % 2 ? POSE.cheer(t) : POSE.stand(t), { col: SPC, glow: SP }); tag(sp.head[0], sp.head[1] - 150, 'SPENDER', SP, 1, fmt(ph < .5 ? 2000 * (ph * 2) : 2000 * (2 - ph * 2)));
   caption('10 YEARS.', 520, fade(t, a + .2, a + 2.4, .25));
 }
 // S4 — result
@@ -66,10 +66,10 @@ function s4(t) {
   const a = S.s4; nightSky(t, '#0A0D18', '#141A2C'); ground(t); spotlight(760, 0, 1500, 300, .3, '200,255,230');
   const hgt = 620 * eo(seg(t, a + .3, a + 2.2)); stack(760, 1500, hgt, t);
   const sv = figure(760, 1500 - hgt, 120, t > a + 2.2 ? POSE.cheer(t) : POSE.stand(t), { glow: GOLD, blur: 70 }); tag(760, sv.head[1] - 120, 'SAVER', SV, 1, fmt(FV(120) * eo(seg(t, a + .3, a + 2.2))));
-  const sp = figure(270, 1500, 120, POSE.sad(t), { col: SPC, glow: SP }); tag(270, sp.head[1] - 120, 'SPENDER', SP, 1, '0 ₸');
+  const sp = figure(270, 1500, 120, POSE.sad(t), { col: SPC, glow: SP }); tag(270, sp.head[1] - 120, 'SPENDER', SP, 1, '$0');
   chip(270, 1640, 'DEBT', fade(t, a + 1.6, S.s5, .25), SP, 30);
   chip(540, 300, 'YEAR 10', fade(t, a, S.s5, .25), GOLD, 46);
-  chip(540, 1780, '30 000 ₸ / MONTH · 10% / YEAR', fade(t, a + 2.4, S.s5, .25), 'rgba(255,255,255,.8)', 28);
+  chip(540, 1780, '$200 / MONTH · 10% / YEAR', fade(t, a + 2.4, S.s5, .25), 'rgba(255,255,255,.8)', 28);
   for (let i = 0; i < 40; i++) { const u = (t - a - 2.2); if (u < 0 || u > 2.5) break; const ang = hash(i) * TAU, v = 300 + 500 * hash(i * 3); coin(760 + Math.cos(ang) * v * u * .5, 800 + Math.sin(ang) * v * u * .4 + 500 * u * u, .6, t * 6 + i); }
   vignette(.5);
 }

@@ -36,3 +36,37 @@ Owner goal (2026-12-07): WIN THE MAIN PRIZE ($50,000). The film must be very str
 - «Last Train» — an old man in a snowy steppe town repairs a broken station clock every night so his grandson's train «won't be late»; final image: the train arrives, the boy is grown, the clock starts ticking. Truth: time spent waiting is love.
 - «Runtime» — a delivery courier's phone timer rules every second; he stops once to help a lost child; final image: the timer hits 0:00 and he is smiling for the first time. Truth: the minutes we «lose» for others are the ones we keep.
 - «Sand» — a girl builds a sandcastle every day before the tide; the sea always wins; final image: dozens of children building beside her. Truth: what we start outlives us.
+
+## Research 2026-12-08: Higgsfield Global Film Festival ($1M) — what won and how
+Sources: official rules page (higgsfield.ai/contests/higgsfield-global-film-festival?tab=rules), laurelume.com, aimoviebase.com, creatorstoolbox.com, curiousrefuge.com, input.ink, bottlerocketcontent.com (Fukushima pipeline), aistlabs.ai, Higgsfield blog (Cinema Studio guide, camera control), professionalstoolkit.com (Cinema Studio 4.0), Higgsfield enterprise prompting guide.
+Limit: the festival project pages with full prompts/generation history (higgsfield.ai/@user/projects/...) are JavaScript pages — not readable from the cloud container. They can be studied through Claude in Chrome on the owner's computer.
+
+### Winners (5,000 entries, 176 countries; jury: Ed Catmull, Phedon Papamichael, Paul W. S. Anderson, Alex Proyas)
+1. **Listen to Meh** — Purga Studio (Argentina), $500K. ~5–6 min, NO DIALOGUE, comedy. A gaucho's daily routine is broken by a sheep that keeps returning to his roof. Built from design/reference sheets of the gaucho, the sheep, the house and the landscape first → shot planning → generation from those references → consistent characters. Simple, warm, universal, readable without words.
+2. **Fukushima** — AIST team (4 people), $200K. ~3 min ONE-SHOT. A veteran engineer believes the plant will withstand the disaster. 3,514 generations (Seedream 5 Pro 65% of images, GPT Image 2.0/2.5, Seedance 2.5 for video). Continuity: characters, geography, camera path and destruction match start to finish; references named by role tags (@engineer, @helmet prop, @reactor location); Seedance 2.5 Edit to regenerate only broken frames (keep frames 1–49 and 121–168 of a 7-s clip, redo 50–120). Jury praised immersive sound.
+3. **The Field Agent** — Zack Murray (USA), $100K. A drive-in movie fan unexpectedly gets a mission (genre homage + heart).
+4. Audience Choice **The Tortoise and the Hare** — Dae Hyeong Kang (Korea): a rabbit expedition into a forbidden tomb for the Golden Tortoise (known fable re-imagined as adventure).
+Honorable mentions incl. FIX (paper world, anxious singer finds a pushpin that holds anything in place), ROAR (father & daughter in a dinosaur park), The Elevator (nine surreal floors), BALLAST, Soulless, THE COAT, Morek, Lullaby, GIRLS/DEMONS, HUNGER.
+Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $150K.
+
+### Patterns in the winners
+- A small, concrete, human situation (one man + one sheep; one engineer + one decision; one fan + one mission) — not a grand concept. Emotion and humour over spectacle.
+- Characters designed FIRST (reference sheets: face, outfit, props, location) and reused in every shot → zero identity drift. Few characters (1–2), few locations.
+- Wordless or near-wordless storytelling that works in any language; sound (AI score + designed effects) carries emotion.
+- A recurring object/action that escalates (the sheep on the roof keeps coming back) → rhythm + payoff.
+- Craft: consistent geography and camera path, consistent light; fix bad frames surgically instead of accepting artefacts; 3–5 generations per usable clip are normal.
+- Originality: a fresh setting from the author's own culture (Argentine gaucho, Japanese plant, Korean fable) — authenticity reads as originality. For us: a Kazakh/steppe/Almaty setting is a real advantage.
+
+### Technical facts (Higgsfield, checked 2026-12-08)
+- Seedance 2.5 (default video model): 4–30 s per clip; modes t2v / omni_reference (start_image, end_image, up to 30 image refs, video & audio refs) / video_edit (regenerate part of a clip) / video_extension; native audio on/off; 480p draft → finalize later.
+- Prices for 5 s 16:9: draft 480p = 15 credits, 720p = 35, 1080p = 80. 1080p for a whole film is outside an 800 budget → plan: 480p drafts to choose takes, finals 720p (upscale only the 2–3 key shots if credits remain).
+- Cinema Studio: camera bodies (Modern, 35mm, 8mm, DV), lenses (Clean Sharp, Anamorphic, Vintage Anamorphic, Warm Vintage, Halation), aperture f/1.4–f/11, 30+ movement presets, 50+ palettes, lighting presets, genre, Tempo (Single Shot for one take), Elements for characters/locations/props, up to 21:9; Cinema Studio Video 3.0 model (4–15 s). A Cinema project can be created via MCP create_project(surface="cinematic_studio").
+- Prompting (Higgsfield guide): sections in fixed order — scene context, active @references (only those in the shot, with their role), location map, first-frame blocking, optics, camera (start → path → end, speed, easing, «no zoom»), action timing in ranges (0:00–0:03 one action each), physics, lighting, audio, positive locks. Say «one continuous take» or name each cut. Avoid hype words, vague «same as before», conflicting framing, negatives-only lists, re-describing what a reference already defines.
+- Camera: dolly-in for intimacy (not zoom), slow constant speed with a gentle settle at the end; one move per shot; lock lens/body/movement wording across shots.
+
+### Updated plan for RUN:TIME (45–90 s)
+- Story: one character (+ at most one partner/animal/object), one location (max two), wordless, one recurring object/action that escalates and pays off in the last image. Prefer a setting from Kazakhstan / the steppe for originality.
+- Pre-production first: hero sheet + location sheet + prop sheet (images), named @char_ / @loc_ / @prop_ tags.
+- 10–12 shots × 5–6 s (= 60–70 s). Draft each at 480p (15 cr), pick the best, final at 720p (35 cr); use video_edit to fix only broken frames.
+- Budget ≈ images 60 + drafts 12×2×15 = 360 + finals 12×35 = 420 → ~800 (tight: cut drafts to 1–2 per shot as needed, never exceed 800 without asking the owner).
+- Sound: AI score + designed SFX; a 1-s silence before the final image; no dialogue or 1 line.

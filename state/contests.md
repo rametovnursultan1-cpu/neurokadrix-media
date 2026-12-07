@@ -75,3 +75,8 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 - NOT about Kazakhstan, NOT a historical theme.
 - The story belongs to the MAIN HERO: a personal arc — who he is at the start, what he wants/fears, what he loses or risks, how he changes by the last image. The assignment is the frame; the hero's inner change is the heart. Universal, contemporary or timeless setting.
 - Ignore the "Seed ideas" above that use a steppe/Kazakh setting; write 3 new loglines around a hero's personal transformation.
+
+### CHOSEN FILM (owner, 2026-12-08): «THE EMPTY CHAIR» — full pre-production in studio/films/contest/empty_chair.md
+- Photoreal live-action look (real people, not animation); English for any on-screen text; care for cutting, realism, light, character, details, extras/background.
+- Do not generate anything before the contest starts. On start: adapt the beat that carries the secret assignment, then follow empty_chair.md.
+- Budget: awaiting owner's choice (800 cap / ~970 for 720p / ~1870 for 1080p). Balance 2026-12-08: 1258.9.

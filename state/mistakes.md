@@ -58,3 +58,4 @@
 - First YouTube encode was 100.6 MB (limit 100) → for ~7 min use 2-pass x264 at 1550 kbps (got 97 MB).
 - Contact sheet of the long video: chapter cards overlapped line titles at chapter starts → titles shift down while a chapter card is on screen; a tiny Gur and a big Gur were on screen together → one Gur per shot; compass label «В» hid behind Gur; rope pullers floated in the sky → put people on the ground/platform. Always check 40+ points on hsheet.sh (new script for 16:9 sheets).
 - Reels: lower half empty in the first drafts (memo grid, gift stack too small) → scale the hero object to fill 550–1500 px.
+- 2026-12-07: after the owner's «да» the 4 slots were set as send_later REMINDERS (ping the owner, publish after his reply), per the 12-06 fix — not direct unattended publishes.

@@ -2,6 +2,13 @@
 Status: pre-production only. NOTHING is generated before the contest starts (all generations must happen inside the 48-hour window, in the contest project). On start: read the secret assignment, adapt the story beat that carries it, then generate.
 Owner choices (2026-12-08): this story; photoreal live-action look (real people, not animation); attention to cutting, realism, lighting, character, details, extras and background; any on-screen text in English.
 
+## Decisions 2026-12-08 (owner)
+- Assignment = GREEN: the late friend's cap is DEEP EMERALD-GREEN corduroy (job 3acc000a). Ending: the boy wears the green cap.
+- Owner: soul_2/gpt_image looked "AI-glossy" and backgrounds too blurred → switched to Cinema Studio Image 2.5 (`cinematic_studio_2_5`, 2k) with a documentary realism suffix: Arri Alexa, 35mm, DEEP FOCUS (background sharp, no bokeh), flat overcast light, muted colours, no HDR/glow. STYLE LINE below (f/2 shallow DOF) is OBSOLETE.
+- Faces kept: Arthur = 6cc668b7, Leo = 35b3c0fd (owner approved). Location master = shot 1 dfaa6018 (black ornate wrought-iron chairs, stone pedestal table). Winter master = shot 11 3670cbf0.
+- Video: Cinema Studio 4.0 (`cinematic_studio_video_4_0`, omni_reference, start_image) at 720p (7 cr/s), then upscale to 1080p (allowed by rules). Owner approved; cap 800.
+- Watch-outs: the model often drops Arthur's own charcoal cap or duplicates the green cap/child — always say "wearing his own charcoal cap", "only one green cap", "only one child".
+
 ## Logline
 An old man plays chess alone every day against the empty chair of his late friend — until a persistent boy teaches him that the game is meant to be passed on.
 
@@ -59,3 +66,9 @@ Scene context: <season, time of day>. Active references: @char_arthur (identity,
 - Finals 77 s: 720p ≈ 540 (+30% retakes ≈ 160) | 1080p ≈ 1230 (+30% ≈ 370)
 - Music/SFX/voice ≈ 30; fixes ≈ 40
 - TOTAL: 720p ≈ 970 · 1080p ≈ 1870 · strict 800 cap → 720p with fewer retakes and ~60 s film.
+
+## Production log 2026-12-08 (project a6108b16…)
+Start frames (cinematic_studio_2_5): 1 dfaa6018 · 2 1af664ea · 3 1bb0af15 · 4 9a88c6aa · 5 3dbb2c09 · 6 c2910d82 · 7 f5bc799f · 8 ab67b6b3 · 9 6f305a57 · 10 b66ecc2a · 11 3670cbf0 · 12 5f59c31a · 13 b98db630 · 14 49c61fa0 · 15 628f4486
+Videos (cinematic_studio_video_4_0, 720p, omni_reference): 1 bb715e7c · 5 7b84193b · 2 4b0b5f5c · 3 bb0d1a6b · 4 783a5042 · 6 573b888f · 7 4693d382 · 8 b49dd9f7 · 9 de8e8f23 · 10 ef204642
+Music (elevenlabs_music_v2_5, 80 s): m1 1413fcf1, m2 b08aadd4
+Note: CS 4.0 generate_audio=true costs the SAME — use it (AI ambience/laugh). Shots 1–10 were made silent → AI ambience beds via cheap t2v clips.

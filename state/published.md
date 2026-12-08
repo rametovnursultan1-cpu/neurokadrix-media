@@ -26,6 +26,11 @@
 | 2026-12-08 | 21:00 | IG | Фейковый или настоящий друг (человечки, без слов) | дружба: 2:47 ночи, кто приехал; «1/2» | scheduled (media-20261208/friends.mp4) |
 | 2026-12-09 | 12:00 | IG | Отговорки или результат (человечки, без слов) | спорт: турник −15°, DAY 1→90→365, гора | scheduled (media-20261208/excuses.mp4) |
 | 2026-12-09 | 18:00 | IG | Выглядит богатым или богат (человечки, без слов) | финансы: кредит $30k 9% vs $623/мес под 8% → $13,311 vs $45,776 | scheduled (media-20261208/car.mp4) |
+| 2026-12-08 | 19:00 | YT Shorts | Сколько весит один блок пирамиды? Угадай за 5 секунд | история, Shorts → полное видео LOTbIUxEf0w | scheduled (DsVJN_WN9e0, publish_at) |
+| 2026-12-09 | 19:00 | YT Shorts | Секрет египтян: зачем лили воду на песок? | история, Shorts | scheduled (abbXcWybzVo, publish_at) |
+| 2026-12-10 | 12:00 | YT Shorts | Великая пирамида за 20 секунд | история, Shorts | scheduled (W9Xwkri8nLw, publish_at) |
+
+Дубль «Как на самом деле построили пирамиды? Без кранов и пришельцев» (5KeGfQZQaa0, 07.12) переведён в private 08.12 — основная версия LOTbIUxEf0w.
 
 YouTube Gur topics used: pyramids of Giza (07.12, RU); cavemen basics (caves, food, fire, dinosaurs, lifespan, teeth, speech, fun, clothes, Neanderthals, brains).
 

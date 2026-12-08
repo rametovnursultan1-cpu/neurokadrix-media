@@ -97,5 +97,5 @@ Talent Contest (earlier): 1st ANTHROPY by kasheev ($200K); a 2-minute film won $
 
 ## 2026-12-08 — RUN:TIME submission
 - Film: THE EMPTY CHAIR, 76.6 s, 1080p, watermark, credits "DIRECTED BY RAMETOV NURSULTAN".
-- X post (owner published): https://x.com/rametov32768/status/2130080921147802076
+- X post v1 2130080921147802076 — DELETED by owner (text >280, required line could fall under Show more). New post via contest form pending.
 - Next: owner submits this link on the contest page (deadline 9 Dec 16:59 Almaty). X page not fetchable by tools (robots) — owner self-checks.

@@ -61,3 +61,9 @@
 - 2026-12-07: after the owner's «да» the 4 slots were set as send_later REMINDERS (ping the owner, publish after his reply), per the 12-06 fix — not direct unattended publishes.
 - 2026-12-07 (владелец): новый формат рилсов — светящиеся человечки без голоса, английские подписи (PLAYBOOK «Instagram v2»); рилсы публикуются без вопроса. Первые два: films/disc, films/money. На контакт-листе нашёл и исправил: город рисовался поверх всей комнаты (окно без clip), теги героев наезжали друг на друга и на титры, ценники покупок накладывались друг на друга (держать на экране ≤ 1 с), нижняя треть кадра пустовала (земля на 1640 px, герои крупнее).
 - 2026-12-07 (владелец): суммы в роликах и подписях — в долларах, не в тенге. Рилс «Тратить или копить» перерендерен в $ (,000 зарплата, 00/мес → $40,969).
+
+## 2026-12-08
+- Contact sheet caught: hero «sitting» in mid-air (phone/sit pose without a seat) → always draw a seat/curb/sofa under sit poses; tags of two heroes collided when one ran in (give the runner a higher tag); real-friend tag clipped at the split-screen edge (clamp tag x ≥ 175 inside a 540 px half); the stickman stood inside the car (car .8 scale, hero x 80); chart line ran through the hero tag (chart 900–1170 px, tag lower); two climbers' tags overlapped at the mountain foot (start them 140 px apart).
+- Lower third empty on road scenes → put the scene caption at 1760 px instead of 520.
+- New in stick.js: car(), snow(), balloon(), umbrella(), pullBar(), poses hang/box/selfie; hangAt() helper in films/excuses for pull-ups.
+- Slots 12:00/18:00 on 08.12 were already taken by the 07.12 reels → today's 3 reels went to 08.12 21:00, 09.12 12:00, 09.12 18:00 (next free). Tomorrow's free slots start at 09.12 21:00.

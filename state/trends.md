@@ -26,3 +26,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-re
 4. «Comment "December" to manifest» — CTA одним словом/числом в комментах (SocialPilot). → во всех трёх CTA: одно слово или число.
 5. Новогодние распродажи + формат «ошибка → решение» (vc.ru) → «Скидка 50% + 20% = ?» (ответ 60%).
 Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends, vc.ru/marketing/3051666
+
+## 2026-12-08
+1. «The sun is the same» — было/стало, как выросла страсть (Pink Floyd «Time»; Later, 04.12). → «Отговорки или результат» (DAY 1 → 90 → 365, 1 → 15 подтягиваний → вершина).
+2. «Who You Share it with» (Layup) — благодарность близким в конце года (SocialPilot, 2–10.12). → «Фейковый или настоящий друг» (кто приехал в 2:47 ночи).
+3. «Comment "December" to manifest» — CTA одним словом/цифрой (SocialPilot). → во всех трёх «COMMENT 1 OR 2 ↓».
+4. «Give Me a Sign» / «This Right Here? 10/10» — вопрос → раскрытие (SocialPilot). → «WHO LOOKED RICH? / WHO GOT RICH?» в «Выглядит богатым или богат».
+5. Зимние визуалы (снег, −15°, огни; «Yellow» Coldplay — «hello December»). → снежный парк и рассвет в горах. Трендовое аудио через API не добавить — можно вручную в приложении.
+Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-reels-trends

@@ -1,5 +1,11 @@
 # Learnings (update daily, keep short)
 
+## 2026-12-08 (14-day data, 18 reels)
+- Counting puzzles still lead on comments: «Треугольники» 3041 views / **73 comments**, «Адвент» 1913 / 29, «Подарки» 384 / 16 in <1 day (low reach, but 4% comment rate), «Снеговики» 1078 / 13.
+- «Купил за 70…» grew to 1685 views / 7 shares / 5 comments — money riddles share well. «Переделай» flopped (152 / 0): another «pick your level 1–5» on a negative work topic didn't travel.
+- «5 стадий» 1268 / 0 comments, «Эффект приманки» 1305 / 0: choice without a clear binary or number → no comments. Owner's horror AI-film 7689 views / 15 saves: cinematic story travels → the new wordless stickman format is the bet.
+- First stickman reels go out today (12:00, 18:00) — compare their views/comments with puzzles next run. Today: friends (2:47 AM), excuses vs results (winter, pull-ups), looks rich vs is rich (car loan vs investing).
+
 ## 2026-12-07 (14-day data, 15 reels)
 - Counting puzzles keep winning: «Сколько треугольников?» 3000 views / **72 comments**; «Адвент-календарь (30)» 1761 / 25 comments in 1 day; «Сколько квадратов?» 2714 / 10. A single-number answer with a named trap («8? 18?») = the comment engine.
 - «Задача для Гарварда» flopped: 164 views / 0 comments — it went out at the same minute as «5 стадий» (959 views, 0 comments). Two reels at once split reach; a "pick your stage" without a number got no comments.

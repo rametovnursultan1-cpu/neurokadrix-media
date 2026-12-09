@@ -78,3 +78,5 @@
 - After loudnorm + AAC the peak was −0.6 dBTP → limiter 0.7 gives −1.7. For 8.3 min: ~1393 kbps video + 160k audio = 97.8 MB.
 - Two heavy jobs in parallel (reels + long video) on 2 CPUs worked with `flock /tmp/render.lock` around every render/mix/encode.
 - Untracked big outputs (out/, films/*/out) → added to .gitignore.
+- Windsor free plan: only 1 YouTube upload per day (resets at midnight PT = 13:00 Almaty). The 3 Titanic Shorts were refused after the long video → scheduled as one send_later upload a day at 13:30 (10.12, 13.12, 14.12), skipping Mon/Wed/Fri when the long video takes the day's upload. Plan Shorts this way from now on, or the owner upgrades Windsor (Basic = 100/day).
+- After the owner's «да» on YouTube while he was in the chat, uploaded at once as private + publish_at 19:00 instead of an unattended send_later (those got blocked before).

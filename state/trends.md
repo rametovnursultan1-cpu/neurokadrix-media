@@ -34,3 +34,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-re
 4. «Give Me a Sign» / «This Right Here? 10/10» — вопрос → раскрытие (SocialPilot). → «WHO LOOKED RICH? / WHO GOT RICH?» в «Выглядит богатым или богат».
 5. Зимние визуалы (снег, −15°, огни; «Yellow» Coldplay — «hello December»). → снежный парк и рассвет в горах. Трендовое аудио через API не добавить — можно вручную в приложении.
 Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-reels-trends
+
+## 2026-12-09
+1. «A girl's version of GTA6» (Later, 04.12) — хайп вокруг большой игры: текст-оверлей поверх клипов как «миссии». → «LVL 99 в игре или в жизни» (HUD: +XP, MISSION COMPLETE, без логотипов игры).
+2. «Christmas list» / «white xmas» — подарки и праздничные распродажи (Later 04.12, SocialPilot 2–10.12). → «Подарки в кредит или из копилки» (кредитка 25% vs фонд $125/мес).
+3. «Christmas Tree Filming Hack» — свет выключен, светятся только огни ёлки (SocialPilot). → тёмный торговый центр с ёлкой в рилсе про подарки.
+4. «Who You Share it with» / «These Words» — итоги и уроки года (SocialPilot). → «Телефон или книга: тот же час в день, другой год» (365 часов → 36 книг).
+5. «Comment "December" to manifest» — CTA одним словом/цифрой (SocialPilot). → «COMMENT 1 OR 2 ↓» + в подписи конкретный вопрос с числом.
+Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-reels-trends

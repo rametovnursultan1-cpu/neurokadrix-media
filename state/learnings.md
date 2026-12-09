@@ -1,5 +1,11 @@
 # Learnings (update daily, keep short)
 
+## 2026-12-09 (14-day data, 22 reels)
+- First stickman reels (08.12): «Тратить или копить» 1231 views / 5 shares / **0 comments**; «Мотивация или дисциплина» (12:00) only 186 / 0; «Фейковый друг» 152 views but **11 shares** in a few hours (best share rate of the account). Stickmen = shares, not comments: "COMMENT 1 OR 2" alone gets 0 comments.
+- Fix today: final card asks a concrete, debatable number question too (e.g. "HOW MANY MONTHS?" / "HOW MANY BOOKS DID YOU READ IN 2026?") + caption asks for that number; keep 1/2 choice.
+- Money topic travels best in the new format (1231 vs 152–186). 12:00 slot weakest (disc 186, «Переделай» 154) → put the strongest reel at 18:00/21:00.
+- Counting puzzles still the comment engine: «Треугольники» 3047 / 73 comments, «Адвент» 1918 / 29, «Подарки» 486 / 27.
+
 ## 2026-12-08 (14-day data, 18 reels)
 - Counting puzzles still lead on comments: «Треугольники» 3041 views / **73 comments**, «Адвент» 1913 / 29, «Подарки» 384 / 16 in <1 day (low reach, but 4% comment rate), «Снеговики» 1078 / 13.
 - «Купил за 70…» grew to 1685 views / 7 shares / 5 comments — money riddles share well. «Переделай» flopped (152 / 0): another «pick your level 1–5» on a negative work topic didn't travel.

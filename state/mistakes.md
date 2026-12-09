@@ -68,3 +68,13 @@
 - New in stick.js: car(), snow(), balloon(), umbrella(), pullBar(), poses hang/box/selfie; hangAt() helper in films/excuses for pull-ups.
 - Slots 12:00/18:00 on 08.12 were already taken by the 07.12 reels → today's 3 reels went to 08.12 21:00, 09.12 12:00, 09.12 18:00 (next free). Tomorrow's free slots start at 09.12 21:00.
 - YouTube (разбор 08.12 по просьбе владельца): канал «Mr.Nursultan», 1 390 подписчиков, но 1 412 из 1 431 просмотра — от одного клипа из фильма (сент.); подписчики не смотрят историю. 07.12 пирамиды вышли ДВАЖДЫ (5KeGfQZQaa0 и LOTbIUxEf0w) — дубль скрыт; 3 Shorts лежали private с 06.12 — поставлены publish_at 08.12 19:00, 09.12 19:00, 10.12 12:00 со ссылкой на LOTbIUxEf0w. Правило: перед загрузкой проверять, нет ли уже такого видео на канале (get_data video_title за 7 дней); Shorts к каждому длинному ролику ставить publish_at сразу при загрузке, по одному в день; Shorts — главный источник трафика (35 из 57 просмотров за 30 дней). Своих обложек нет без youtube.com/verify — владелец должен подтвердить канал.
+
+## 2026-12-09
+- Stickman reels (08.12) got shares but 0 comments with only «COMMENT 1 OR 2» → final card now also asks one concrete number question (books in 2026 / real-life level 1–99 / $ on gifts), caption asks the same number.
+- Contact sheets caught: raised arms in cheer pose hit the tag above (lift tag 150–190 px when cheering); a TV behind the hero covered his tag; bookshelf behind HUD chips (add dark HUD box); empty middle on final cards (add chips ~770 px); gift bags under the bottom caption (keep props ≤ 1700 px); slump pose read as crawling (use sad); doom-scroll feed over the tag; «= 36 BOOKS» text touching cheering hands.
+- stickmix: `alarm` event without `until` → KeyError; there is no `tick` event (use `tap`).
+- Container rebooted mid-render of the long video (render lost at ~90%) → long videos render with studio/scripts/chunkrender.mjs (30 s chunks, resumes after a crash).
+- This ffmpeg has no drawtext filter → overlay text on Shorts as a PIL PNG layer (films/titanic/shorts.sh).
+- After loudnorm + AAC the peak was −0.6 dBTP → limiter 0.7 gives −1.7. For 8.3 min: ~1393 kbps video + 160k audio = 97.8 MB.
+- Two heavy jobs in parallel (reels + long video) on 2 CPUs worked with `flock /tmp/render.lock` around every render/mix/encode.
+- Untracked big outputs (out/, films/*/out) → added to .gitignore.

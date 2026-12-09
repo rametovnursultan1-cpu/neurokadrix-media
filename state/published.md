@@ -29,9 +29,13 @@
 | 2026-12-08 | 19:00 | YT Shorts | Сколько весит один блок пирамиды? Угадай за 5 секунд | история, Shorts → полное видео LOTbIUxEf0w | scheduled (DsVJN_WN9e0, publish_at) |
 | 2026-12-09 | 19:00 | YT Shorts | Секрет египтян: зачем лили воду на песок? | история, Shorts | scheduled (abbXcWybzVo, publish_at) |
 | 2026-12-10 | 12:00 | YT Shorts | Великая пирамида за 20 секунд | история, Shorts | scheduled (W9Xwkri8nLw, publish_at) |
+| 2026-12-09 | 21:00 | IG | Телефон или книга (человечки, без слов) | привычки: 1 ч/день × 30 стр → 36 книг/год, «HOW MANY BOOKS IN 2026?» | scheduled (media-20261209/books.mp4) |
+| 2026-12-10 | 12:00 | IG | LVL 99 в игре или в жизни (человечки, без слов) | дисциплина/спорт, тренд «миссии» (GTA6-хайп, без логотипов), «REAL LVL 1–99?» | scheduled (media-20261209/lvl.mp4) |
+| 2026-12-10 | 18:00 | IG | Подарки в кредит или из копилки (человечки, без слов) | финансы: $1,500 · 25% APR · $50/мес → 48 мес, +$879 vs $125/мес фонд | scheduled (media-20261209/xmas.mp4) |
+| 2026-12-09 | — | YT | Титаник, 1912: почему «непотопляемый» утонул? | история, Гур, RU, 8:19, якорь ×5 + 3 Shorts | ждёт «да» владельца (media-20261209/titanic.mp4) |
 
 Дубль «Как на самом деле построили пирамиды? Без кранов и пришельцев» (5KeGfQZQaa0, 07.12) переведён в private 08.12 — основная версия LOTbIUxEf0w.
 
-YouTube Gur topics used: pyramids of Giza (07.12, RU); cavemen basics (caves, food, fire, dinosaurs, lifespan, teeth, speech, fun, clothes, Neanderthals, brains).
+YouTube Gur topics used: pyramids of Giza (07.12, RU); Titanic (09.12, RU); cavemen basics (caves, food, fire, dinosaurs, lifespan, teeth, speech, fun, clothes, Neanderthals, brains).
 
 Не опубликованы (заменены новым форматом 07.12): «Тест на память», «Скидка 50%+20%» — лежат в media-20261207 (memo.mp4, sale.mp4), можно взять позже.

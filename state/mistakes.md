@@ -80,3 +80,9 @@
 - Untracked big outputs (out/, films/*/out) → added to .gitignore.
 - Windsor free plan: only 1 YouTube upload per day (resets at midnight PT = 13:00 Almaty). The 3 Titanic Shorts were refused after the long video → scheduled as one send_later upload a day at 13:30 (10.12, 13.12, 14.12), skipping Mon/Wed/Fri when the long video takes the day's upload. Plan Shorts this way from now on, or the owner upgrades Windsor (Basic = 100/day).
 - After the owner's «да» on YouTube while he was in the chat, uploaded at once as private + publish_at 19:00 instead of an unattended send_later (those got blocked before).
+
+## 2026-12-10
+- Contact sheets caught: office monitors covered both heroes' heads (desks moved to the frame edges, heroes in front); light snow ground (#CCD6E6) ate the white bottom caption → snow ground #5A6680; bookshelf behind the left HUD counters (dark box behind counters); «COFFEE» neon drawn between the heroes on the final card (removed); empty right middle in the raise split-screen (added «AUTO-INVEST +$1,000/MO» mirror of the left bills); «FINISHED.» unreadable on the red track (qcard plate); long final question auto-shrank to 36 px → split into two 46 px lines.
+- Stickman reels got 0 comments 7 times in a row → hook question plate from frame 0 (qcard() in stick.js), heroes tagged with their number («1 · LATTE») from the start.
+- New in stick.js: cafe(), office(), desk(), cup(), thermos(), steam(), chartLine(), qcard(); poses drink, holdCup, carry. Renders take ~45 s each (render+mix), 3 reels incl. QA ≈ 10 min.
+- Free slots: 10.12 12:00/18:00 were taken by 09.12 reels → today's reels went to 10.12 21:00, 11.12 12:00, 11.12 18:00. Next free slot: 11.12 21:00.

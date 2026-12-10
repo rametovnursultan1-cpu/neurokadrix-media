@@ -1,5 +1,10 @@
 # Learnings (update daily, keep short)
 
+## 2026-12-10 (14-day data, 25 reels)
+- Stickman format after 7 reels: money topics hold 1241–1281 views («Тратить или копить» 1241, «Выглядит богатым» 1281 / 6 shares / 6 saves / 34 likes — best likes of the format). Non-money ones stay at 154–233 (дисциплина 194, друг 154, отговорки 233, книги 166 even at 21:00). → weight 2 of 3 reels to money every day.
+- ALL 7 stickman reels: **0 comments**, even with the number question at the end (книги, 09.12). Puzzles still get 10–73. → today: the question is on screen from frame 0 (hook plate), heroes carry their numbers «1 · LATTE» all the time, and the end asks for a personal number (coffee $ / % saved / km). Check next run if comments appear.
+- 12:00 slot is still weakest; money at 18:00/21:00.
+
 ## 2026-12-09 (14-day data, 22 reels)
 - First stickman reels (08.12): «Тратить или копить» 1231 views / 5 shares / **0 comments**; «Мотивация или дисциплина» (12:00) only 186 / 0; «Фейковый друг» 152 views but **11 shares** in a few hours (best share rate of the account). Stickmen = shares, not comments: "COMMENT 1 OR 2" alone gets 0 comments.
 - Fix today: final card asks a concrete, debatable number question too (e.g. "HOW MANY MONTHS?" / "HOW MANY BOOKS DID YOU READ IN 2026?") + caption asks for that number; keep 1/2 choice.

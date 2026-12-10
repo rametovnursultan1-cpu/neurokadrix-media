@@ -179,3 +179,33 @@ POSE.read = t => ({ ...P0, lean: .15, head: .35, aF: 1.5, eF: 1.0, aB: 1.4, eB: 
 POSE.lieScroll = t => ({ ...P0, rot: -1.45, head: -.5, aF: 2.6, eF: 1.3 + .08 * Math.sin(t * 5), aB: 1.6, eB: .8, hF: .1, kF: .25, hB: -.05, kB: .1, y: 0 }); // lying on back, phone above face
 POSE.game = t => ({ ...P0, lean: .2, head: .15, aF: 1.1, eF: 1.5 + .1 * Math.sin(t * 14), aB: 1.0, eB: 1.6 + .1 * Math.sin(t * 13 + 1), hF: 1.57, kF: 1.57, hB: 1.5, kB: 1.5, y: .62 }); // seated with controller
 POSE.standRead = t => ({ ...P0, head: .45, aF: 1.3, eF: 1.3, aB: 1.2, eB: 1.4 });
+// ---------- props added 2026-12-10: cafe, office, cup, thermos, payBox, chartLine; poses drink, carry, sip ----------
+export function cup(x, y, s = 1, col = '#FFB03B', k = 1) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(s * k, s * k); ctx.fillStyle = '#F2EFE6'; ctx.beginPath(); ctx.moveTo(-22, -34); ctx.lineTo(22, -34); ctx.lineTo(16, 30); ctx.lineTo(-16, 30); ctx.closePath(); ctx.fill(); ctx.fillStyle = col; ctx.fillRect(-20, -10, 40, 18); ctx.fillStyle = '#3A2A22'; ctx.beginPath(); ctx.roundRect(-26, -44, 52, 12, 4); ctx.fill(); ctx.restore(); }
+export function thermos(x, y, s = 1, col = '#5CF2B8') { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#2B3346'; ctx.strokeStyle = col; ctx.lineWidth = 4; ctx.shadowColor = col; ctx.shadowBlur = 14; ctx.beginPath(); ctx.roundRect(-18, -50, 36, 90, 10); ctx.fill(); ctx.stroke(); ctx.shadowBlur = 0; ctx.fillStyle = col; ctx.fillRect(-20, -60, 40, 14); ctx.restore(); }
+export function steam(x, y, t, k = 1) { if (k <= 0) return; ctx.save(); ctx.strokeStyle = `rgba(255,255,255,${.35 * k})`; ctx.lineWidth = 4; for (let i = 0; i < 3; i++) { ctx.beginPath(); for (let j = 0; j < 12; j++) { const yy = y - j * 7, xx = x + (i - 1) * 12 + Math.sin(t * 4 + j * .6 + i) * 6; j ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); } ctx.stroke(); } ctx.restore(); }
+export function cafe(t, o = {}) { // night street cafe front with neon sign, counter inside
+  ctx.fillStyle = '#0C0D14'; ctx.fillRect(-60, -60, W + 120, H + 120);
+  ctx.fillStyle = '#141623'; ctx.fillRect(60, 520, 960, 1140); ctx.fillStyle = 'rgba(255,190,120,.09)'; ctx.fillRect(110, 760, 860, 880); // window glow
+  ctx.strokeStyle = '#262A3C'; ctx.lineWidth = 12; ctx.strokeRect(110, 760, 860, 880);
+  const fl = o.flicker === false ? 1 : (Math.sin(t * 23) > -.92 ? 1 : .4); ctx.save(); ctx.font = '900 92px Montserrat'; if ('letterSpacing' in ctx) ctx.letterSpacing = '10px'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = `rgba(255,150,90,${fl})`; ctx.shadowColor = '#FF8A4A'; ctx.shadowBlur = 40 * fl; ctx.fillText('COFFEE', 540, 640); ctx.restore();
+  ctx.fillStyle = '#2A2230'; ctx.fillRect(110, 1380, 860, 40); ctx.fillStyle = '#1E1924'; ctx.fillRect(110, 1420, 860, 220); // counter
+  for (let i = 0; i < 4; i++) { ctx.fillStyle = 'rgba(255,214,140,.18)'; ctx.beginPath(); ctx.arc(250 + i * 190, 800, 22, 0, TAU); ctx.fill(); } // pendant lights
+  const g = ctx.createLinearGradient(0, 1660, 0, H); g.addColorStop(0, '#20232F'); g.addColorStop(1, '#0B0C12'); ctx.fillStyle = g; ctx.fillRect(-60, 1660, W + 120, 400);
+}
+export function office(t, o = {}) { // open-plan office at night, monitors glowing
+  ctx.fillStyle = '#0D1018'; ctx.fillRect(-60, -60, W + 120, H + 120);
+  for (let i = 0; i < 3; i++) { ctx.fillStyle = '#121A2C'; ctx.fillRect(60 + i * 330, 480, 300, 520); ctx.save(); ctx.beginPath(); ctx.rect(60 + i * 330, 480, 300, 520); ctx.clip(); ctx.translate(60 + i * 330, 480); ctx.scale(.4, .4); city(t, 1300, i * 700, .8); ctx.restore(); ctx.strokeStyle = '#1E2436'; ctx.lineWidth = 10; ctx.strokeRect(60 + i * 330, 480, 300, 520); }
+  ctx.fillStyle = '#171B26'; ctx.fillRect(-60, 1400, W + 120, 700);
+  const g = ctx.createLinearGradient(0, 1660, 0, H); g.addColorStop(0, '#1C202C'); g.addColorStop(1, '#0B0C12'); ctx.fillStyle = g; ctx.fillRect(-60, 1660, W + 120, 400);
+}
+export function desk(x, y, glow = '#7CC8FF') { ctx.save(); ctx.fillStyle = '#2B3142'; ctx.fillRect(x - 170, y - 300, 340, 20); ctx.fillRect(x - 160, y - 280, 16, 280); ctx.fillRect(x + 144, y - 280, 16, 280); ctx.fillStyle = '#05060A'; ctx.fillRect(x - 80, y - 440, 160, 110); ctx.fillStyle = glow; ctx.globalAlpha = .55; ctx.fillRect(x - 70, y - 430, 140, 90); ctx.globalAlpha = 1; ctx.fillStyle = '#2B3142'; ctx.fillRect(x - 8, y - 330, 16, 30); ctx.restore(); }
+export function chartLine(x0, y0, w, h, f, n, col, prog = 1, lw = 9) { // f(i) in 0..1, i = 0..n
+  const m = Math.round(n * clamp(prog)); ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.shadowColor = col; ctx.shadowBlur = 22; ctx.lineJoin = 'round'; ctx.beginPath(); for (let i = 0; i <= m; i++) { const x = x0 + i / n * w, y = y0 - f(i) * h; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); ctx.restore(); }
+export function qcard(text, y, k = 1, col = '#FFD25C', px = 46) { // question banner: dark plate + gold text (hook / final question)
+  if (k <= 0) return; ctx.save(); ctx.globalAlpha = clamp(k); ctx.translate(540, y); ctx.scale(lerp(.92, 1, clamp(k)), lerp(.92, 1, clamp(k))); ctx.font = `900 ${px}px Montserrat`; if ('letterSpacing' in ctx) ctx.letterSpacing = '2px';
+  let s = px; while (ctx.measureText(text).width > 900 && s > 22) { s -= 2; ctx.font = `900 ${s}px Montserrat`; }
+  const w = ctx.measureText(text).width + 70; ctx.fillStyle = 'rgba(8,9,14,.9)'; ctx.beginPath(); ctx.roundRect(-w / 2, -s * 1.05, w, s * 2.1, 18); ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 4; ctx.shadowColor = col; ctx.shadowBlur = 18; ctx.stroke(); ctx.shadowBlur = 0;
+  ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 3); ctx.restore(); }
+POSE.drink = t => ({ ...P0, head: -.25, aF: 2.3, eF: 2.2, aB: -.15, eB: .2 }); // standing, cup at mouth (front hand)
+POSE.holdCup = t => ({ ...P0, aF: .9, eF: 1.3, aB: -.12, eB: .2 }); // cup at chest
+POSE.carry = t => ({ ...P0, lean: .12, head: .3, aF: 1.2, eF: .5, aB: 1.1, eB: .55 }); // carrying a box in front

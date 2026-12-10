@@ -42,3 +42,11 @@ Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-re
 4. «Who You Share it with» / «These Words» — итоги и уроки года (SocialPilot). → «Телефон или книга: тот же час в день, другой год» (365 часов → 36 книг).
 5. «Comment "December" to manifest» — CTA одним словом/цифрой (SocialPilot). → «COMMENT 1 OR 2 ↓» + в подписи конкретный вопрос с числом.
 Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-reels-trends
+
+## 2026-12-10
+1. «I feel like I haven't done much this year» — итоги года клипами с подписями месяцев (Later, 20.11, всё ещё в ленте). → «Начну в январе или сегодня» (FEB 2027 → NOV 2027, у одного 0 км, у другого 42,2 км).
+2. «DROP IT LIKE IT'S HOT x STAYIN' ALIVE» (ALTÉGO MIX) — пик, ролики про уверенность с одной жирной фразой на экране (SocialPilot, 2–10.12). → во всех трёх вопрос-плашка на экране с 0-й секунды.
+3. «white xmas» / «Christmas list» — праздничные траты, распродажи (SocialPilot, Later 04.12). → «Прибавка: потратить или вложить» (апгрейды vs инвестиции).
+4. «Three Hand Jack» — спокойные практичные шаг-за-шагом ролики (рост) → «Кофе $5 или термос» (день 1 → 30 → год 10).
+5. «Who You Share it with» — благодарность и итоги года (пик). Трендовое аудио через API не добавить — можно вручную в приложении.
+Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends

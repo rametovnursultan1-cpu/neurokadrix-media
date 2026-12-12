@@ -50,3 +50,11 @@ Sources: later.com/blog/instagram-reels-trends, socialpilot.co/blog/instagram-re
 4. «Three Hand Jack» — спокойные практичные шаг-за-шагом ролики (рост) → «Кофе $5 или термос» (день 1 → 30 → год 10).
 5. «Who You Share it with» — благодарность и итоги года (пик). Трендовое аудио через API не добавить — можно вручную в приложении.
 Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-reels-trends
+
+## 2026-12-12
+1. Year-end recap / «2026 recap» (mean.ceo Dec 2026) + «Who You Share it with» — итоги года (SocialPilot 2–10.12, пик). → «Денежные итоги 2026» (слайды-карточки в стиле «Wrapped», без логотипов сервисов).
+2. Animation-led Reels — кинетический текст и простое движение останавливают скролл (mean.ceo). → все три: счётчики, карточки, графики в движении.
+3. «Cinnamon Girl» — мечтательные клипы с призывом написать в комментах (SocialPilot, пик). → во всех трёх вопрос-число на экране и в подписи.
+4. «oh yeah?» (Steve Lacy) — «side quest», маленькие приключения; «Yellow» — «hello December», зимние огни (SocialPilot). → снег, 05:00, −12° в «Один или с другом».
+5. «Give Me a Sign» — вопрос → ответ на экране (SocialPilot, пик). → хук «WHO HAS MORE AT 60?» и раскрытие в конце в «Начать в 20 или в 30». Трендовое аудио через API не добавить — можно вручную в приложении.
+Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-trends-december-2026

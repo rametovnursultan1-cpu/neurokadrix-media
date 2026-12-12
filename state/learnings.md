@@ -1,5 +1,11 @@
 # Learnings (update daily, keep short)
 
+## 2026-12-12 (14-day data, 26 posts)
+- **5 рилсов за 10–11.12 (LVL 99, Подарки, Кофе, Январь, Прибавка) НЕ ВЫШЛИ**: в Windsor action history последняя публикация — 09.12 16:01 UTC. Значит, проверка «вопрос-плашка с 0-й секунды» (10.12) ещё не тестировалась.
+- Стикмены: книги (21:00) выросли до 1262 / 9 saves; деньги 1245–1288 (машина 35 лайков). 12:00 стабильно худший слот: дисциплина 195, отговорки 241. → время важнее темы: 18:00/21:00 ≈ 1250, 12:00 ≈ 200.
+- Комментарии у стикменов по-прежнему 0 (8 из 8). Головоломки: треугольники 3059/73, адвент 1922/29, подарки 490/27. Фильм владельца «The Empty Chair» (11.12) 134 просмотра.
+- Сегодня: 12:00 — спорт/дружба (вопрос 0–7 — самый простой ответ), 18:00 и 21:00 — деньги; в «20 или 30» хук-спор «WHO HAS MORE AT 60?» (1/2 = ответ на загадку, как у головоломок).
+
 ## 2026-12-10 (14-day data, 25 reels)
 - Stickman format after 7 reels: money topics hold 1241–1281 views («Тратить или копить» 1241, «Выглядит богатым» 1281 / 6 shares / 6 saves / 34 likes — best likes of the format). Non-money ones stay at 154–233 (дисциплина 194, друг 154, отговорки 233, книги 166 even at 21:00). → weight 2 of 3 reels to money every day.
 - ALL 7 stickman reels: **0 comments**, even with the number question at the end (книги, 09.12). Puzzles still get 10–73. → today: the question is on screen from frame 0 (hook plate), heroes carry their numbers «1 · LATTE» all the time, and the end asks for a personal number (coffee $ / % saved / km). Check next run if comments appear.

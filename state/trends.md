@@ -58,3 +58,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, later.com/blog/instagram-re
 4. «oh yeah?» (Steve Lacy) — «side quest», маленькие приключения; «Yellow» — «hello December», зимние огни (SocialPilot). → снег, 05:00, −12° в «Один или с другом».
 5. «Give Me a Sign» — вопрос → ответ на экране (SocialPilot, пик). → хук «WHO HAS MORE AT 60?» и раскрытие в конце в «Начать в 20 или в 30». Трендовое аудио через API не добавить — можно вручную в приложении.
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-trends-december-2026
+
+## 2026-12-13
+1. Hidden-message / text-reveal formats («-A messages», mean.ceo Dec 2026) — скрытые надписи в кадре. → «Сколько раз ты увидишь это слово?» (9× TOMORROW: пузыри, заметка, телефон, календарь, ТВ).
+2. «Childhood-to-now» / «The sun is the same» (mean.ceo, Later) — путь от детства до сейчас. → тот же «TOMORROW»: AGE 15 → 20 → 25 → 30, сцена.
+3. Year-end recap + новогодние обещания (mean.ceo; «Who You Share it with», SocialPilot 2–10.12, пик). → «+1 отжимание в день» (обещание «с 1 января» vs «с сегодня», 1+…+30 = 465).
+4. «Give Me a Sign» / «This Right Here? 10/10» — вопрос → ответ на экране (SocialPilot, пик). → «$1,000 +50% −50% = ?» (ответ $750 в конце).
+5. «Comment "December" to manifest» — CTA одним числом (SocialPilot, пик). Аудио недели: Deck The Halls (Jazz), white xmas, Yellow — вручную в приложении, через API не добавить.
+Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026

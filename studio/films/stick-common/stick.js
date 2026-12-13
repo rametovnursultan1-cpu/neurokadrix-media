@@ -209,3 +209,24 @@ export function qcard(text, y, k = 1, col = '#FFD25C', px = 46) { // question ba
 POSE.drink = t => ({ ...P0, head: -.25, aF: 2.3, eF: 2.2, aB: -.15, eB: .2 }); // standing, cup at mouth (front hand)
 POSE.holdCup = t => ({ ...P0, aF: .9, eF: 1.3, aB: -.12, eB: .2 }); // cup at chest
 POSE.carry = t => ({ ...P0, lean: .12, head: .3, aF: 1.2, eF: .5, aB: 1.1, eB: .55 }); // carrying a box in front
+// ---------- props added 2026-12-13: firework (moved from wrapped), bubble, calendarPage, guitar, candles, mat, stickyNote ----------
+export function firework(x, y, t0, t, col) { const u = (t - t0); if (u < 0 || u > 1.6) return; ctx.save(); const r = eo(u / 1.2) * 170, a = 1 - clamp((u - .6) / 1); ctx.globalAlpha = a; ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 20; for (let i = 0; i < 26; i++) { const an = i / 26 * TAU; ctx.beginPath(); ctx.arc(x + Math.cos(an) * r, y + Math.sin(an) * r + u * u * 40, 5, 0, TAU); ctx.fill(); } ctx.restore(); }
+export function bubble(x, y, text, k = 1, col = '#fff', px = 36, tail = -1) { // speech bubble, x,y = centre; tail -1 = tail to lower-left, 1 = lower-right
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(eo(k), eo(k)); ctx.font = `900 ${px}px Montserrat`; if ('letterSpacing' in ctx) ctx.letterSpacing = '2px';
+  const w = ctx.measureText(text).width + 56, h = px * 1.9; ctx.fillStyle = '#F6F4EE'; ctx.shadowColor = col; ctx.shadowBlur = 22; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, h / 2); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(tail * w * .18, h / 2 - 4); ctx.lineTo(tail * w * .32, h / 2 + 30); ctx.lineTo(tail * w * .02, h / 2 - 4); ctx.fill(); ctx.shadowBlur = 0;
+  ctx.fillStyle = '#0B0D14'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 3); ctx.restore(); }
+export function calendarPage(x, y, top, big, col = C.red, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#F2EFE6'; ctx.beginPath(); ctx.roundRect(-90, -100, 180, 200, 12); ctx.fill(); ctx.fillStyle = col; ctx.beginPath(); ctx.roundRect(-90, -100, 180, 54, [12, 12, 0, 0]); ctx.fill();
+  ctx.font = '900 30px Montserrat'; let z = 30; while (ctx.measureText(top).width > 160 && z > 14) { z -= 2; ctx.font = `900 ${z}px Montserrat`; } ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#fff'; ctx.fillText(top, 0, -72); ctx.font = '900 30px Montserrat'; ctx.fillStyle = '#0B0D14'; ctx.font = '900 76px Montserrat'; ctx.fillText(big, 0, 22); ctx.restore(); }
+export function guitar(x, y, s = 1, rot = -.5, col = '#FF9F43') { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 18; ctx.beginPath(); ctx.ellipse(0, 40, 52, 46, 0, 0, TAU); ctx.ellipse(0, -18, 40, 36, 0, 0, TAU); ctx.fill(); ctx.shadowBlur = 0; ctx.fillStyle = '#1A1210'; ctx.beginPath(); ctx.arc(0, 10, 15, 0, TAU); ctx.fill();
+  ctx.fillStyle = '#5A3A22'; ctx.fillRect(-7, -190, 14, 170); ctx.fillRect(-12, -220, 24, 34); ctx.restore(); }
+export function candles(x0, y0, w, h, vals, prog = 1, lo = 0, hi = 1) { // vals: closes; draws candles up to prog
+  const n = vals.length, m = Math.max(1, Math.round(n * clamp(prog))), cw = w / n; ctx.save();
+  for (let i = 0; i < m; i++) { const o = i ? vals[i - 1] : vals[0], c = vals[i], up = c >= o, Y = v => y0 - (v - lo) / (hi - lo) * h, col = up ? '#5CF2B8' : '#FF3B4E';
+    const hiV = Math.max(o, c) + (hi - lo) * .03 * hash(i), loV = Math.min(o, c) - (hi - lo) * .03 * hash(i * 3); ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x0 + i * cw + cw / 2, Y(hiV)); ctx.lineTo(x0 + i * cw + cw / 2, Y(loV)); ctx.stroke();
+    ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 10; ctx.fillRect(x0 + i * cw + cw * .18, Math.min(Y(o), Y(c)), cw * .64, Math.max(4, Math.abs(Y(o) - Y(c)))); }
+  ctx.restore(); }
+export function mat(x, y, w = 360, col = '#5A3A8A') { ctx.save(); ctx.fillStyle = col; ctx.beginPath(); ctx.roundRect(x - w / 2, y - 6, w, 16, 8); ctx.fill(); ctx.restore(); }
+export function stickyNote(x, y, text, rot = .06, col = '#FFE27A', px = 22) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.fillStyle = col; ctx.fillRect(-58, -48, 116, 96); ctx.font = `900 ${px}px Montserrat`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#2A2230'; ctx.fillText(text, 0, 2); ctx.restore(); }
+POSE.strum = t => ({ ...P0, lean: .05, head: .3, aF: 1.1, eF: 1.0 + .25 * Math.sin(t * 16), aB: 1.9, eB: -1.2, hF: 1.57, kF: 1.57, hB: 1.5, kB: 1.5, y: .62 }); // seated, guitar across lap
+POSE.pushUp = u => { u = clamp(u); const r = lerp(-1.06, -1.31, u); return { ...P0, rot: r, lean: 0, head: -.2, aF: r + lerp(0, -1.1, u), eF: lerp(0, 2.0, u), aB: r + lerp(0, -1.0, u), eB: lerp(0, 1.9, u), hF: 0, kF: 0, hB: 0, kB: 0, y: lerp(.64, .92, u) }; }; // plank: u 0 = arms straight, 1 = chest down; feet at x,y

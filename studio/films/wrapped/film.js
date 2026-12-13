@@ -1,5 +1,5 @@
 // Wordless reel: "2026 MONEY WRAPPED" (year-end recap trend) · IMPULSE ($300/mo on little things) vs PLANNER (auto-saves $300/mo)
-import { W, H, TAU, clamp, lerp, seg, eo, eio, hash, init, ctx, C, POSE, mix, figure, tag, caption, chip, fade, nightSky, city, road, lamp, snow, vignette, grain, spotlight, boot, jar, phoneGlow, chartLine, qcard } from '../stick-common/stick.js';
+import { W, H, TAU, clamp, lerp, seg, eo, eio, hash, init, ctx, C, POSE, mix, figure, tag, caption, chip, fade, nightSky, city, road, lamp, snow, vignette, grain, spotlight, boot, jar, phoneGlow, chartLine, qcard, firework } from '../stick-common/stick.js';
 init(document.getElementById('c').getContext('2d'));
 const S = { s1: 0, s2: 4.6, s3: 10.0, s4: 15.6, s5: 21.0, s6: 26.4 }, DUR = 31.4;
 const IM = C.red, IMC = '#FFD0D4', PL = C.mint, PLC = '#D6FFEF', GOLD = C.gold;
@@ -23,7 +23,7 @@ function card(x, y, k, c1, c2, title, body) { if (k <= 0) return; const w = 450,
   txt('2026 WRAPPED', 0, -h / 2 + 62, 26, 'rgba(255,255,255,.85)', 380, 800); txt(title, 0, -h / 2 + 120, 40, '#fff', 400); body(0, -h / 2); ctx.restore(); }
 function bagIcon(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = '#fff'; ctx.lineWidth = 9; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.roundRect(-55, -30, 110, 100, 12); ctx.stroke(); ctx.beginPath(); ctx.arc(0, -30, 30, Math.PI, TAU); ctx.stroke(); ctx.restore(); }
 function piggy(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = '#fff'; ctx.lineWidth = 9; ctx.beginPath(); ctx.ellipse(0, 10, 75, 55, 0, 0, TAU); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-20, -45); ctx.lineTo(20, -45); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-40, 60); ctx.lineTo(-40, 85); ctx.moveTo(40, 60); ctx.lineTo(40, 85); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(40, -5, 7, 0, TAU); ctx.fill(); ctx.restore(); }
-function firework(x, y, t0, t, col) { const u = (t - t0); if (u < 0 || u > 1.6) return; ctx.save(); const r = eo(u / 1.2) * 170, a = 1 - clamp((u - .6) / 1); ctx.globalAlpha = a; ctx.fillStyle = col; ctx.shadowColor = col; ctx.shadowBlur = 20; for (let i = 0; i < 26; i++) { const an = i / 26 * TAU; ctx.beginPath(); ctx.arc(x + Math.cos(an) * r, y + Math.sin(an) * r + u * u * 40, 5, 0, TAU); ctx.fill(); } ctx.restore(); }
+
 const A = { col: IMC, glow: IM }, B = { col: PLC, glow: PL };
 function heroes(t, pa = POSE.stand(t), pb = POSE.stand(t + 1), glow = 1) { const a = figure(270, 1680, 120, pa, A), b = figure(810, 1680, 120, pb, { ...B, dir: -1 }); if (glow) { phoneGlow(a.handF[0], a.handF[1] - 8, .7 * glow); phoneGlow(b.handF[0], b.handF[1] - 8, .7 * glow); } tag(270, 1200, '1 · IMPULSE', IM, 1); tag(810, 1200, '2 · PLANNER', PL, 1); }
 // S1 — HOOK: walking home in snow, phones buzz: "YOUR 2026 WRAPPED IS READY"

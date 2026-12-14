@@ -504,7 +504,16 @@ function endCard(t) { sky(t, 'dawn'); ctx.fillStyle = 'rgba(20,10,30,.35)'; ctx.
   txt('PastSpark', 960, 140, 90, GOLD, { stroke: 10 }); gur(t, 960, 1180, .3, { expr: 'joy', talk: false }); const f = seg(t, DUR - 1, DUR); if (f > 0) { ctx.fillStyle = `rgba(0,0,0,${f})`; ctx.fillRect(0, 0, W, H); } }
 // ---------- thumbnails ----------
 function plate(s, x, y, col = GOLD, px = 150, rot = -.04) { const w = measure(s, px) + 120; paper(x, y, w, px * 1.45, col, { seed: 7, rot }); txt(s, x, y + 6, px, col === RED ? WHITE : INK, { rot, stroke: col === RED ? 8 : 0 }); }
-function thumb(k) { const t = 2;
+function thumb(k) { const t = 2; if (k === 'D') { const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#12040A'); g0.addColorStop(.6, '#5A0E10'); g0.addColorStop(1, '#C8401A'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    const gl = ctx.createRadialGradient(640, 520, 40, 640, 520, 700); gl.addColorStop(0, 'rgba(255,140,40,.85)'); gl.addColorStop(1, 'rgba(255,90,20,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H);
+    column(640, 470, .62, t, 1, { drift: true }); volcano(640, 1000, 1.0, t, { burn: 1, glow: 1, noVines: true, lava: 1 });
+    for (let i = 0; i < 90; i++) { ctx.fillStyle = `rgba(255,${120 + 100 * hash(i)},40,${.5 + .5 * hash(i * 3)})`; ctx.beginPath(); ctx.arc(hash(i * 7) * W, hash(i * 11) * 900, 2 + 6 * hash(i * 5), 0, TAU); ctx.fill(); }
+    surge(1180, 1000, 1.25, t, .5); ground(t, 960, '#2A1610'); ctx.save(); ctx.globalAlpha = .95; town(t, 990, { lit: true }); ctx.restore(); ctx.fillStyle = 'rgba(40,10,5,.35)'; ctx.fillRect(0, 900, W, 200);
+    gur(t, 1640, 1270, .86, { expr: 'fear', talk: false, mark: '!' });
+    const w = measure('3 ОШИБКИ', 190) + 120; paper(560, 190, w, 260, GOLD, { seed: 7, rot: -.035 }); txt('3 ОШИБКИ', 560, 198, 190, INK, { rot: -.035 });
+    paper(430, 380, 520, 120, RED, { seed: 9, rot: .02 }); txt('ПОМПЕИ · 79', 430, 386, 76, WHITE, { rot: .02, stroke: 8 });
+    ctx.save(); ctx.translate(1000, 640); ctx.rotate(.5); ctx.fillStyle = WHITE; ctx.strokeStyle = INK; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-150, -28); ctx.lineTo(60, -28); ctx.lineTo(60, -75); ctx.lineTo(160, 0); ctx.lineTo(60, 75); ctx.lineTo(60, 28); ctx.lineTo(-150, 28); ctx.closePath(); ctx.stroke(); ctx.fill(); ctx.restore(); }
+
   if (k === 'A') { sky2(t, 'ashnight'); volcano(760, 1000, .9, t, { burn: .8, glow: 1, noVines: true }); column(760, 1000 - 500, .62, t, 1, { drift: true }); ground(t, 1000, '#4A423A'); town(t, 1030, { lit: true }); gur(t, 1640, 1250, .78, { expr: 'fear', talk: false }); plate('3 ОШИБКИ', 640, 170, GOLD, 140); }
   if (k === 'B') { sky2(t, 'ashday'); volcano(760, 1000, .9, t, { burn: .9, noVines: true }); column(760, 500, .62, t, 1, { drift: true }); ground(t, 960, '#7A7066'); town(t, 980, { dmg: .5 }); pumiceLayer(980, 90, t); pumiceFall(t, 140, 1); gur(t, 1680, 1250, .72, { expr: 'surprise', talk: false }); plate('ПЕРЕЖДАТЬ?', 640, 170, RED, 130); }
   if (k === 'C') { sky2(t, 'ashday'); volcano(960, 760, .9, t, { burn: 1, noVines: true }); ground(t, 860, '#7A7066'); town(t, 880, { dmg: .6 }); surge(1300, 880, 1.2, t, .5); gur(t, 1660, 1250, .75, { expr: 'fear', talk: false }); plate('СЛИШКОМ ПОЗДНО', 760, 170, GOLD, 110); }

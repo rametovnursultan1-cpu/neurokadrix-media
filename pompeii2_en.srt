@@ -1,0 +1,775 @@
+1
+00:00:00,500 --> 00:00:01,789
+A sunny city.
+
+2
+00:00:01,809 --> 00:00:04,791
+A market, wine, bread in the ovens.
+
+3
+00:00:04,811 --> 00:00:07,024
+And above it, a mountain.
+
+4
+00:00:07,044 --> 00:00:09,950
+The city has less than a day left.
+
+5
+00:00:10,570 --> 00:00:11,799
+My name is Gur.
+
+6
+00:00:11,819 --> 00:00:13,573
+I'm from the Stone Age.
+
+7
+00:00:13,593 --> 00:00:15,610
+My mountains don't explode.
+
+8
+00:00:15,630 --> 00:00:16,399
+Usually.
+
+9
+00:00:17,019 --> 00:00:19,727
+Today I'll find out why thousands of people
+
+10
+00:00:19,747 --> 00:00:22,396
+in Pompeii didn't escape, even though they
+
+11
+00:00:22,416 --> 00:00:23,499
+had many hours.
+
+12
+00:00:24,119 --> 00:00:26,477
+Pompeii wasn't destroyed by a single
+
+13
+00:00:26,497 --> 00:00:27,250
+mountain.
+
+14
+00:00:27,270 --> 00:00:29,450
+Its people made 3 fatal mistakes.
+
+15
+00:00:29,470 --> 00:00:31,887
+And each one could have been avoided.
+
+16
+00:00:32,507 --> 00:00:35,303
+And at the end you'll see the city's last
+
+17
+00:00:35,323 --> 00:00:36,931
+day in twenty seconds.
+
+18
+00:00:36,951 --> 00:00:39,184
+From the first cloud to silence.
+
+19
+00:00:39,804 --> 00:00:43,778
+Italy, the shore of the Bay of Naples.
+
+20
+00:00:43,798 --> 00:00:45,585
+The year 79 AD.
+
+21
+00:00:45,605 --> 00:00:48,723
+Pompeii is a rich Roman city.
+
+22
+00:00:49,343 --> 00:00:52,117
+Streets with stepping stones, baths, a
+
+23
+00:00:52,137 --> 00:00:54,046
+theatre, an amphitheatre.
+
+24
+00:00:54,066 --> 00:00:57,106
+And on the walls, writing: ads, elections,
+
+25
+00:00:57,126 --> 00:00:57,772
+jokes.
+
+26
+00:00:58,392 --> 00:01:00,314
+Above the city stands Vesuvius.
+
+27
+00:01:00,334 --> 00:01:02,643
+A green mountain with vineyards on its
+
+28
+00:01:02,663 --> 00:01:03,254
+slopes.
+
+29
+00:01:03,274 --> 00:01:05,472
+Few people thought it was dangerous.
+
+30
+00:01:06,092 --> 00:01:09,046
+Around the city lay villas, gardens and
+
+31
+00:01:09,066 --> 00:01:10,014
+workshops.
+
+32
+00:01:10,034 --> 00:01:13,265
+They made the famous fish sauce garum here,
+
+33
+00:01:13,285 --> 00:01:15,271
+known far beyond Pompeii.
+
+34
+00:01:15,891 --> 00:01:19,080
+Vesuvius's last great eruption was so long
+
+35
+00:01:19,100 --> 00:01:21,453
+ago that no one remembered it.
+
+36
+00:01:21,473 --> 00:01:24,523
+There were no scientists then to monitor
+
+37
+00:01:24,543 --> 00:01:25,499
+volcanoes.
+
+38
+00:01:26,119 --> 00:01:28,699
+Mistake number 1: not believing the signs.
+
+39
+00:01:31,419 --> 00:01:34,413
+But seventeen years earlier, in 62 AD, the
+
+40
+00:01:34,433 --> 00:01:36,116
+city was badly shaken.
+
+41
+00:01:36,136 --> 00:01:39,196
+An earthquake destroyed houses and temples.
+
+42
+00:01:39,816 --> 00:01:42,277
+Pompeii was still being repaired.
+
+43
+00:01:42,297 --> 00:01:45,294
+Hammers knocked, builders carried stones.
+
+44
+00:01:45,314 --> 00:01:47,842
+People thought the worst was over.
+
+45
+00:01:48,462 --> 00:01:50,799
+Just before the eruption, as Pliny the
+
+46
+00:01:50,819 --> 00:01:53,437
+Younger wrote, the ground shook for several
+
+47
+00:01:53,457 --> 00:01:53,942
+days.
+
+48
+00:01:53,962 --> 00:01:56,411
+But tremors were common in Campania, and
+
+49
+00:01:56,431 --> 00:01:58,095
+people hardly feared them.
+
+50
+00:01:58,715 --> 00:02:00,402
+The mountain gave a warning.
+
+51
+00:02:00,422 --> 00:02:01,682
+But no one heard it.
+
+52
+00:02:02,302 --> 00:02:04,110
+And then the mountain woke up.
+
+53
+00:02:04,730 --> 00:02:05,981
+When was it?
+
+54
+00:02:06,001 --> 00:02:08,602
+Usually we read: August 24th.
+
+55
+00:02:08,622 --> 00:02:11,937
+But in 2018 a charcoal inscription was
+
+56
+00:02:11,957 --> 00:02:14,240
+found, dated mid-October.
+
+57
+00:02:14,860 --> 00:02:17,590
+Many scholars now think the eruption
+
+58
+00:02:17,610 --> 00:02:19,172
+happened in autumn.
+
+59
+00:02:19,192 --> 00:02:20,891
+But sources disagree.
+
+60
+00:02:20,911 --> 00:02:23,848
+Remember: we don't know the exact date.
+
+61
+00:02:24,468 --> 00:02:26,766
+Around one in the afternoon a huge cloud
+
+62
+00:02:26,786 --> 00:02:28,294
+rises above the mountain.
+
+63
+00:02:28,314 --> 00:02:30,823
+The scholar Pliny's nephew will later write:
+
+64
+00:02:30,843 --> 00:02:32,456
+it looked like a pine tree.
+
+65
+00:02:33,076 --> 00:02:36,451
+A trunk going up, and branches spreading at
+
+66
+00:02:36,471 --> 00:02:37,318
+the top.
+
+67
+00:02:37,338 --> 00:02:40,207
+Today such eruptions are even called
+
+68
+00:02:40,227 --> 00:02:41,074
+Plinian.
+
+69
+00:02:41,694 --> 00:02:44,099
+The wind carries the cloud straight toward
+
+70
+00:02:44,119 --> 00:02:44,732
+Pompeii.
+
+71
+00:02:44,752 --> 00:02:46,999
+And pumice starts falling from the sky:
+
+72
+00:02:47,019 --> 00:02:48,212
+light grey pebbles.
+
+73
+00:02:48,832 --> 00:02:51,198
+Mistake number 2: staying and waiting it
+
+74
+00:02:51,218 --> 00:02:51,632
+out.
+
+75
+00:02:54,352 --> 00:02:56,057
+But back to that day.
+
+76
+00:02:56,077 --> 00:02:58,335
+Pumice falls hour after hour.
+
+77
+00:02:58,355 --> 00:03:00,130
+It's as dark as night.
+
+78
+00:03:00,150 --> 00:03:01,855
+People light torches.
+
+79
+00:03:02,475 --> 00:03:05,629
+Many run at once, with children and sacks,
+
+80
+00:03:05,649 --> 00:03:08,113
+along the roads out of the city.
+
+81
+00:03:08,133 --> 00:03:11,218
+And here's the key: most of them probably
+
+82
+00:03:11,238 --> 00:03:12,115
+survived.
+
+83
+00:03:12,735 --> 00:03:13,684
+Others stayed.
+
+84
+00:03:13,704 --> 00:03:14,760
+To hide at home.
+
+85
+00:03:14,780 --> 00:03:16,320
+To save their belongings.
+
+86
+00:03:16,340 --> 00:03:17,343
+To wait it out.
+
+87
+00:03:17,363 --> 00:03:19,334
+The pebbles are light, after all.
+
+88
+00:03:19,354 --> 00:03:20,733
+What harm can they do?
+
+89
+00:03:21,353 --> 00:03:23,897
+You'd think home is the safest place.
+
+90
+00:03:23,917 --> 00:03:26,712
+But Pompeii's roofs weren't built to hold
+
+91
+00:03:26,732 --> 00:03:27,837
+tons of stone.
+
+92
+00:03:28,457 --> 00:03:30,420
+But the pumice layer grows.
+
+93
+00:03:30,440 --> 00:03:32,018
+More than two metres.
+
+94
+00:03:32,038 --> 00:03:34,065
+Roofs give way and collapse.
+
+95
+00:03:34,685 --> 00:03:37,364
+Pumice fell all evening and all night.
+
+96
+00:03:37,384 --> 00:03:40,385
+By new estimates, the eruption lasted about
+
+97
+00:03:40,405 --> 00:03:41,220
+32 hours.
+
+98
+00:03:41,240 --> 00:03:44,241
+There was plenty of time to leave, but with
+
+99
+00:03:44,261 --> 00:03:46,490
+every hour the road got harder.
+
+100
+00:03:47,110 --> 00:03:49,928
+Meanwhile in Misenum, across the bay, the
+
+101
+00:03:49,948 --> 00:03:52,576
+fleet admiral Pliny the Elder sees the
+
+102
+00:03:52,596 --> 00:03:53,207
+cloud.
+
+103
+00:03:53,227 --> 00:03:55,919
+He's a scholar and wants a closer look.
+
+104
+00:03:56,539 --> 00:03:59,487
+Then a note arrives: friends at the foot of
+
+105
+00:03:59,507 --> 00:04:01,382
+the mountain ask for help.
+
+106
+00:04:01,402 --> 00:04:04,098
+And Pliny sends out big ships to rescue
+
+107
+00:04:04,118 --> 00:04:04,793
+people.
+
+108
+00:04:05,413 --> 00:04:08,218
+But the shore is blocked by stones and ash,
+
+109
+00:04:08,238 --> 00:04:10,021
+and landing is impossible.
+
+110
+00:04:10,041 --> 00:04:12,245
+He sails to Stabiae, to a friend.
+
+111
+00:04:12,265 --> 00:04:14,709
+He says: "Fortune favours the brave."
+
+112
+00:04:15,329 --> 00:04:18,137
+At night pumice fills the courtyard so that
+
+113
+00:04:18,157 --> 00:04:20,423
+you can no longer leave the house.
+
+114
+00:04:20,443 --> 00:04:23,311
+The next day Pliny the Elder will die on the
+
+115
+00:04:23,331 --> 00:04:23,912
+shore.
+
+116
+00:04:24,533 --> 00:04:26,721
+Even an experienced admiral couldn't get
+
+117
+00:04:26,741 --> 00:04:27,173
+away.
+
+118
+00:04:27,193 --> 00:04:29,531
+Let alone those who sat at home waiting for
+
+119
+00:04:29,551 --> 00:04:30,435
+it all to end.
+
+120
+00:04:31,055 --> 00:04:34,069
+Mistake number 3: leaving too late, and with
+
+121
+00:04:34,089 --> 00:04:35,017
+belongings.
+
+122
+00:04:37,737 --> 00:04:40,993
+Archaeologists often find coins, jewelry and
+
+123
+00:04:41,013 --> 00:04:42,699
+keys beside the dead.
+
+124
+00:04:42,719 --> 00:04:45,838
+People took their most valuable things and
+
+125
+00:04:45,858 --> 00:04:47,203
+hoped to return.
+
+126
+00:04:47,823 --> 00:04:50,258
+Some residents tried to flee at night or
+
+127
+00:04:50,278 --> 00:04:52,824
+before dawn, over a thick layer of pumice,
+
+128
+00:04:52,844 --> 00:04:53,940
+torches in hand.
+
+129
+00:04:53,960 --> 00:04:55,725
+But it was already too late.
+
+130
+00:04:56,345 --> 00:04:59,374
+Then came a death you can't see from afar.
+
+131
+00:04:59,394 --> 00:05:02,555
+A pyroclastic flow: a cloud of scorching gas
+
+132
+00:05:02,575 --> 00:05:03,350
+and ash.
+
+133
+00:05:03,370 --> 00:05:06,200
+It races down the slope faster than any
+
+134
+00:05:06,220 --> 00:05:06,863
+horse.
+
+135
+00:05:07,483 --> 00:05:09,890
+First the flow covers Herculaneum, the
+
+136
+00:05:09,910 --> 00:05:11,797
+neighbouring town by the sea.
+
+137
+00:05:11,817 --> 00:05:14,398
+People waited for rescue on the shore, in
+
+138
+00:05:14,418 --> 00:05:15,496
+the boat sheds.
+
+139
+00:05:16,116 --> 00:05:18,634
+Archaeologists found almost three hundred
+
+140
+00:05:18,654 --> 00:05:19,762
+skeletons there.
+
+141
+00:05:19,782 --> 00:05:22,469
+They stayed together, waiting for ships that
+
+142
+00:05:22,489 --> 00:05:23,315
+never came.
+
+143
+00:05:23,935 --> 00:05:26,169
+And on the morning of the second day, at
+
+144
+00:05:26,189 --> 00:05:28,269
+about seven o'clock, the flow reaches
+
+145
+00:05:28,289 --> 00:05:28,884
+Pompeii.
+
+146
+00:05:28,904 --> 00:05:31,137
+Those who didn't leave will never leave.
+
+147
+00:05:31,758 --> 00:05:34,230
+The lava never reached the city.
+
+148
+00:05:34,250 --> 00:05:37,553
+People were buried by ash and scorching gas.
+
+149
+00:05:37,573 --> 00:05:40,737
+The bodies decayed, leaving hollows in the
+
+150
+00:05:40,757 --> 00:05:41,291
+ash.
+
+151
+00:05:41,911 --> 00:05:45,276
+In 1863 the archaeologist Giuseppe Fiorelli
+
+152
+00:05:45,296 --> 00:05:48,013
+poured plaster into these hollows.
+
+153
+00:05:48,033 --> 00:05:50,966
+That's how the famous casts appeared.
+
+154
+00:05:51,586 --> 00:05:54,075
+These casts are still kept in Pompeii.
+
+155
+00:05:54,095 --> 00:05:55,508
+They aren't statues.
+
+156
+00:05:55,528 --> 00:05:58,256
+They are the actual shapes of people, left
+
+157
+00:05:58,276 --> 00:05:59,152
+by the ash.
+
+158
+00:05:59,772 --> 00:06:01,560
+And now, as promised.
+
+159
+00:06:01,580 --> 00:06:03,586
+The last day of Pompeii.
+
+160
+00:06:03,606 --> 00:06:04,309
+Watch.
+
+161
+00:06:25,729 --> 00:06:28,814
+The city disappeared under several metres of
+
+162
+00:06:28,834 --> 00:06:29,332
+ash.
+
+163
+00:06:29,352 --> 00:06:31,531
+Its name was almost forgotten.
+
+164
+00:06:31,551 --> 00:06:33,795
+For almost seventeen centuries.
+
+165
+00:06:34,415 --> 00:06:36,965
+In 1748 excavations began here.
+
+166
+00:06:36,985 --> 00:06:40,343
+And the city appeared again, with streets,
+
+167
+00:06:40,363 --> 00:06:43,867
+bread in the ovens and writing on the walls.
+
+168
+00:06:44,487 --> 00:06:46,658
+Scientists have found the remains of more
+
+169
+00:06:46,678 --> 00:06:47,973
+than a thousand people.
+
+170
+00:06:47,993 --> 00:06:49,969
+In total, about two thousand died, by
+
+171
+00:06:49,989 --> 00:06:50,651
+estimates.
+
+172
+00:06:51,271 --> 00:06:53,761
+A surprising fact: many survived.
+
+173
+00:06:53,781 --> 00:06:56,815
+Historian Steven Tuck found families from
+
+174
+00:06:56,835 --> 00:06:59,461
+Pompeii in Naples and nearby towns.
+
+175
+00:06:59,481 --> 00:07:02,107
+They left in time and started over.
+
+176
+00:07:02,727 --> 00:07:04,440
+So what destroyed Pompeii?
+
+177
+00:07:04,460 --> 00:07:06,635
+Let's put the 3 mistakes together.
+
+178
+00:07:07,255 --> 00:07:09,855
+First: not believing the signs, the
+
+179
+00:07:09,875 --> 00:07:13,012
+earthquake and tremors before the eruption.
+
+180
+00:07:13,632 --> 00:07:16,167
+Second: waiting it out at home while pumice
+
+181
+00:07:16,187 --> 00:07:17,961
+buried the roofs and streets.
+
+182
+00:07:18,581 --> 00:07:20,979
+Third: leaving too late, with belongings,
+
+183
+00:07:20,999 --> 00:07:23,020
+when the road was already blocked.
+
+184
+00:07:23,640 --> 00:07:26,110
+None of these mistakes was foolish.
+
+185
+00:07:26,130 --> 00:07:29,175
+People did what seemed reasonable: protected
+
+186
+00:07:29,195 --> 00:07:31,155
+their homes, waited, hoped.
+
+187
+00:07:31,775 --> 00:07:34,427
+Pompeii's main lesson is simple: when
+
+188
+00:07:34,447 --> 00:07:37,359
+disaster is near, time is worth more than
+
+189
+00:07:37,379 --> 00:07:38,401
+possessions.
+
+190
+00:07:39,021 --> 00:07:41,830
+Which mistake do you think was the worst?
+
+191
+00:07:41,850 --> 00:07:43,591
+Tell us in the comments.
+
+192
+00:07:44,211 --> 00:07:46,063
+Subscribe to PastSpark.
+
+193
+00:07:46,083 --> 00:07:49,252
+Next time I'll investigate another mystery
+
+194
+00:07:49,272 --> 00:07:50,291
+of history.

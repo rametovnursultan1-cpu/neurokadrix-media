@@ -1,0 +1,823 @@
+1
+00:00:00,500 --> 00:00:02,195
+Eine sonnige Stadt.
+
+2
+00:00:02,215 --> 00:00:05,028
+Ein Markt, Wein, Brot in den Öfen.
+
+3
+00:00:05,048 --> 00:00:06,893
+Und darüber ein Berg.
+
+4
+00:00:06,913 --> 00:00:09,950
+Der Stadt bleibt weniger als ein Tag.
+
+5
+00:00:10,570 --> 00:00:11,635
+Ich heiße Gur.
+
+6
+00:00:11,655 --> 00:00:13,565
+Ich komme aus der Steinzeit.
+
+7
+00:00:13,585 --> 00:00:15,615
+Meine Berge explodieren nicht.
+
+8
+00:00:15,635 --> 00:00:16,399
+Meistens.
+
+9
+00:00:17,019 --> 00:00:19,332
+Heute finde ich heraus, warum Tausende
+
+10
+00:00:19,352 --> 00:00:21,888
+Menschen in Pompeji nicht entkamen, obwohl
+
+11
+00:00:21,908 --> 00:00:23,499
+sie viele Stunden hatten.
+
+12
+00:00:24,119 --> 00:00:26,561
+Pompeji ging nicht wegen eines einzigen
+
+13
+00:00:26,581 --> 00:00:27,535
+Berges unter.
+
+14
+00:00:27,555 --> 00:00:29,883
+Die Bewohner machten 3 fatale Fehler.
+
+15
+00:00:29,903 --> 00:00:31,887
+Und jeder davon war vermeidbar.
+
+16
+00:00:32,507 --> 00:00:35,107
+Und am Ende siehst du den letzten Tag der
+
+17
+00:00:35,127 --> 00:00:36,854
+Stadt in zwanzig Sekunden.
+
+18
+00:00:36,874 --> 00:00:39,184
+Von der ersten Wolke bis zur Stille.
+
+19
+00:00:39,804 --> 00:00:43,265
+Italien, die Küste der Bucht von Neapel.
+
+20
+00:00:43,285 --> 00:00:44,689
+Das Jahr 79 n.
+
+21
+00:00:44,709 --> 00:00:45,322
+Chr.
+
+22
+00:00:45,342 --> 00:00:48,723
+Pompeji ist eine reiche römische Stadt.
+
+23
+00:00:49,343 --> 00:00:52,074
+Straßen mit Trittsteinen, Thermen, ein
+
+24
+00:00:52,094 --> 00:00:54,039
+Theater, ein Amphitheater.
+
+25
+00:00:54,059 --> 00:00:57,117
+Und an den Wänden Schrift: Werbung, Wahlen,
+
+26
+00:00:57,137 --> 00:00:57,772
+Witze.
+
+27
+00:00:58,392 --> 00:01:00,298
+Über der Stadt steht der Vesuv.
+
+28
+00:01:00,318 --> 00:01:02,555
+Ein grüner Berg mit Weinbergen an den
+
+29
+00:01:02,575 --> 00:01:03,161
+Hängen.
+
+30
+00:01:03,181 --> 00:01:05,472
+Nur wenige hielten ihn für gefährlich.
+
+31
+00:01:06,092 --> 00:01:08,637
+Rund um die Stadt lagen Villen, Gärten und
+
+32
+00:01:08,657 --> 00:01:09,529
+Werkstätten.
+
+33
+00:01:09,549 --> 00:01:11,982
+Hier stellte man die berühmte Fischsauce
+
+34
+00:01:12,002 --> 00:01:14,379
+Garum her, die weit über Pompeji hinaus
+
+35
+00:01:14,399 --> 00:01:15,271
+bekannt war.
+
+36
+00:01:15,891 --> 00:01:18,581
+Der letzte große Ausbruch des Vesuvs lag so
+
+37
+00:01:18,601 --> 00:01:20,945
+lange zurück, dass sich niemand daran
+
+38
+00:01:20,965 --> 00:01:21,752
+erinnerte.
+
+39
+00:01:21,772 --> 00:01:24,289
+Forscher, die Vulkane beobachten, gab es
+
+40
+00:01:24,309 --> 00:01:25,499
+damals gar nicht.
+
+41
+00:01:26,119 --> 00:01:28,699
+Fehler Nummer 1: den Zeichen nicht glauben.
+
+42
+00:01:31,419 --> 00:01:33,959
+Doch siebzehn Jahre zuvor, im Jahr 62 n.
+
+43
+00:01:33,979 --> 00:01:36,577
+Chr., wurde die Stadt schwer erschüttert.
+
+44
+00:01:36,597 --> 00:01:39,196
+Ein Erdbeben zerstörte Häuser und Tempel.
+
+45
+00:01:39,816 --> 00:01:41,839
+Pompeji wurde noch repariert.
+
+46
+00:01:41,859 --> 00:01:44,562
+Hämmer klopften, Bauleute trugen Steine.
+
+47
+00:01:44,582 --> 00:01:47,161
+Die Leute glaubten, das Schlimmste sei
+
+48
+00:01:47,181 --> 00:01:47,842
+vorbei.
+
+49
+00:01:48,462 --> 00:01:50,896
+Kurz vor dem Ausbruch bebte die Erde, wie
+
+50
+00:01:50,916 --> 00:01:53,350
+Plinius der Jüngere schrieb, mehrere Tage
+
+51
+00:01:53,370 --> 00:01:53,841
+lang.
+
+52
+00:01:53,861 --> 00:01:56,459
+Doch in Kampanien waren Erdstöße normal, und
+
+53
+00:01:56,479 --> 00:01:58,095
+kaum jemand fürchtete sie.
+
+54
+00:01:58,715 --> 00:01:59,966
+Der Berg warnte.
+
+55
+00:01:59,986 --> 00:02:01,682
+Aber niemand hörte hin.
+
+56
+00:02:02,302 --> 00:02:04,110
+Und dann erwachte der Berg.
+
+57
+00:02:04,730 --> 00:02:05,911
+Wann war es?
+
+58
+00:02:05,931 --> 00:02:07,712
+Meist liest man: 24.
+
+59
+00:02:07,732 --> 00:02:08,537
+August.
+
+60
+00:02:08,557 --> 00:02:11,989
+Doch 2018 fand man eine Kohleinschrift mit
+
+61
+00:02:12,009 --> 00:02:14,240
+einem Datum Mitte Oktober.
+
+62
+00:02:14,860 --> 00:02:17,446
+Viele Forscher glauben jetzt, der Ausbruch
+
+63
+00:02:17,466 --> 00:02:18,862
+fand im Herbst statt.
+
+64
+00:02:18,882 --> 00:02:21,128
+Aber die Quellen widersprechen sich.
+
+65
+00:02:21,148 --> 00:02:23,848
+Merk dir: Das genaue Datum kennen wir nicht.
+
+66
+00:02:24,468 --> 00:02:26,673
+Gegen ein Uhr mittags steigt eine riesige
+
+67
+00:02:26,693 --> 00:02:28,057
+Wolke über dem Berg auf.
+
+68
+00:02:28,077 --> 00:02:30,380
+Der Neffe des Gelehrten Plinius wird später
+
+69
+00:02:30,400 --> 00:02:32,456
+schreiben: Sie sah aus wie eine Pinie.
+
+70
+00:02:33,076 --> 00:02:36,079
+Ein Stamm, der aufsteigt, und oben breiten
+
+71
+00:02:36,099 --> 00:02:37,262
+sich Äste aus.
+
+72
+00:02:37,282 --> 00:02:40,022
+Heute nennt man solche Ausbrüche sogar
+
+73
+00:02:40,042 --> 00:02:41,074
+plinianisch.
+
+74
+00:02:41,694 --> 00:02:43,800
+Der Wind trägt die Wolke direkt nach
+
+75
+00:02:43,820 --> 00:02:44,438
+Pompeji.
+
+76
+00:02:44,458 --> 00:02:46,936
+Und Bimsstein beginnt vom Himmel zu fallen:
+
+77
+00:02:46,956 --> 00:02:48,212
+hellgraue Steinchen.
+
+78
+00:02:48,832 --> 00:02:51,632
+Fehler Nummer 2: bleiben und abwarten.
+
+79
+00:02:54,352 --> 00:02:55,960
+Doch zurück zu jenem Tag.
+
+80
+00:02:55,980 --> 00:02:58,262
+Der Bimsstein fällt Stunde um Stunde.
+
+81
+00:02:58,282 --> 00:03:00,058
+Es ist dunkel wie die Nacht.
+
+82
+00:03:00,078 --> 00:03:01,855
+Die Leute zünden Fackeln an.
+
+83
+00:03:02,475 --> 00:03:05,264
+Viele fliehen sofort, mit Kindern und
+
+84
+00:03:05,284 --> 00:03:08,142
+Säcken, auf den Straßen aus der Stadt.
+
+85
+00:03:08,162 --> 00:03:11,225
+Und hier der Kern: Die meisten haben wohl
+
+86
+00:03:11,245 --> 00:03:12,115
+überlebt.
+
+87
+00:03:12,735 --> 00:03:13,596
+Andere blieben.
+
+88
+00:03:13,616 --> 00:03:15,218
+Um sich zu Hause zu verstecken.
+
+89
+00:03:15,238 --> 00:03:16,747
+Um ihr Hab und Gut zu retten.
+
+90
+00:03:16,767 --> 00:03:17,581
+Um abzuwarten.
+
+91
+00:03:17,601 --> 00:03:19,111
+Die Steinchen sind ja leicht.
+
+92
+00:03:19,131 --> 00:03:20,733
+Was können sie schon anrichten?
+
+93
+00:03:21,353 --> 00:03:23,434
+Man könnte meinen, das Zuhause sei der
+
+94
+00:03:23,454 --> 00:03:24,335
+sicherste Ort.
+
+95
+00:03:24,355 --> 00:03:26,687
+Doch Pompejis Dächer waren nicht für Tonnen
+
+96
+00:03:26,707 --> 00:03:27,837
+von Gestein gebaut.
+
+97
+00:03:28,457 --> 00:03:30,629
+Doch die Bimssteinschicht wächst.
+
+98
+00:03:30,649 --> 00:03:31,814
+Über zwei Meter.
+
+99
+00:03:31,834 --> 00:03:34,065
+Dächer geben nach und stürzen ein.
+
+100
+00:03:34,685 --> 00:03:37,098
+Bimsstein fiel den ganzen Abend und die
+
+101
+00:03:37,118 --> 00:03:38,003
+ganze Nacht.
+
+102
+00:03:38,023 --> 00:03:40,662
+Nach neuen Schätzungen dauerte der Ausbruch
+
+103
+00:03:40,682 --> 00:03:41,794
+etwa 32 Stunden.
+
+104
+00:03:41,814 --> 00:03:44,227
+Es blieb viel Zeit zur Flucht, aber mit
+
+105
+00:03:44,247 --> 00:03:46,490
+jeder Stunde wurde der Weg schwerer.
+
+106
+00:03:47,110 --> 00:03:49,211
+Währenddessen sieht in Misenum, auf der
+
+107
+00:03:49,231 --> 00:03:51,529
+anderen Seite der Bucht, der Flottenadmiral
+
+108
+00:03:51,549 --> 00:03:53,157
+Plinius der Ältere die Wolke.
+
+109
+00:03:53,177 --> 00:03:55,425
+Er ist Gelehrter und will sie aus der Nähe
+
+110
+00:03:55,445 --> 00:03:55,919
+sehen.
+
+111
+00:03:56,539 --> 00:03:59,144
+Dann trifft eine Nachricht ein: Freunde am
+
+112
+00:03:59,164 --> 00:04:01,141
+Fuß des Berges bitten um Hilfe.
+
+113
+00:04:01,161 --> 00:04:03,480
+Und Plinius schickt große Schiffe, um
+
+114
+00:04:03,500 --> 00:04:04,793
+Menschen zu retten.
+
+115
+00:04:05,413 --> 00:04:07,762
+Doch die Küste ist von Steinen und Asche
+
+116
+00:04:07,782 --> 00:04:10,024
+versperrt, eine Landung ist unmöglich.
+
+117
+00:04:10,044 --> 00:04:12,393
+Er segelt nach Stabiae, zu einem Freund.
+
+118
+00:04:12,413 --> 00:04:14,709
+Er sagt: „Dem Mutigen hilft das Glück."
+
+119
+00:04:15,329 --> 00:04:17,918
+Nachts füllt der Bimsstein den Hof so, dass
+
+120
+00:04:17,938 --> 00:04:20,305
+man das Haus nicht mehr verlassen kann.
+
+121
+00:04:20,325 --> 00:04:22,858
+Am nächsten Tag wird Plinius der Ältere am
+
+122
+00:04:22,878 --> 00:04:23,912
+Strand sterben.
+
+123
+00:04:24,533 --> 00:04:26,347
+Selbst ein erfahrener Admiral kam nicht mehr
+
+124
+00:04:26,367 --> 00:04:26,652
+weg.
+
+125
+00:04:26,672 --> 00:04:28,333
+Wie sollte es dann denen ergehen, die zu
+
+126
+00:04:28,353 --> 00:04:29,862
+Hause saßen und warteten, dass alles
+
+127
+00:04:29,882 --> 00:04:30,435
+vorbeigeht?
+
+128
+00:04:31,055 --> 00:04:34,235
+Fehler Nummer 3: zu spät fliehen, und mit
+
+129
+00:04:34,255 --> 00:04:35,017
+Gepäck.
+
+130
+00:04:37,737 --> 00:04:40,409
+Neben den Toten finden Archäologen oft
+
+131
+00:04:40,429 --> 00:04:42,588
+Münzen, Schmuck und Schlüssel.
+
+132
+00:04:42,608 --> 00:04:45,601
+Die Menschen nahmen das Wertvollste mit und
+
+133
+00:04:45,621 --> 00:04:47,203
+hofften auf Rückkehr.
+
+134
+00:04:47,823 --> 00:04:49,670
+Manche versuchten, nachts oder im
+
+135
+00:04:49,690 --> 00:04:51,890
+Morgengrauen zu fliehen, über eine dicke
+
+136
+00:04:51,910 --> 00:04:54,211
+Bimssteinschicht, mit Fackeln in der Hand.
+
+137
+00:04:54,231 --> 00:04:55,725
+Aber es war schon zu spät.
+
+138
+00:04:56,345 --> 00:04:58,722
+Dann kam ein Tod, den man aus der Ferne
+
+139
+00:04:58,742 --> 00:04:59,615
+nicht sieht.
+
+140
+00:04:59,635 --> 00:05:02,124
+Ein pyroklastischer Strom: eine Wolke aus
+
+141
+00:05:02,144 --> 00:05:03,685
+glühendem Gas und Asche.
+
+142
+00:05:03,705 --> 00:05:06,305
+Er rast den Hang hinab, schneller als jedes
+
+143
+00:05:06,325 --> 00:05:06,863
+Pferd.
+
+144
+00:05:07,483 --> 00:05:10,045
+Zuerst bedeckt der Strom Herculaneum, die
+
+145
+00:05:10,065 --> 00:05:11,479
+Nachbarstadt am Meer.
+
+146
+00:05:11,499 --> 00:05:14,119
+Die Menschen warteten am Ufer auf Rettung,
+
+147
+00:05:14,139 --> 00:05:15,496
+in den Bootshäusern.
+
+148
+00:05:16,116 --> 00:05:18,637
+Archäologen fanden dort fast dreihundert
+
+149
+00:05:18,657 --> 00:05:19,388
+Skelette.
+
+150
+00:05:19,408 --> 00:05:21,755
+Sie blieben zusammen und warteten auf
+
+151
+00:05:21,775 --> 00:05:23,315
+Schiffe, die nie kamen.
+
+152
+00:05:23,935 --> 00:05:26,196
+Und am Morgen des zweiten Tages, gegen
+
+153
+00:05:26,216 --> 00:05:28,531
+sieben Uhr, erreicht der Strom Pompeji.
+
+154
+00:05:28,551 --> 00:05:31,137
+Wer nicht gegangen war, wird nie mehr gehen.
+
+155
+00:05:31,758 --> 00:05:33,793
+Die Lava erreichte die Stadt nie.
+
+156
+00:05:33,813 --> 00:05:36,403
+Die Menschen wurden von Asche und glühendem
+
+157
+00:05:36,423 --> 00:05:37,347
+Gas begraben.
+
+158
+00:05:37,367 --> 00:05:39,680
+Die Körper vergingen, und in der Asche
+
+159
+00:05:39,700 --> 00:05:41,291
+blieben Hohlräume zurück.
+
+160
+00:05:41,911 --> 00:05:45,553
+1863 goss der Archäologe Giuseppe Fiorelli
+
+161
+00:05:45,573 --> 00:05:47,782
+Gips in diese Hohlräume.
+
+162
+00:05:47,802 --> 00:05:50,966
+So entstanden die berühmten Abgüsse.
+
+163
+00:05:51,586 --> 00:05:53,622
+Diese Abgüsse werden bis heute in Pompeji
+
+164
+00:05:53,642 --> 00:05:54,308
+aufbewahrt.
+
+165
+00:05:54,328 --> 00:05:56,364
+Es sind keine Statuen, sondern die echten
+
+166
+00:05:56,384 --> 00:05:58,512
+Körperformen von Menschen, hinterlassen von
+
+167
+00:05:58,532 --> 00:05:59,152
+der Asche.
+
+168
+00:05:59,772 --> 00:06:01,661
+Und jetzt, wie versprochen.
+
+169
+00:06:01,681 --> 00:06:03,570
+Der letzte Tag von Pompeji.
+
+170
+00:06:03,590 --> 00:06:04,309
+Sieh zu.
+
+171
+00:06:25,729 --> 00:06:28,485
+Die Stadt verschwand unter mehreren Metern
+
+172
+00:06:28,505 --> 00:06:29,088
+Asche.
+
+173
+00:06:29,108 --> 00:06:31,623
+Ihr Name geriet fast in Vergessenheit.
+
+174
+00:06:31,643 --> 00:06:33,795
+Fast siebzehn Jahrhunderte lang.
+
+175
+00:06:34,415 --> 00:06:37,222
+1748 begannen hier die Ausgrabungen.
+
+176
+00:06:37,242 --> 00:06:40,545
+Und die Stadt erschien wieder, mit Straßen,
+
+177
+00:06:40,565 --> 00:06:43,867
+Brot in den Öfen und Schrift an den Wänden.
+
+178
+00:06:44,487 --> 00:06:46,559
+Forscher haben die Überreste von mehr als
+
+179
+00:06:46,579 --> 00:06:47,954
+tausend Menschen gefunden.
+
+180
+00:06:47,974 --> 00:06:49,907
+Insgesamt starben schätzungsweise etwa
+
+181
+00:06:49,927 --> 00:06:50,651
+zweitausend.
+
+182
+00:06:51,271 --> 00:06:53,377
+Eine überraschende Tatsache: Viele
+
+183
+00:06:53,397 --> 00:06:54,217
+überlebten.
+
+184
+00:06:54,237 --> 00:06:56,903
+Der Historiker Steven Tuck fand Familien aus
+
+185
+00:06:56,923 --> 00:06:59,589
+Pompeji in Neapel und den umliegenden Orten.
+
+186
+00:06:59,609 --> 00:07:02,107
+Sie gingen rechtzeitig und fingen neu an.
+
+187
+00:07:02,727 --> 00:07:04,588
+Was hat Pompeji also zerstört?
+
+188
+00:07:04,608 --> 00:07:06,635
+Fassen wir die 3 Fehler zusammen.
+
+189
+00:07:07,255 --> 00:07:10,030
+Der erste: den Zeichen nicht glauben, dem
+
+190
+00:07:10,050 --> 00:07:13,012
+Erdbeben und den Erdstößen vor dem Ausbruch.
+
+191
+00:07:13,632 --> 00:07:15,787
+Der zweite: zu Hause abwarten, während
+
+192
+00:07:15,807 --> 00:07:17,961
+Bimsstein Dächer und Straßen bedeckte.
+
+193
+00:07:18,581 --> 00:07:21,237
+Der dritte: zu spät fliehen, mit Gepäck, als
+
+194
+00:07:21,257 --> 00:07:23,020
+der Weg schon versperrt war.
+
+195
+00:07:23,640 --> 00:07:25,755
+Keiner dieser Fehler war dumm.
+
+196
+00:07:25,775 --> 00:07:28,643
+Die Menschen taten, was vernünftig schien:
+
+197
+00:07:28,663 --> 00:07:31,155
+ihr Haus schützen, abwarten, hoffen.
+
+198
+00:07:31,775 --> 00:07:34,879
+Pompejis wichtigste Lehre ist einfach: Wenn
+
+199
+00:07:34,899 --> 00:07:37,670
+Gefahr nah ist, ist Zeit mehr wert als
+
+200
+00:07:37,690 --> 00:07:38,401
+Besitz.
+
+201
+00:07:39,021 --> 00:07:41,087
+Welcher Fehler war Ihrer Meinung nach der
+
+202
+00:07:41,107 --> 00:07:41,783
+schlimmste?
+
+203
+00:07:41,803 --> 00:07:43,591
+Schreiben Sie es in die Kommentare.
+
+204
+00:07:44,211 --> 00:07:45,685
+Abonniere PastSpark.
+
+205
+00:07:45,705 --> 00:07:48,673
+Beim nächsten Mal erforsche ich ein weiteres
+
+206
+00:07:48,693 --> 00:07:50,291
+Rätsel der Geschichte.

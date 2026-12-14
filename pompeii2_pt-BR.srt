@@ -1,0 +1,783 @@
+1
+00:00:00,500 --> 00:00:02,404
+Uma cidade ensolarada.
+
+2
+00:00:02,424 --> 00:00:05,215
+Um mercado, vinho, pão nos fornos.
+
+3
+00:00:05,235 --> 00:00:07,508
+E acima dela, uma montanha.
+
+4
+00:00:07,528 --> 00:00:09,950
+A cidade tem menos de um dia.
+
+5
+00:00:10,570 --> 00:00:11,672
+Meu nome é Gur.
+
+6
+00:00:11,692 --> 00:00:13,504
+Eu venho da Idade da Pedra.
+
+7
+00:00:13,524 --> 00:00:15,512
+Minhas montanhas não explodem.
+
+8
+00:00:15,532 --> 00:00:16,399
+Geralmente.
+
+9
+00:00:17,019 --> 00:00:19,527
+Hoje vou descobrir por que milhares de
+
+10
+00:00:19,547 --> 00:00:22,115
+pessoas em Pompeia não escaparam, mesmo
+
+11
+00:00:22,135 --> 00:00:23,499
+tendo muitas horas.
+
+12
+00:00:24,119 --> 00:00:26,508
+Pompeia não caiu por causa de uma única
+
+13
+00:00:26,528 --> 00:00:27,237
+montanha.
+
+14
+00:00:27,257 --> 00:00:29,758
+Seus habitantes cometeram 3 erros fatais.
+
+15
+00:00:29,778 --> 00:00:31,887
+E cada um deles podia ser evitado.
+
+16
+00:00:32,507 --> 00:00:35,456
+E no final você verá o último dia da cidade
+
+17
+00:00:35,476 --> 00:00:36,846
+em vinte segundos.
+
+18
+00:00:36,866 --> 00:00:39,184
+Da primeira nuvem até o silêncio.
+
+19
+00:00:39,804 --> 00:00:43,500
+Itália, costa da baía de Nápoles.
+
+20
+00:00:43,520 --> 00:00:45,007
+Ano 79 d.C.
+
+21
+00:00:45,027 --> 00:00:48,723
+Pompeia é uma rica cidade romana.
+
+22
+00:00:49,343 --> 00:00:52,205
+Ruas com pedras de travessia, termas, um
+
+23
+00:00:52,225 --> 00:00:53,908
+teatro, um anfiteatro.
+
+24
+00:00:53,928 --> 00:00:57,051
+E nas paredes, escritos: anúncios, eleições,
+
+25
+00:00:57,071 --> 00:00:57,772
+piadas.
+
+26
+00:00:58,392 --> 00:01:00,351
+Sobre a cidade está o Vesúvio.
+
+27
+00:01:00,371 --> 00:01:02,621
+Uma montanha verde com vinhedos nas
+
+28
+00:01:02,641 --> 00:01:03,377
+encostas.
+
+29
+00:01:03,397 --> 00:01:05,472
+Poucos achavam que era perigosa.
+
+30
+00:01:06,092 --> 00:01:08,927
+Em volta da cidade havia vilas, jardins e
+
+31
+00:01:08,947 --> 00:01:09,752
+oficinas.
+
+32
+00:01:09,772 --> 00:01:12,607
+Aqui se fazia o famoso garum, um molho de
+
+33
+00:01:12,627 --> 00:01:15,271
+peixe conhecido muito além de Pompeia.
+
+34
+00:01:15,891 --> 00:01:18,648
+A última grande erupção do Vesúvio foi há
+
+35
+00:01:18,668 --> 00:01:21,426
+tanto tempo que ninguém se lembrava dela.
+
+36
+00:01:21,446 --> 00:01:24,142
+Naquela época, não havia cientistas para
+
+37
+00:01:24,162 --> 00:01:25,499
+monitorar vulcões.
+
+38
+00:01:26,119 --> 00:01:28,699
+Erro número 1: não acreditar nos sinais.
+
+39
+00:01:31,419 --> 00:01:34,240
+Mas dezessete anos antes, em 62 d.C., a
+
+40
+00:01:34,260 --> 00:01:36,421
+cidade foi duramente abalada.
+
+41
+00:01:36,441 --> 00:01:39,196
+Um terremoto destruiu casas e templos.
+
+42
+00:01:39,816 --> 00:01:42,156
+Pompeia ainda estava sendo reconstruída.
+
+43
+00:01:42,176 --> 00:01:44,356
+Martelos batiam, operários carregavam
+
+44
+00:01:44,376 --> 00:01:44,946
+pedras.
+
+45
+00:01:44,966 --> 00:01:47,199
+As pessoas achavam que o pior já tinha
+
+46
+00:01:47,219 --> 00:01:47,842
+passado.
+
+47
+00:01:48,462 --> 00:01:50,784
+Pouco antes da erupção, como escreveu
+
+48
+00:01:50,804 --> 00:01:53,411
+Plínio, o Jovem, a terra tremeu por vários
+
+49
+00:01:53,431 --> 00:01:53,925
+dias.
+
+50
+00:01:53,945 --> 00:01:56,553
+Mas na Campânia os tremores eram comuns, e
+
+51
+00:01:56,573 --> 00:01:58,095
+quase ninguém os temia.
+
+52
+00:01:58,715 --> 00:02:00,189
+A montanha avisou.
+
+53
+00:02:00,209 --> 00:02:01,682
+Mas ninguém ouviu.
+
+54
+00:02:02,302 --> 00:02:04,110
+E então a montanha acordou.
+
+55
+00:02:04,730 --> 00:02:05,746
+Quando foi?
+
+56
+00:02:05,766 --> 00:02:08,232
+Normalmente lemos: 24 de agosto.
+
+57
+00:02:08,252 --> 00:02:11,409
+Mas em 2018 foi encontrada uma inscrição a
+
+58
+00:02:11,429 --> 00:02:14,240
+carvão com data de meados de outubro.
+
+59
+00:02:14,860 --> 00:02:17,568
+Muitos estudiosos agora acreditam que a
+
+60
+00:02:17,588 --> 00:02:19,598
+erupção aconteceu no outono.
+
+61
+00:02:19,618 --> 00:02:21,310
+Mas as fontes divergem.
+
+62
+00:02:21,330 --> 00:02:23,848
+Lembre-se: não sabemos a data exata.
+
+63
+00:02:24,468 --> 00:02:26,957
+Por volta de uma da tarde, uma enorme nuvem
+
+64
+00:02:26,977 --> 00:02:28,399
+sobe acima da montanha.
+
+65
+00:02:28,419 --> 00:02:30,748
+O sobrinho do estudioso Plínio escreverá
+
+66
+00:02:30,768 --> 00:02:32,456
+depois: parecia um pinheiro.
+
+67
+00:02:33,076 --> 00:02:36,263
+Um tronco subindo e galhos se abrindo no
+
+68
+00:02:36,283 --> 00:02:36,919
+topo.
+
+69
+00:02:36,939 --> 00:02:40,053
+Hoje essas erupções até são chamadas de
+
+70
+00:02:40,073 --> 00:02:41,074
+plinianas.
+
+71
+00:02:41,694 --> 00:02:44,398
+O vento leva a nuvem direto para Pompeia.
+
+72
+00:02:44,418 --> 00:02:47,183
+E pedra-pomes começa a cair do céu: seixos
+
+73
+00:02:47,203 --> 00:02:48,212
+cinza-claros.
+
+74
+00:02:48,832 --> 00:02:51,632
+Erro número 2: ficar e esperar passar.
+
+75
+00:02:54,352 --> 00:02:56,031
+Mas voltemos àquele dia.
+
+76
+00:02:56,051 --> 00:02:58,275
+A pedra-pomes cai hora após hora.
+
+77
+00:02:58,295 --> 00:03:00,035
+Está escuro como a noite.
+
+78
+00:03:00,055 --> 00:03:01,855
+As pessoas acendem tochas.
+
+79
+00:03:02,475 --> 00:03:05,251
+Muitos fogem logo, com crianças e sacos,
+
+80
+00:03:05,271 --> 00:03:07,730
+pelas estradas para fora da cidade.
+
+81
+00:03:07,750 --> 00:03:10,272
+E aqui está o ponto-chave: a maioria
+
+82
+00:03:10,292 --> 00:03:12,115
+provavelmente sobreviveu.
+
+83
+00:03:12,735 --> 00:03:13,679
+Outros ficaram.
+
+84
+00:03:13,699 --> 00:03:15,100
+Para se abrigar em casa.
+
+85
+00:03:15,120 --> 00:03:16,673
+Para salvar seus pertences.
+
+86
+00:03:16,693 --> 00:03:17,891
+Para esperar passar.
+
+87
+00:03:17,911 --> 00:03:19,515
+Os seixos são leves, afinal.
+
+88
+00:03:19,535 --> 00:03:20,733
+Que mal podem fazer?
+
+89
+00:03:21,353 --> 00:03:23,569
+Parece que a casa é o lugar mais seguro.
+
+90
+00:03:23,589 --> 00:03:25,957
+Mas os telhados de Pompeia não foram feitos
+
+91
+00:03:25,977 --> 00:03:27,837
+para suportar toneladas de pedra.
+
+92
+00:03:28,457 --> 00:03:30,747
+Mas a camada de pedra-pomes cresce.
+
+93
+00:03:30,767 --> 00:03:32,169
+Mais de dois metros.
+
+94
+00:03:32,189 --> 00:03:34,065
+Os telhados cedem e desabam.
+
+95
+00:03:34,685 --> 00:03:37,187
+A pedra-pomes caiu a tarde toda e a noite
+
+96
+00:03:37,207 --> 00:03:37,859
+inteira.
+
+97
+00:03:37,879 --> 00:03:40,269
+Segundo estimativas recentes, a erupção
+
+98
+00:03:40,289 --> 00:03:41,838
+durou cerca de 32 horas.
+
+99
+00:03:41,858 --> 00:03:44,304
+Havia muito tempo para fugir, mas a cada
+
+100
+00:03:44,324 --> 00:03:46,490
+hora o caminho ficava mais difícil.
+
+101
+00:03:47,110 --> 00:03:49,780
+Enquanto isso, em Miseno, do outro lado da
+
+102
+00:03:49,800 --> 00:03:52,528
+baía, o almirante da frota Plínio, o Velho,
+
+103
+00:03:52,548 --> 00:03:53,405
+vê a nuvem.
+
+104
+00:03:53,425 --> 00:03:55,919
+Ele é um estudioso e quer ver de perto.
+
+105
+00:03:56,539 --> 00:03:59,320
+Então chega um bilhete: amigos ao pé da
+
+106
+00:03:59,340 --> 00:04:00,949
+montanha pedem ajuda.
+
+107
+00:04:00,969 --> 00:04:04,011
+E Plínio envia grandes navios para resgatar
+
+108
+00:04:04,031 --> 00:04:04,793
+pessoas.
+
+109
+00:04:05,413 --> 00:04:07,763
+Mas a costa está bloqueada por pedras e
+
+110
+00:04:07,783 --> 00:04:09,913
+cinzas, e é impossível desembarcar.
+
+111
+00:04:09,933 --> 00:04:12,228
+Ele navega para Estábia, até um amigo.
+
+112
+00:04:12,248 --> 00:04:14,709
+Ele diz: "A sorte favorece os corajosos."
+
+113
+00:04:15,329 --> 00:04:18,057
+À noite a pedra-pomes enche o pátio de tal
+
+114
+00:04:18,077 --> 00:04:20,507
+modo que já não dá para sair de casa.
+
+115
+00:04:20,527 --> 00:04:23,315
+No dia seguinte Plínio, o Velho, morrerá na
+
+116
+00:04:23,335 --> 00:04:23,912
+praia.
+
+117
+00:04:24,533 --> 00:04:26,740
+Nem um almirante experiente conseguiu
+
+118
+00:04:26,760 --> 00:04:27,392
+escapar.
+
+119
+00:04:27,412 --> 00:04:29,837
+Imagine quem ficou em casa esperando tudo
+
+120
+00:04:29,857 --> 00:04:30,435
+acabar.
+
+121
+00:04:31,055 --> 00:04:34,039
+Erro número 3: fugir tarde demais e com
+
+122
+00:04:34,059 --> 00:04:35,017
+pertences.
+
+123
+00:04:37,737 --> 00:04:40,338
+Perto dos mortos, arqueólogos costumam
+
+124
+00:04:40,358 --> 00:04:42,647
+encontrar moedas, joias e chaves.
+
+125
+00:04:42,667 --> 00:04:45,331
+As pessoas levaram o que tinham de mais
+
+126
+00:04:45,351 --> 00:04:47,203
+valioso, esperando voltar.
+
+127
+00:04:47,823 --> 00:04:50,265
+Alguns moradores tentaram fugir à noite ou
+
+128
+00:04:50,285 --> 00:04:52,620
+de madrugada, sobre uma grossa camada de
+
+129
+00:04:52,640 --> 00:04:54,601
+pedra-pomes, com tochas nas mãos.
+
+130
+00:04:54,621 --> 00:04:55,725
+Mas já era tarde.
+
+131
+00:04:56,345 --> 00:04:59,167
+Então veio uma morte que não se vê de longe.
+
+132
+00:04:59,187 --> 00:05:01,949
+Uma corrente piroclástica: uma nuvem de gás
+
+133
+00:05:01,969 --> 00:05:03,370
+escaldante e cinzas.
+
+134
+00:05:03,390 --> 00:05:06,212
+Ela desce a encosta mais rápido que qualquer
+
+135
+00:05:06,232 --> 00:05:06,863
+cavalo.
+
+136
+00:05:07,483 --> 00:05:09,873
+Primeiro a corrente cobre Herculano, a
+
+137
+00:05:09,893 --> 00:05:11,652
+cidade vizinha à beira-mar.
+
+138
+00:05:11,672 --> 00:05:14,233
+As pessoas esperavam resgate na orla, nos
+
+139
+00:05:14,253 --> 00:05:15,496
+abrigos de barcos.
+
+140
+00:05:16,116 --> 00:05:18,423
+Os arqueólogos encontraram lá quase
+
+141
+00:05:18,443 --> 00:05:19,914
+trezentos esqueletos.
+
+142
+00:05:19,934 --> 00:05:22,658
+Ficaram juntos, esperando navios que nunca
+
+143
+00:05:22,678 --> 00:05:23,315
+vieram.
+
+144
+00:05:23,935 --> 00:05:26,437
+E na manhã do segundo dia, por volta das
+
+145
+00:05:26,457 --> 00:05:28,902
+sete horas, a corrente chega a Pompeia.
+
+146
+00:05:28,922 --> 00:05:31,137
+Quem não partiu nunca mais partirá.
+
+147
+00:05:31,758 --> 00:05:33,759
+A lava nunca chegou à cidade.
+
+148
+00:05:33,779 --> 00:05:36,698
+As pessoas foram soterradas por cinzas e gás
+
+149
+00:05:36,718 --> 00:05:37,616
+escaldante.
+
+150
+00:05:37,636 --> 00:05:40,495
+Os corpos se decompuseram e restaram vazios
+
+151
+00:05:40,515 --> 00:05:41,291
+na cinza.
+
+152
+00:05:41,911 --> 00:05:45,067
+Em 1863 o arqueólogo Giuseppe Fiorelli
+
+153
+00:05:45,087 --> 00:05:47,563
+despejou gesso nesses vazios.
+
+154
+00:05:47,583 --> 00:05:50,966
+Foi assim que surgiram os famosos moldes.
+
+155
+00:05:51,586 --> 00:05:53,940
+Esses moldes ainda estão guardados em
+
+156
+00:05:53,960 --> 00:05:54,635
+Pompeia.
+
+157
+00:05:54,655 --> 00:05:57,241
+Não são estátuas: são as formas reais das
+
+158
+00:05:57,261 --> 00:05:59,152
+pessoas, deixadas pela cinza.
+
+159
+00:05:59,772 --> 00:06:01,628
+E agora, como prometido.
+
+160
+00:06:01,648 --> 00:06:03,505
+O último dia de Pompeia.
+
+161
+00:06:03,525 --> 00:06:04,309
+Assista.
+
+162
+00:06:25,729 --> 00:06:28,716
+A cidade desapareceu sob vários metros de
+
+163
+00:06:28,736 --> 00:06:29,451
+cinzas.
+
+164
+00:06:29,471 --> 00:06:31,657
+Seu nome quase foi esquecido.
+
+165
+00:06:31,677 --> 00:06:33,795
+Por quase dezessete séculos.
+
+166
+00:06:34,415 --> 00:06:37,552
+Em 1748 as escavações começaram aqui.
+
+167
+00:06:37,572 --> 00:06:41,249
+E a cidade surgiu de novo, com ruas, pão nos
+
+168
+00:06:41,269 --> 00:06:43,867
+fornos e escritos nas paredes.
+
+169
+00:06:44,487 --> 00:06:46,738
+Cientistas encontraram os restos de mais de
+
+170
+00:06:46,758 --> 00:06:47,511
+mil pessoas.
+
+171
+00:06:47,531 --> 00:06:49,491
+No total, cerca de duas mil morreram,
+
+172
+00:06:49,511 --> 00:06:50,651
+segundo estimativas.
+
+173
+00:06:51,271 --> 00:06:54,086
+Um fato surpreendente: muitos sobreviveram.
+
+174
+00:06:54,106 --> 00:06:56,980
+O historiador Steven Tuck encontrou famílias
+
+175
+00:06:57,000 --> 00:06:59,694
+de Pompeia em Nápoles e cidades próximas.
+
+176
+00:06:59,714 --> 00:07:02,107
+Elas partiram a tempo e recomeçaram.
+
+177
+00:07:02,727 --> 00:07:04,861
+Então, o que destruiu Pompeia?
+
+178
+00:07:04,881 --> 00:07:06,635
+Vamos juntar os 3 erros.
+
+179
+00:07:07,255 --> 00:07:10,058
+O primeiro: não acreditar nos sinais, o
+
+180
+00:07:10,078 --> 00:07:13,012
+terremoto e os tremores antes da erupção.
+
+181
+00:07:13,632 --> 00:07:15,841
+O segundo: esperar em casa enquanto a
+
+182
+00:07:15,861 --> 00:07:17,961
+pedra-pomes cobria telhados e ruas.
+
+183
+00:07:18,581 --> 00:07:20,451
+O terceiro: fugir tarde demais, com
+
+184
+00:07:20,471 --> 00:07:22,439
+pertences, quando o caminho já estava
+
+185
+00:07:22,459 --> 00:07:23,020
+fechado.
+
+186
+00:07:23,640 --> 00:07:25,898
+Nenhum desses erros foi uma tolice.
+
+187
+00:07:25,918 --> 00:07:28,585
+As pessoas fizeram o que parecia razoável:
+
+188
+00:07:28,605 --> 00:07:31,155
+proteger a casa, esperar, ter esperança.
+
+189
+00:07:31,775 --> 00:07:34,730
+A grande lição de Pompeia é simples: quando
+
+190
+00:07:34,750 --> 00:07:37,642
+o perigo está perto, o tempo vale mais que
+
+191
+00:07:37,662 --> 00:07:38,401
+os bens.
+
+192
+00:07:39,021 --> 00:07:41,755
+Qual erro você acha que foi o pior?
+
+193
+00:07:41,775 --> 00:07:43,591
+Conte nos comentários.
+
+194
+00:07:44,211 --> 00:07:46,093
+Inscreva-se no PastSpark.
+
+195
+00:07:46,113 --> 00:07:49,242
+Da próxima vez vou investigar outro mistério
+
+196
+00:07:49,262 --> 00:07:50,291
+da história.

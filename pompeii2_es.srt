@@ -1,0 +1,795 @@
+1
+00:00:00,500 --> 00:00:02,155
+Una ciudad soleada.
+
+2
+00:00:02,175 --> 00:00:05,069
+Un mercado, vino, pan en los hornos.
+
+3
+00:00:05,089 --> 00:00:06,963
+Y encima, una montaña.
+
+4
+00:00:06,983 --> 00:00:09,950
+A la ciudad le queda menos de un día.
+
+5
+00:00:10,570 --> 00:00:11,619
+Me llamo Gur.
+
+6
+00:00:11,639 --> 00:00:13,569
+Vengo de la Edad de Piedra.
+
+7
+00:00:13,589 --> 00:00:15,392
+Mis montañas no explotan.
+
+8
+00:00:15,412 --> 00:00:16,399
+Normalmente.
+
+9
+00:00:17,019 --> 00:00:19,908
+Hoy descubriré por qué miles de personas en
+
+10
+00:00:19,928 --> 00:00:22,880
+Pompeya no escaparon, aunque tuvieron muchas
+
+11
+00:00:22,900 --> 00:00:23,499
+horas.
+
+12
+00:00:24,119 --> 00:00:26,518
+Pompeya no cayó por culpa de una sola
+
+13
+00:00:26,538 --> 00:00:27,226
+montaña.
+
+14
+00:00:27,246 --> 00:00:30,058
+Sus habitantes cometieron 3 errores fatales.
+
+15
+00:00:30,078 --> 00:00:31,887
+Y cada uno se podía evitar.
+
+16
+00:00:32,507 --> 00:00:35,248
+Y al final verás el último día de la ciudad
+
+17
+00:00:35,268 --> 00:00:36,599
+en veinte segundos.
+
+18
+00:00:36,619 --> 00:00:39,184
+Desde la primera nube hasta el silencio.
+
+19
+00:00:39,804 --> 00:00:43,678
+Italia, la costa de la bahía de Nápoles.
+
+20
+00:00:43,698 --> 00:00:44,829
+Año 79 d.
+
+21
+00:00:44,849 --> 00:00:45,360
+C.
+
+22
+00:00:45,380 --> 00:00:48,723
+Pompeya es una rica ciudad romana.
+
+23
+00:00:49,343 --> 00:00:51,991
+Calles con pasos de piedra, termas, un
+
+24
+00:00:52,011 --> 00:00:53,643
+teatro, un anfiteatro.
+
+25
+00:00:53,663 --> 00:00:56,247
+Y en las paredes, escritos: anuncios,
+
+26
+00:00:56,267 --> 00:00:57,772
+elecciones, chistes.
+
+27
+00:00:58,392 --> 00:01:00,502
+Sobre la ciudad se alza el Vesubio.
+
+28
+00:01:00,522 --> 00:01:02,687
+Una montaña verde con viñedos en sus
+
+29
+00:01:02,707 --> 00:01:03,342
+laderas.
+
+30
+00:01:03,362 --> 00:01:05,472
+Pocos pensaban que fuera peligrosa.
+
+31
+00:01:06,092 --> 00:01:08,401
+Alrededor de la ciudad había villas,
+
+32
+00:01:08,421 --> 00:01:09,798
+jardines y talleres.
+
+33
+00:01:09,818 --> 00:01:12,535
+Aquí se hacía el famoso garum, una salsa de
+
+34
+00:01:12,555 --> 00:01:15,271
+pescado conocida mucho más allá de Pompeya.
+
+35
+00:01:15,891 --> 00:01:18,994
+La última gran erupción del Vesubio fue hace
+
+36
+00:01:19,014 --> 00:01:21,141
+tanto que nadie la recordaba.
+
+37
+00:01:21,161 --> 00:01:23,743
+Entonces no existían científicos que
+
+38
+00:01:23,763 --> 00:01:25,499
+vigilaran los volcanes.
+
+39
+00:01:26,119 --> 00:01:28,699
+Error número 1: no creer en las señales.
+
+40
+00:01:31,419 --> 00:01:34,060
+Pero diecisiete años antes, en el 62 d.
+
+41
+00:01:34,080 --> 00:01:36,597
+C., la ciudad sufrió un fuerte sismo.
+
+42
+00:01:36,617 --> 00:01:39,196
+Un terremoto destruyó casas y templos.
+
+43
+00:01:39,816 --> 00:01:41,880
+Pompeya aún se estaba reparando.
+
+44
+00:01:41,900 --> 00:01:44,601
+Sonaban los martillos, los obreros cargaban
+
+45
+00:01:44,621 --> 00:01:45,295
+piedras.
+
+46
+00:01:45,315 --> 00:01:47,842
+La gente creía que lo peor había pasado.
+
+47
+00:01:48,462 --> 00:01:50,816
+Justo antes de la erupción, como escribió
+
+48
+00:01:50,836 --> 00:01:53,189
+Plinio el Joven, la tierra tembló durante
+
+49
+00:01:53,209 --> 00:01:54,033
+varios días.
+
+50
+00:01:54,053 --> 00:01:56,091
+Pero en Campania los temblores eran
+
+51
+00:01:56,111 --> 00:01:58,095
+habituales y casi nadie los temía.
+
+52
+00:01:58,715 --> 00:02:00,030
+La montaña avisó.
+
+53
+00:02:00,050 --> 00:02:01,682
+Pero nadie la escuchó.
+
+54
+00:02:02,302 --> 00:02:04,110
+Y entonces la montaña despertó.
+
+55
+00:02:04,730 --> 00:02:05,823
+¿Cuándo fue?
+
+56
+00:02:05,843 --> 00:02:08,397
+Normalmente se lee: 24 de agosto.
+
+57
+00:02:08,417 --> 00:02:11,388
+Pero en 2018 se halló una inscripción a
+
+58
+00:02:11,408 --> 00:02:14,240
+carbón fechada a mediados de octubre.
+
+59
+00:02:14,860 --> 00:02:17,325
+Muchos estudiosos creen ahora que la
+
+60
+00:02:17,345 --> 00:02:19,188
+erupción ocurrió en otoño.
+
+61
+00:02:19,208 --> 00:02:21,301
+Pero las fuentes no coinciden.
+
+62
+00:02:21,321 --> 00:02:23,848
+Recuerda: no sabemos la fecha exacta.
+
+63
+00:02:24,468 --> 00:02:26,974
+Hacia la una de la tarde una enorme nube se
+
+64
+00:02:26,994 --> 00:02:28,372
+alza sobre la montaña.
+
+65
+00:02:28,392 --> 00:02:30,898
+El sobrino de Plinio, el erudito, escribirá
+
+66
+00:02:30,918 --> 00:02:32,456
+después: parecía un pino.
+
+67
+00:02:33,076 --> 00:02:36,219
+Un tronco que sube y ramas que se abren
+
+68
+00:02:36,239 --> 00:02:37,028
+arriba.
+
+69
+00:02:37,048 --> 00:02:40,044
+Hoy esas erupciones incluso se llaman
+
+70
+00:02:40,064 --> 00:02:41,074
+plinianas.
+
+71
+00:02:41,694 --> 00:02:43,871
+El viento lleva la nube directa hacia
+
+72
+00:02:43,891 --> 00:02:44,514
+Pompeya.
+
+73
+00:02:44,534 --> 00:02:46,872
+Y del cielo empieza a caer piedra pómez:
+
+74
+00:02:46,892 --> 00:02:48,212
+guijarros gris claro.
+
+75
+00:02:48,832 --> 00:02:51,632
+Error número 2: quedarse a esperar.
+
+76
+00:02:54,352 --> 00:02:55,965
+Pero volvamos a ese día.
+
+77
+00:02:55,985 --> 00:02:58,239
+La piedra pómez cae hora tras hora.
+
+78
+00:02:58,259 --> 00:02:59,989
+Está oscuro como de noche.
+
+79
+00:03:00,009 --> 00:03:01,855
+La gente enciende antorchas.
+
+80
+00:03:02,475 --> 00:03:05,107
+Muchos huyen de inmediato, con niños y
+
+81
+00:03:05,127 --> 00:03:08,011
+sacos, por los caminos fuera de la ciudad.
+
+82
+00:03:08,031 --> 00:03:10,284
+Y aquí está la clave: la mayoría
+
+83
+00:03:10,304 --> 00:03:12,115
+probablemente sobrevivió.
+
+84
+00:03:12,735 --> 00:03:13,723
+Otros se quedaron.
+
+85
+00:03:13,743 --> 00:03:15,006
+Para refugiarse en casa.
+
+86
+00:03:15,026 --> 00:03:16,518
+Para salvar sus pertenencias.
+
+87
+00:03:16,538 --> 00:03:17,892
+Para esperar a que pasara.
+
+88
+00:03:17,912 --> 00:03:19,496
+Los guijarros son ligeros, ¿no?
+
+89
+00:03:19,516 --> 00:03:20,733
+¿Qué daño pueden hacer?
+
+90
+00:03:21,353 --> 00:03:23,632
+Parece que el hogar es el lugar más seguro.
+
+91
+00:03:23,652 --> 00:03:25,979
+Pero los techos de Pompeya no estaban hechos
+
+92
+00:03:25,999 --> 00:03:27,837
+para soportar toneladas de piedra.
+
+93
+00:03:28,457 --> 00:03:30,700
+Pero la capa de piedra pómez crece.
+
+94
+00:03:30,720 --> 00:03:31,976
+Más de dos metros.
+
+95
+00:03:31,996 --> 00:03:34,065
+Los techos ceden y se derrumban.
+
+96
+00:03:34,685 --> 00:03:37,330
+La piedra pómez cayó toda la tarde y toda la
+
+97
+00:03:37,350 --> 00:03:37,885
+noche.
+
+98
+00:03:37,905 --> 00:03:40,383
+Según estimaciones recientes, la erupción
+
+99
+00:03:40,403 --> 00:03:41,660
+duró unas 32 horas.
+
+100
+00:03:41,680 --> 00:03:44,214
+Había tiempo de sobra para huir, pero cada
+
+101
+00:03:44,234 --> 00:03:46,490
+hora el camino se volvía más difícil.
+
+102
+00:03:47,110 --> 00:03:49,677
+Mientras tanto, en Miseno, al otro lado de
+
+103
+00:03:49,697 --> 00:03:52,376
+la bahía, el almirante de la flota Plinio el
+
+104
+00:03:52,396 --> 00:03:53,557
+Viejo ve la nube.
+
+105
+00:03:53,577 --> 00:03:55,919
+Es un erudito y quiere verla de cerca.
+
+106
+00:03:56,539 --> 00:03:59,487
+Entonces llega una nota: unos amigos al pie
+
+107
+00:03:59,507 --> 00:04:01,382
+de la montaña piden ayuda.
+
+108
+00:04:01,402 --> 00:04:04,161
+Y Plinio envía grandes barcos a rescatar
+
+109
+00:04:04,181 --> 00:04:04,793
+gente.
+
+110
+00:04:05,413 --> 00:04:07,929
+Pero la costa está bloqueada por piedras y
+
+111
+00:04:07,949 --> 00:04:10,079
+ceniza, y es imposible desembarcar.
+
+112
+00:04:10,099 --> 00:04:12,339
+Navega a Estabia, a casa de un amigo.
+
+113
+00:04:12,359 --> 00:04:14,709
+Dice: "La fortuna ayuda a los audaces."
+
+114
+00:04:15,329 --> 00:04:18,238
+De noche la piedra pómez llena el patio y ya
+
+115
+00:04:18,258 --> 00:04:20,251
+no se puede salir de la casa.
+
+116
+00:04:20,271 --> 00:04:23,058
+Al día siguiente Plinio el Viejo morirá en
+
+117
+00:04:23,078 --> 00:04:23,912
+la orilla.
+
+118
+00:04:24,533 --> 00:04:26,517
+Ni siquiera un almirante con experiencia
+
+119
+00:04:26,537 --> 00:04:27,292
+pudo escapar.
+
+120
+00:04:27,312 --> 00:04:29,068
+Imagina quienes se quedaron en casa
+
+121
+00:04:29,088 --> 00:04:30,435
+esperando que todo pasara.
+
+122
+00:04:31,055 --> 00:04:33,942
+Error número 3: huir demasiado tarde y con
+
+123
+00:04:33,962 --> 00:04:35,017
+pertenencias.
+
+124
+00:04:37,737 --> 00:04:40,753
+Junto a las víctimas, los arqueólogos suelen
+
+125
+00:04:40,773 --> 00:04:42,966
+hallar monedas, joyas y llaves.
+
+126
+00:04:42,986 --> 00:04:45,685
+La gente se llevó lo más valioso con la
+
+127
+00:04:45,705 --> 00:04:47,203
+esperanza de volver.
+
+128
+00:04:47,823 --> 00:04:50,043
+Algunos intentaron huir de noche o de
+
+129
+00:04:50,063 --> 00:04:52,556
+madrugada, sobre una gruesa capa de piedra
+
+130
+00:04:52,576 --> 00:04:54,523
+pómez, con antorchas en la mano.
+
+131
+00:04:54,543 --> 00:04:55,725
+Pero ya era tarde.
+
+132
+00:04:56,345 --> 00:04:58,770
+Luego llegó una muerte que no se ve de
+
+133
+00:04:58,790 --> 00:04:59,352
+lejos.
+
+134
+00:04:59,372 --> 00:05:02,089
+Una corriente piroclástica: una nube de gas
+
+135
+00:05:02,109 --> 00:05:03,428
+abrasador y ceniza.
+
+136
+00:05:03,448 --> 00:05:06,164
+Baja por la ladera más rápido que cualquier
+
+137
+00:05:06,184 --> 00:05:06,863
+caballo.
+
+138
+00:05:07,483 --> 00:05:09,773
+Primero la corriente cubre Herculano, la
+
+139
+00:05:09,793 --> 00:05:11,401
+ciudad vecina junto al mar.
+
+140
+00:05:11,421 --> 00:05:13,816
+La gente esperaba el rescate en la orilla,
+
+141
+00:05:13,836 --> 00:05:15,496
+en los cobertizos de barcas.
+
+142
+00:05:16,116 --> 00:05:18,206
+Los arqueólogos hallaron allí casi
+
+143
+00:05:18,226 --> 00:05:19,705
+trescientos esqueletos.
+
+144
+00:05:19,725 --> 00:05:22,260
+Permanecieron juntos, esperando barcos que
+
+145
+00:05:22,280 --> 00:05:23,315
+nunca llegaron.
+
+146
+00:05:23,935 --> 00:05:26,415
+Y en la mañana del segundo día, hacia las
+
+147
+00:05:26,435 --> 00:05:28,637
+siete, la corriente llega a Pompeya.
+
+148
+00:05:28,657 --> 00:05:31,137
+Quienes no se fueron ya no se irán nunca.
+
+149
+00:05:31,758 --> 00:05:33,692
+La lava nunca llegó a la ciudad.
+
+150
+00:05:33,712 --> 00:05:36,026
+Las personas quedaron sepultadas por la
+
+151
+00:05:36,046 --> 00:05:37,600
+ceniza y el gas ardiente.
+
+152
+00:05:37,620 --> 00:05:40,205
+Los cuerpos se descompusieron y en la ceniza
+
+153
+00:05:40,225 --> 00:05:41,291
+quedaron huecos.
+
+154
+00:05:41,911 --> 00:05:45,406
+En 1863 el arqueólogo Giuseppe Fiorelli
+
+155
+00:05:45,426 --> 00:05:47,941
+vertió yeso en esos huecos.
+
+156
+00:05:47,961 --> 00:05:50,966
+Así surgieron los famosos moldes.
+
+157
+00:05:51,586 --> 00:05:54,153
+Esos moldes aún se conservan en Pompeya.
+
+158
+00:05:54,173 --> 00:05:56,800
+No son estatuas: son las formas reales de
+
+159
+00:05:56,820 --> 00:05:59,152
+las personas, dejadas por la ceniza.
+
+160
+00:05:59,772 --> 00:06:01,603
+Y ahora, como prometí.
+
+161
+00:06:01,623 --> 00:06:03,668
+El último día de Pompeya.
+
+162
+00:06:03,688 --> 00:06:04,309
+Mira.
+
+163
+00:06:25,729 --> 00:06:28,824
+La ciudad desapareció bajo varios metros de
+
+164
+00:06:28,844 --> 00:06:29,553
+ceniza.
+
+165
+00:06:29,573 --> 00:06:31,476
+Su nombre casi se olvidó.
+
+166
+00:06:31,496 --> 00:06:33,795
+Durante casi diecisiete siglos.
+
+167
+00:06:34,415 --> 00:06:37,314
+En 1748 comenzaron aquí las excavaciones.
+
+168
+00:06:37,334 --> 00:06:40,299
+Y la ciudad reapareció, con sus calles, el
+
+169
+00:06:40,319 --> 00:06:43,089
+pan en los hornos y los escritos en las
+
+170
+00:06:43,109 --> 00:06:43,867
+paredes.
+
+171
+00:06:44,487 --> 00:06:46,591
+Los científicos han hallado los restos de
+
+172
+00:06:46,611 --> 00:06:47,724
+más de mil personas.
+
+173
+00:06:47,744 --> 00:06:49,848
+En total murieron unas dos mil, según las
+
+174
+00:06:49,868 --> 00:06:50,651
+estimaciones.
+
+175
+00:06:51,271 --> 00:06:54,009
+Un dato sorprendente: muchos sobrevivieron.
+
+176
+00:06:54,029 --> 00:06:56,826
+El historiador Steven Tuck encontró familias
+
+177
+00:06:56,846 --> 00:06:59,525
+de Pompeya en Nápoles y ciudades cercanas.
+
+178
+00:06:59,545 --> 00:07:02,107
+Se fueron a tiempo y empezaron de nuevo.
+
+179
+00:07:02,727 --> 00:07:04,952
+Entonces, ¿qué destruyó Pompeya?
+
+180
+00:07:04,972 --> 00:07:06,635
+Juntemos los 3 errores.
+
+181
+00:07:07,255 --> 00:07:09,770
+El primero: no creer en las señales, el
+
+182
+00:07:09,790 --> 00:07:12,246
+terremoto y los temblores previos a la
+
+183
+00:07:12,266 --> 00:07:13,012
+erupción.
+
+184
+00:07:13,632 --> 00:07:15,865
+El segundo: esperar en casa mientras la
+
+185
+00:07:15,885 --> 00:07:17,961
+piedra pómez cubría techos y calles.
+
+186
+00:07:18,581 --> 00:07:20,446
+El tercero: huir demasiado tarde, con
+
+187
+00:07:20,466 --> 00:07:22,469
+pertenencias, cuando el camino ya estaba
+
+188
+00:07:22,489 --> 00:07:23,020
+cerrado.
+
+189
+00:07:23,640 --> 00:07:26,207
+Ninguno de estos errores fue una tontería.
+
+190
+00:07:26,227 --> 00:07:28,625
+La gente hizo lo que parecía razonable:
+
+191
+00:07:28,645 --> 00:07:31,155
+cuidar su casa, esperar, tener esperanza.
+
+192
+00:07:31,775 --> 00:07:34,629
+La gran lección de Pompeya es simple: cuando
+
+193
+00:07:34,649 --> 00:07:37,324
+el peligro está cerca, el tiempo vale más
+
+194
+00:07:37,344 --> 00:07:38,401
+que las cosas.
+
+195
+00:07:39,021 --> 00:07:41,462
+¿Qué error crees que fue el peor?
+
+196
+00:07:41,482 --> 00:07:43,591
+Cuéntalo en los comentarios.
+
+197
+00:07:44,211 --> 00:07:46,021
+Suscríbete a PastSpark.
+
+198
+00:07:46,041 --> 00:07:49,207
+La próxima vez investigaré otro misterio de
+
+199
+00:07:49,227 --> 00:07:50,291
+la historia.

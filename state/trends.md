@@ -66,3 +66,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-tre
 4. «Give Me a Sign» / «This Right Here? 10/10» — вопрос → ответ на экране (SocialPilot, пик). → «$1,000 +50% −50% = ?» (ответ $750 в конце).
 5. «Comment "December" to manifest» — CTA одним числом (SocialPilot, пик). Аудио недели: Deck The Halls (Jazz), white xmas, Yellow — вручную в приложении, через API не добавить.
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026
+
+## 2026-12-14
+1. «Christmas Tree Filming Hack» — тёмная комната, светятся только огни ёлки (SocialPilot 2–10.12, всё ещё в ленте). → «Где пропал $1?»: тёмный холл отеля, светится только ёлка.
+2. «Give Me a Sign» / «This Right Here? 10/10» — вопрос на экране → ответ в конце (SocialPilot). → все три рилса: вопрос-загадка с 0-й секунды, ответ в конце (День 30 = ?, сколько марафонов, где $1).
+3. Year-end recaps + «новогодние обещания» (mean.ceo Dec 2026) → «10 000 шагов в день = ? марафонов за год» (цель на 2027).
+4. «Comment "December" to manifest» — CTA одним числом/словом (SocialPilot, пик). → финальный вопрос с числом во всех трёх.
+5. Аудио недели: Deck The Halls (Jazz), Yellow (Coldplay, растёт), Vogue (Madonna, растёт), Ring Ring Ring — через API не добавить, только вручную в приложении.
+Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026

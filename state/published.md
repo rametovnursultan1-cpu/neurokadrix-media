@@ -52,8 +52,17 @@
 | 2026-12-14 | 21:00 | IG | +1 отжимание в день (человечки, без слов) | спорт-загадка: 1+2+…+30 = 465 vs «с января» 40+15 = 55; «30? 60?» ловушка | scheduled (send_later, media-20261213/pushup.mp4) |
 | 2026-12-15 | 12:00 | IG | Сколько раз слово TOMORROW (человечки, без слов) | дисциплина + счёт: 9 скрытых «TOMORROW», AGE 15→30, гитара → сцена | scheduled (send_later, media-20261213/tomorrow.mp4) |
 
+| 2026-12-14 | 19:00 (рекоменд.) | YT | Почему не спаслись Помпеи? Последние 24 часа города | история, Гур, RU, 6:44, амфора ×5 (ответ 5) | пакет отправлен владельцу (media-20261214/pompeii.mp4), публикует сам |
+| 2026-12-16 | 12:00 | IG | 10 000 шагов = ? марафонов (человечки, без слов) | спорт-загадка: 10 000 × 0,75 м × 365 = 2 738 км ≈ 65 марафонов vs 2 000 шагов ≈ 13; «HOW MANY STEPS TODAY?» | scheduled (send_later, media-20261214/steps.mp4) |
+| 2026-12-16 | 18:00 | IG | 1 цент или миллион (человечки, без слов) | финансы-загадка: 1¢ × 2 ежедневно, день 20 = $5 242,88, день 28 > $1M, день 30 = $5 368 709; «ON WHICH DAY DID HE PASS $1M?» | scheduled (send_later, media-20261214/penny.mp4) |
+| 2026-12-16 | 21:00 | IG | Где пропал $1? (человечки, без слов) | дружба/логика: загадка о пропавшем долларе ($27 = $25 + $2), тёмный холл с ёлкой | scheduled (send_later, media-20261214/dollar.mp4) |
+| 2026-12-21 | 13:30 | YT Shorts | Жители Помпей окаменели от лавы? | Shorts → Помпеи (ждёт длинное видео) | scheduled (send_later, media-20261214/short_1.mp4) |
+| 2026-12-23 | 13:30 | YT Shorts | Гибель Помпей за 20 секунд | Shorts → Помпеи | scheduled (send_later, media-20261214/short_2.mp4) |
+
 Дубль «Как на самом деле построили пирамиды? Без кранов и пришельцев» (5KeGfQZQaa0, 07.12) переведён в private 08.12 — основная версия LOTbIUxEf0w.
 
-YouTube Gur topics used: pyramids of Giza (07.12, RU); Titanic (09.12, RU); cavemen basics (caves, food, fire, dinosaurs, lifespan, teeth, speech, fun, clothes, Neanderthals, brains).
+YouTube Gur topics used: pyramids of Giza (07.12, RU); Titanic (09.12, RU); Pompeii (14.12, RU); cavemen basics (caves, food, fire, dinosaurs, lifespan, teeth, speech, fun, clothes, Neanderthals, brains).
 
 Не опубликованы (заменены новым форматом 07.12): «Тест на память», «Скидка 50%+20%» — лежат в media-20261207 (memo.mp4, sale.mp4), можно взять позже.
+
+Исторические рилсы из другого чата (уже в расписании, слоты заняты): 14.12 12:00 moneta, 18:00 emu, 21:00 posylka; 15.12 12:00 kamen, 18:00 pomidor, 21:00 bashnya. Наши crash/pushup/tomorrow совпадают с emu/posylka/kamen.

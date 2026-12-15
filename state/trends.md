@@ -74,3 +74,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-ree
 4. «Comment "December" to manifest» — CTA одним числом/словом (SocialPilot, пик). → финальный вопрос с числом во всех трёх.
 5. Аудио недели: Deck The Halls (Jazz), Yellow (Coldplay, растёт), Vogue (Madonna, растёт), Ring Ring Ring — через API не добавить, только вручную в приложении.
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026
+
+## 2026-12-15
+1. «December Really Said…» (justtrip.it original audio, пик 1.8M) — «декабрь такой: …» — короткие факт-подписи поверх клипа (SocialPilot, обновл. 14.12). → во всех трёх рилсах крупная плашка-вопрос с 0 с.
+2. Hidden-message / text-reveal («-A messages», mean.ceo Dec 2026) — тайна раскрывается в конце. → «Что внутри этого камня?» (Антикитерский механизм, ответ одним словом в конце).
+3. «The sun is the same» — then-vs-now, древность ↔ сегодня (mean.ceo). → «Стену видно из космоса?»: древняя стена ↔ космонавт 2003.
+4. Праздничный декабрь: «Rockin' Around the Christmas Tree», «Holly Jolly Christmas» (пик), «Hot Cocoa Swing» (Peaceful Reveries, самый быстрый рост) — праздник/конфетти в кадре. → «Колизей: сколько дней длился праздник?» (конфетти, календарь 1→100). Трендовое аудио через API не добавить — только вручную; классика часто закрыта для бизнес-аккаунтов.
+5. ChatGPT Wrapped (растёт) — для нас не берём: «Wrapped»-шаблоны у нас провалились (30–46 просмотров).
+Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026

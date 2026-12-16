@@ -1,0 +1,1239 @@
+1
+00:00:00,500 --> 00:00:03,706
+Esta cúpula tiene unos 1900 años.
+
+2
+00:00:03,726 --> 00:00:07,194
+No lleva ni una sola barra de acero.
+
+3
+00:00:07,214 --> 00:00:08,850
+Y sigue en pie.
+
+4
+00:00:09,470 --> 00:00:11,802
+Y estos son muelles romanos en el mar.
+
+5
+00:00:11,822 --> 00:00:14,379
+Las olas los golpean desde hace 2000 años.
+
+6
+00:00:14,399 --> 00:00:16,955
+Y un escritor romano aseguraba que solo se
+
+7
+00:00:16,975 --> 00:00:18,187
+hacen más fuertes.
+
+8
+00:00:18,807 --> 00:00:20,752
+Y este es un muelle moderno.
+
+9
+00:00:20,772 --> 00:00:22,594
+Tiene apenas unas décadas.
+
+10
+00:00:22,614 --> 00:00:25,111
+El hormigón se desmorona y asoman las
+
+11
+00:00:25,131 --> 00:00:26,462
+varillas oxidadas.
+
+12
+00:00:27,082 --> 00:00:29,581
+¿Cómo lograron unos tipos en sandalias lo
+
+13
+00:00:29,601 --> 00:00:31,989
+que a veces no consiguen ingenieros con
+
+14
+00:00:32,009 --> 00:00:32,941
+computadoras?
+
+15
+00:00:32,961 --> 00:00:35,516
+Hoy veremos los tres secretos del hormigón
+
+16
+00:00:35,536 --> 00:00:36,132
+romano.
+
+17
+00:00:36,752 --> 00:00:39,903
+Y al final verás cómo una grieta en el
+
+18
+00:00:39,923 --> 00:00:42,394
+hormigón romano se cura sola.
+
+19
+00:00:42,414 --> 00:00:45,867
+Dos semanas de experimento en 20 segundos.
+
+20
+00:00:46,487 --> 00:00:47,629
+Me llamo Gur.
+
+21
+00:00:47,649 --> 00:00:49,611
+Soy de la Edad de Piedra.
+
+22
+00:00:49,631 --> 00:00:51,320
+Mi casa es una cueva.
+
+23
+00:00:51,340 --> 00:00:53,439
+La construyó la naturaleza.
+
+24
+00:00:53,459 --> 00:00:54,942
+Sin un solo clavo.
+
+25
+00:00:55,562 --> 00:00:57,850
+Pero los romanos decidieron construir sus
+
+26
+00:00:57,870 --> 00:00:58,825
+propias cuevas.
+
+27
+00:00:58,845 --> 00:01:00,004
+Con piedra líquida.
+
+28
+00:01:00,024 --> 00:01:02,159
+La vertían en un molde y se endurecía.
+
+29
+00:01:02,779 --> 00:01:05,468
+A esa piedra líquida la llamamos hormigón
+
+30
+00:01:05,488 --> 00:01:06,130
+romano.
+
+31
+00:01:06,150 --> 00:01:08,959
+Con ella hicieron muros, puentes, cúpulas y
+
+32
+00:01:08,979 --> 00:01:09,681
+puertos.
+
+33
+00:01:09,701 --> 00:01:11,065
+Mucho sigue en pie.
+
+34
+00:01:11,685 --> 00:01:13,136
+Seamos sinceros desde ya.
+
+35
+00:01:13,156 --> 00:01:15,519
+El hormigón romano no es más resistente que
+
+36
+00:01:15,539 --> 00:01:16,280
+el nuestro.
+
+37
+00:01:16,300 --> 00:01:18,511
+El moderno aguanta mucha más compresión.
+
+38
+00:01:19,131 --> 00:01:20,923
+Pero el romano dura más.
+
+39
+00:01:20,943 --> 00:01:23,966
+El nuestro, en agua de mar, puede empezar a
+
+40
+00:01:23,986 --> 00:01:26,167
+desmoronarse en pocas décadas.
+
+41
+00:01:26,187 --> 00:01:28,173
+El romano lleva siglos ahí.
+
+42
+00:01:28,793 --> 00:01:30,255
+¿Cuál es el secreto?
+
+43
+00:01:30,275 --> 00:01:31,057
+Son tres.
+
+44
+00:01:31,077 --> 00:01:33,959
+Y el primero estaba justo bajo los pies: al
+
+45
+00:01:33,979 --> 00:01:35,255
+pie de un volcán.
+
+46
+00:01:35,875 --> 00:01:37,172
+Primer secreto.
+
+47
+00:01:37,192 --> 00:01:39,390
+Italia, el golfo de Nápoles.
+
+48
+00:01:39,410 --> 00:01:41,885
+Aquí está la ciudad de Pozzuoli.
+
+49
+00:01:41,905 --> 00:01:44,381
+Los romanos la llamaban Puteoli.
+
+50
+00:01:45,001 --> 00:01:46,689
+Volcanes por todas partes.
+
+51
+00:01:46,709 --> 00:01:48,966
+La tierra está cubierta de ceniza de
+
+52
+00:01:48,986 --> 00:01:50,333
+antiguas erupciones.
+
+53
+00:01:50,353 --> 00:01:52,894
+Los romanos notaron que, si mezclaban esa
+
+54
+00:01:52,914 --> 00:01:55,513
+ceniza con cal, salía un mortero duro como
+
+55
+00:01:55,533 --> 00:01:56,310
+la piedra.
+
+56
+00:01:56,930 --> 00:01:59,417
+La ceniza recibió el nombre de la ciudad:
+
+57
+00:01:59,437 --> 00:02:00,588
+polvo de Puteoli.
+
+58
+00:02:00,608 --> 00:02:03,206
+De ahí viene la palabra moderna «puzolana».
+
+59
+00:02:03,826 --> 00:02:05,058
+Hacia el año 25 a.
+
+60
+00:02:05,078 --> 00:02:07,619
+C., el arquitecto Vitruvio escribió sobre
+
+61
+00:02:07,639 --> 00:02:10,008
+ello en su tratado «Los diez libros de
+
+62
+00:02:10,028 --> 00:02:11,033
+arquitectura».
+
+63
+00:02:11,653 --> 00:02:13,684
+Cuenta que el polvo se encuentra cerca de
+
+64
+00:02:13,704 --> 00:02:15,552
+Bayas y en las ciudades alrededor del
+
+65
+00:02:15,572 --> 00:02:16,099
+Vesubio.
+
+66
+00:02:16,119 --> 00:02:18,195
+Y que incluso los muelles hechos con él se
+
+67
+00:02:18,215 --> 00:02:20,063
+endurecen bajo el agua, en pleno mar.
+
+68
+00:02:20,683 --> 00:02:23,304
+La ceniza reacciona químicamente con la cal.
+
+69
+00:02:23,324 --> 00:02:25,836
+El calcio, el silicio y el aluminio forman
+
+70
+00:02:25,856 --> 00:02:28,367
+un pegamento fuerte al que no le asusta el
+
+71
+00:02:28,387 --> 00:02:28,862
+agua.
+
+72
+00:02:29,482 --> 00:02:31,531
+Más tarde, Plinio el Viejo, autor de la
+
+73
+00:02:31,551 --> 00:02:33,696
+enorme «Historia natural», escribió sobre
+
+74
+00:02:33,716 --> 00:02:35,044
+este hormigón en el mar.
+
+75
+00:02:35,664 --> 00:02:38,600
+Según él, se convierte en una sola masa de
+
+76
+00:02:38,620 --> 00:02:41,491
+piedra, inexpugnable para las olas y cada
+
+77
+00:02:41,511 --> 00:02:42,712
+día más fuerte.
+
+78
+00:02:43,332 --> 00:02:44,478
+Suena a anuncio.
+
+79
+00:02:44,498 --> 00:02:47,159
+Los científicos comprobarán esas palabras.
+
+80
+00:02:47,179 --> 00:02:49,841
+Mientras tanto, entremos en el edificio de
+
+81
+00:02:49,861 --> 00:02:51,648
+hormigón romano más famoso.
+
+82
+00:02:52,268 --> 00:02:52,901
+Roma.
+
+83
+00:02:52,921 --> 00:02:53,988
+El Panteón.
+
+84
+00:02:54,008 --> 00:02:57,396
+Se terminó bajo el emperador Adriano, hacia
+
+85
+00:02:57,416 --> 00:02:58,629
+el año 125 d.
+
+86
+00:02:58,649 --> 00:02:59,064
+C.
+
+87
+00:02:59,684 --> 00:03:02,297
+La cúpula mide más de 43 m de diámetro.
+
+88
+00:03:02,317 --> 00:03:04,991
+Y exactamente lo mismo de alto, desde el
+
+89
+00:03:05,011 --> 00:03:07,073
+suelo hasta el punto más alto.
+
+90
+00:03:07,693 --> 00:03:10,691
+Sigue siendo la mayor cúpula de hormigón sin
+
+91
+00:03:10,711 --> 00:03:11,949
+armar del mundo.
+
+92
+00:03:11,969 --> 00:03:14,842
+Y durante más de 1000 años nadie construyó
+
+93
+00:03:14,862 --> 00:03:16,036
+una más grande.
+
+94
+00:03:16,656 --> 00:03:18,742
+¿Cómo se sostiene semejante mole?
+
+95
+00:03:18,762 --> 00:03:21,418
+Abajo, los muros de la cúpula tienen más de
+
+96
+00:03:21,438 --> 00:03:22,442
+6 m de grosor.
+
+97
+00:03:22,462 --> 00:03:24,549
+Arriba del todo, poco más de 1 m.
+
+98
+00:03:25,169 --> 00:03:27,704
+Además, los romanos cambiaban el propio
+
+99
+00:03:27,724 --> 00:03:28,476
+hormigón.
+
+100
+00:03:28,496 --> 00:03:29,962
+Abajo, piedra pesada.
+
+101
+00:03:29,982 --> 00:03:32,636
+Cuanto más arriba, más ligero el relleno.
+
+102
+00:03:32,656 --> 00:03:34,775
+En la cima, toba y piedra pómez.
+
+103
+00:03:35,395 --> 00:03:37,880
+En el centro de la cúpula hay un agujero
+
+104
+00:03:37,900 --> 00:03:39,132
+redondo, el óculo.
+
+105
+00:03:39,152 --> 00:03:40,953
+Por él entra la luz del sol.
+
+106
+00:03:40,973 --> 00:03:43,003
+Y la lluvia también, por cierto.
+
+107
+00:03:43,623 --> 00:03:46,189
+Desde comienzos del siglo VII, el Panteón es
+
+108
+00:03:46,209 --> 00:03:47,051
+una iglesia.
+
+109
+00:03:47,071 --> 00:03:48,128
+Se sigue usando.
+
+110
+00:03:48,148 --> 00:03:50,661
+Pero los científicos llevaban tiempo viendo
+
+111
+00:03:50,681 --> 00:03:52,600
+algo raro en el hormigón romano.
+
+112
+00:03:53,220 --> 00:03:54,310
+Puntos blancos.
+
+113
+00:03:54,330 --> 00:03:56,765
+Se creía que eran defectos, errores de
+
+114
+00:03:56,785 --> 00:03:58,401
+constructores perezosos.
+
+115
+00:03:58,421 --> 00:04:01,206
+Pero en 2023 resultó que era justo al revés.
+
+116
+00:04:01,826 --> 00:04:03,357
+Segundo secreto.
+
+117
+00:04:03,377 --> 00:04:05,683
+El MIT, en Estados Unidos.
+
+118
+00:04:05,703 --> 00:04:09,250
+El equipo del profesor Admir Masic estudia
+
+119
+00:04:09,270 --> 00:04:11,731
+trocitos de hormigón romano.
+
+120
+00:04:12,351 --> 00:04:15,106
+Una muestra viene del antiguo yacimiento de
+
+121
+00:04:15,126 --> 00:04:16,582
+Privernum, en Italia.
+
+122
+00:04:16,602 --> 00:04:19,061
+Un fragmento de un par de centímetros.
+
+123
+00:04:19,081 --> 00:04:21,895
+Y dentro, grumos blancos de unos milímetros.
+
+124
+00:04:22,515 --> 00:04:25,401
+Son compuestos de calcio, básicamente cal.
+
+125
+00:04:25,421 --> 00:04:28,307
+Antes se pensaba que los romanos mezclaban
+
+126
+00:04:28,327 --> 00:04:31,150
+mal el mortero y por eso quedaban grumos.
+
+127
+00:04:31,770 --> 00:04:34,118
+Pero el análisis mostró que los grumos se
+
+128
+00:04:34,138 --> 00:04:36,118
+formaron a temperaturas muy altas.
+
+129
+00:04:36,138 --> 00:04:38,171
+O sea, al mezclarlo, el hormigón se
+
+130
+00:04:38,191 --> 00:04:39,224
+calentaba mucho.
+
+131
+00:04:39,844 --> 00:04:41,398
+¿De dónde salía el calor?
+
+132
+00:04:41,418 --> 00:04:43,841
+Parece que los romanos usaban no solo cal
+
+133
+00:04:43,861 --> 00:04:46,447
+apagada, sino también cal sin apagar: la que
+
+134
+00:04:46,467 --> 00:04:47,859
+todos llaman cal viva.
+
+135
+00:04:48,479 --> 00:04:52,206
+La cal viva es piedra caliza cocida.
+
+136
+00:04:52,226 --> 00:04:56,514
+Le echas agua y sisea, humea y se calienta
+
+137
+00:04:56,534 --> 00:04:57,826
+muchísimo.
+
+138
+00:04:58,446 --> 00:05:00,702
+A este método se le llamó mezcla en
+
+139
+00:05:00,722 --> 00:05:01,460
+caliente.
+
+140
+00:05:01,480 --> 00:05:03,911
+Según los científicos, así el hormigón
+
+141
+00:05:03,931 --> 00:05:05,194
+fragua más rápido.
+
+142
+00:05:05,214 --> 00:05:07,703
+Y los grumos blancos quedan dentro como
+
+143
+00:05:07,723 --> 00:05:09,279
+reserva para el futuro.
+
+144
+00:05:09,899 --> 00:05:13,448
+Imagina: pasan los años y aparece una grieta
+
+145
+00:05:13,468 --> 00:05:15,232
+fina en el hormigón.
+
+146
+00:05:15,252 --> 00:05:18,280
+Se filtra agua y llega hasta un grumo
+
+147
+00:05:18,300 --> 00:05:19,098
+blanco.
+
+148
+00:05:19,718 --> 00:05:22,238
+El agua disuelve el calcio del grumo.
+
+149
+00:05:22,258 --> 00:05:25,087
+Esa solución se endurece en la grieta y se
+
+150
+00:05:25,107 --> 00:05:27,379
+convierte en carbonato de calcio.
+
+151
+00:05:27,399 --> 00:05:29,237
+Es decir, en piedra nueva.
+
+152
+00:05:29,857 --> 00:05:31,888
+Los científicos lo comprobaron con un
+
+153
+00:05:31,908 --> 00:05:32,688
+experimento.
+
+154
+00:05:32,708 --> 00:05:34,839
+Hicieron muestras al estilo romano, las
+
+155
+00:05:34,859 --> 00:05:37,240
+partieron a propósito y pasaron agua por las
+
+156
+00:05:37,260 --> 00:05:37,841
+grietas.
+
+157
+00:05:38,461 --> 00:05:41,752
+A las dos semanas, las grietas se cerraron y
+
+158
+00:05:41,772 --> 00:05:43,545
+el agua dejó de pasar.
+
+159
+00:05:43,565 --> 00:05:46,650
+La muestra sin cal viva siguió agrietada.
+
+160
+00:05:47,270 --> 00:05:49,828
+A mí, que soy un cavernícola, esto me
+
+161
+00:05:49,848 --> 00:05:50,583
+encanta.
+
+162
+00:05:50,603 --> 00:05:52,595
+Una piedra que se cura sola.
+
+163
+00:05:52,615 --> 00:05:55,550
+Pero los romanos tenían un tercer ayudante.
+
+164
+00:05:55,570 --> 00:05:56,493
+Uno salado.
+
+165
+00:05:57,113 --> 00:05:59,256
+Tercer secreto: el agua de mar.
+
+166
+00:05:59,276 --> 00:06:01,913
+Para el hormigón moderno es un enemigo.
+
+167
+00:06:01,933 --> 00:06:04,755
+Pero para el romano resultó ser un aliado.
+
+168
+00:06:05,375 --> 00:06:08,305
+La geóloga Marie Jackson, de la University
+
+169
+00:06:08,325 --> 00:06:10,998
+of Utah, estudió muestras de muelles y
+
+170
+00:06:11,018 --> 00:06:12,408
+rompeolas romanos.
+
+171
+00:06:12,428 --> 00:06:15,358
+En 2017, su equipo explicó lo que pasa por
+
+172
+00:06:15,378 --> 00:06:16,063
+dentro.
+
+173
+00:06:16,683 --> 00:06:19,150
+El agua de mar se filtra en los poros del
+
+174
+00:06:19,170 --> 00:06:21,692
+hormigón y poco a poco disuelve partículas
+
+175
+00:06:21,712 --> 00:06:23,018
+de ceniza volcánica.
+
+176
+00:06:23,638 --> 00:06:26,583
+De esa solución crecen cristales nuevos:
+
+177
+00:06:26,603 --> 00:06:29,144
+tobermorita aluminosa y filipsita.
+
+178
+00:06:29,164 --> 00:06:32,311
+Sus finas láminas se entrelazan y refuerzan
+
+179
+00:06:32,331 --> 00:06:34,265
+el hormigón desde dentro.
+
+180
+00:06:34,885 --> 00:06:37,390
+La tobermorita es un mineral raro.
+
+181
+00:06:37,410 --> 00:06:40,514
+Marie Jackson dice que nadie la ha obtenido
+
+182
+00:06:40,534 --> 00:06:42,574
+en laboratorio a 20 grados.
+
+183
+00:06:42,594 --> 00:06:45,099
+Y en un muelle romano creció sola.
+
+184
+00:06:45,719 --> 00:06:48,077
+Así que Plinio no exageraba tanto.
+
+185
+00:06:48,097 --> 00:06:50,768
+Según Jackson, el hormigón romano sigue
+
+186
+00:06:50,788 --> 00:06:53,333
+cambiando con el tiempo, y para bien.
+
+187
+00:06:53,953 --> 00:06:56,397
+Los romanos no sabían química, pero veían el
+
+188
+00:06:56,417 --> 00:06:57,116
+resultado.
+
+189
+00:06:57,136 --> 00:06:59,427
+El rey Herodes, aliado de Roma, construyó
+
+190
+00:06:59,447 --> 00:07:01,583
+con este hormigón el puerto de Cesarea
+
+191
+00:07:01,603 --> 00:07:02,251
+Marítima.
+
+192
+00:07:02,871 --> 00:07:05,665
+El puerto se llamó Sebastos, en honor del
+
+193
+00:07:05,685 --> 00:07:07,041
+emperador Augusto.
+
+194
+00:07:07,061 --> 00:07:09,730
+Tardaron unos 10 años en construirlo, a
+
+195
+00:07:09,750 --> 00:07:11,355
+finales del siglo I a.
+
+196
+00:07:11,375 --> 00:07:11,731
+C.
+
+197
+00:07:12,351 --> 00:07:15,365
+La ceniza llegaba desde la zona de Pozzuoli,
+
+198
+00:07:15,385 --> 00:07:17,514
+cruzando todo el Mediterráneo.
+
+199
+00:07:17,534 --> 00:07:20,548
+Según los investigadores, unos 24 000 metros
+
+200
+00:07:20,568 --> 00:07:21,306
+cúbicos.
+
+201
+00:07:21,926 --> 00:07:24,175
+Los romanos construían en el mar para
+
+202
+00:07:24,195 --> 00:07:24,839
+siempre.
+
+203
+00:07:24,859 --> 00:07:27,108
+¿Y por qué nuestro hormigón no puede?
+
+204
+00:07:27,128 --> 00:07:29,488
+La respuesta está dentro: en el hierro.
+
+205
+00:07:30,108 --> 00:07:33,360
+El hormigón moderno se basa en el cemento
+
+206
+00:07:33,380 --> 00:07:34,305
+Portland.
+
+207
+00:07:34,325 --> 00:07:37,723
+En 1824 lo patentó el albañil inglés Joseph
+
+208
+00:07:37,743 --> 00:07:41,213
+Aspdin, que lo llamó así por la piedra de la
+
+209
+00:07:41,233 --> 00:07:42,740
+isla de Portland.
+
+210
+00:07:43,360 --> 00:07:45,362
+Hoy, la producción de cemento causa hasta el
+
+211
+00:07:45,382 --> 00:07:47,132
+8 % de todas las emisiones de gases de
+
+212
+00:07:47,152 --> 00:07:48,522
+efecto invernadero del mundo.
+
+213
+00:07:48,542 --> 00:07:50,418
+Pero el gran problema de nuestro hormigón
+
+214
+00:07:50,438 --> 00:07:51,092
+está dentro.
+
+215
+00:07:51,712 --> 00:07:53,621
+Es la armadura de acero.
+
+216
+00:07:53,641 --> 00:07:55,757
+Se inventó en el siglo XIX.
+
+217
+00:07:55,777 --> 00:07:58,307
+Aguanta la flexión y la tracción.
+
+218
+00:07:58,327 --> 00:08:01,477
+Sin ella no habría puentes ni rascacielos.
+
+219
+00:08:02,097 --> 00:08:04,397
+Los romanos no necesitaban acero.
+
+220
+00:08:04,417 --> 00:08:07,282
+Sus arcos y cúpulas trabajan a compresión:
+
+221
+00:08:07,302 --> 00:08:10,229
+la piedra empuja a la piedra y se sostiene.
+
+222
+00:08:10,849 --> 00:08:12,779
+Pero en el nuestro, el agua y la sal
+
+223
+00:08:12,799 --> 00:08:15,118
+penetran poco a poco en el hormigón y llegan
+
+224
+00:08:15,138 --> 00:08:15,752
+al acero.
+
+225
+00:08:15,772 --> 00:08:17,409
+Y el acero empieza a oxidarse.
+
+226
+00:08:18,029 --> 00:08:20,481
+El óxido ocupa más espacio que el metal.
+
+227
+00:08:20,501 --> 00:08:22,898
+Según los ingenieros, una varilla puede
+
+228
+00:08:22,918 --> 00:08:24,471
+hincharse hasta 4 veces.
+
+229
+00:08:25,091 --> 00:08:28,589
+El óxido revienta el hormigón desde dentro.
+
+230
+00:08:28,609 --> 00:08:31,659
+Salen grietas, se caen trozos y entra
+
+231
+00:08:31,679 --> 00:08:33,231
+todavía más agua.
+
+232
+00:08:33,851 --> 00:08:36,319
+Por eso muchas estructuras de hormigón
+
+233
+00:08:36,339 --> 00:08:38,806
+armado duran de 50 a 100 años, a veces
+
+234
+00:08:38,826 --> 00:08:39,399
+menos.
+
+235
+00:08:39,419 --> 00:08:41,768
+Aunque a principios del siglo XX los
+
+236
+00:08:41,788 --> 00:08:44,256
+ingenieros esperaban que duraran 1000.
+
+237
+00:08:44,876 --> 00:08:47,876
+Pero si la receta romana era tan buena, ¿por
+
+238
+00:08:47,896 --> 00:08:49,009
+qué se olvidó?
+
+239
+00:08:49,029 --> 00:08:50,708
+¿Y de verdad se olvidó?
+
+240
+00:08:50,728 --> 00:08:53,414
+Aquí empieza la historia de detectives.
+
+241
+00:08:54,034 --> 00:08:56,111
+Se suele decir que la receta del hormigón
+
+242
+00:08:56,131 --> 00:08:57,090
+romano se perdió.
+
+243
+00:08:57,110 --> 00:08:59,234
+Pero las fuentes no coinciden, y no es tan
+
+244
+00:08:59,254 --> 00:08:59,840
+sencillo.
+
+245
+00:09:00,460 --> 00:09:02,112
+El imperio se debilitaba.
+
+246
+00:09:02,132 --> 00:09:04,534
+Había menos dinero para grandes obras.
+
+247
+00:09:04,554 --> 00:09:07,128
+Los maestros se dispersaron y el poder se
+
+248
+00:09:07,148 --> 00:09:09,492
+desplazó al norte, lejos de la ceniza
+
+249
+00:09:09,512 --> 00:09:10,299
+volcánica.
+
+250
+00:09:10,919 --> 00:09:13,655
+En la Edad Media se construía sobre todo con
+
+251
+00:09:13,675 --> 00:09:15,320
+mortero de cal corriente.
+
+252
+00:09:15,340 --> 00:09:17,674
+Cúpulas gigantes de hormigón como las
+
+253
+00:09:17,694 --> 00:09:19,396
+romanas casi no se hacían.
+
+254
+00:09:20,016 --> 00:09:22,695
+Incluso Vitruvio describía la mezcla de otra
+
+255
+00:09:22,715 --> 00:09:25,225
+forma: primero la cal con agua y luego lo
+
+256
+00:09:25,245 --> 00:09:25,787
+demás.
+
+257
+00:09:25,807 --> 00:09:27,868
+No parece una mezcla en caliente.
+
+258
+00:09:27,888 --> 00:09:30,566
+Entonces, ¿quién tiene razón: el libro o las
+
+259
+00:09:30,586 --> 00:09:31,241
+piedras?
+
+260
+00:09:31,861 --> 00:09:34,292
+La respuesta apareció en Pompeya.
+
+261
+00:09:34,312 --> 00:09:35,550
+En el año 79 d.
+
+262
+00:09:35,570 --> 00:09:38,332
+C., la erupción del Vesubio sepultó la
+
+263
+00:09:38,352 --> 00:09:41,512
+ciudad bajo la ceniza, junto con una casa en
+
+264
+00:09:41,532 --> 00:09:42,174
+obras.
+
+265
+00:09:42,794 --> 00:09:45,499
+Montones de material, herramientas…
+
+266
+00:09:45,519 --> 00:09:48,085
+todo se congeló como en una foto.
+
+267
+00:09:48,105 --> 00:09:51,090
+En 2025, el equipo de Masic estudió esa
+
+268
+00:09:51,110 --> 00:09:51,719
+obra.
+
+269
+00:09:52,339 --> 00:09:54,612
+Allí encontraron una mezcla seca con
+
+270
+00:09:54,632 --> 00:09:56,044
+trocitos de cal viva.
+
+271
+00:09:56,064 --> 00:09:58,681
+La habían mezclado con ceniza de antemano,
+
+272
+00:09:58,701 --> 00:09:59,770
+antes del agua.
+
+273
+00:09:59,790 --> 00:10:02,120
+Ese es el primer paso de la mezcla en
+
+274
+00:10:02,140 --> 00:10:02,865
+caliente.
+
+275
+00:10:03,485 --> 00:10:05,665
+Masic llamó a esta obra una cápsula del
+
+276
+00:10:05,685 --> 00:10:06,227
+tiempo.
+
+277
+00:10:06,247 --> 00:10:08,171
+Y a Vitruvio, en su opinión, quizá
+
+278
+00:10:08,191 --> 00:10:10,525
+simplemente se le entendió mal: él también
+
+279
+00:10:10,545 --> 00:10:12,315
+mencionaba el calor al mezclar.
+
+280
+00:10:12,935 --> 00:10:14,594
+Y ahora lo más inesperado.
+
+281
+00:10:14,614 --> 00:10:17,169
+Esa misma erupción mató a Plinio el Viejo.
+
+282
+00:10:17,189 --> 00:10:19,800
+Comandaba la flota en Miseno y navegó hacia
+
+283
+00:10:19,820 --> 00:10:21,983
+el volcán para rescatar a la gente.
+
+284
+00:10:22,603 --> 00:10:25,034
+El hombre que escribió que el hormigón
+
+285
+00:10:25,054 --> 00:10:27,776
+romano se hace más fuerte cada día murió en
+
+286
+00:10:27,796 --> 00:10:30,519
+la misma erupción que nos conservó una obra
+
+287
+00:10:30,539 --> 00:10:31,160
+romana.
+
+288
+00:10:31,780 --> 00:10:33,534
+Y ahora, lo prometido.
+
+289
+00:10:33,554 --> 00:10:36,808
+Aquí tienes un trozo de hormigón mezclado en
+
+290
+00:10:36,828 --> 00:10:37,695
+caliente.
+
+291
+00:10:37,715 --> 00:10:40,082
+Dentro, un grumo blanco de cal.
+
+292
+00:10:40,102 --> 00:10:41,037
+Golpeamos…
+
+293
+00:10:41,057 --> 00:10:42,742
+y aparece una grieta.
+
+294
+00:10:43,362 --> 00:10:44,890
+Dejamos pasar el agua.
+
+295
+00:10:44,910 --> 00:10:47,630
+Dos semanas de experimento en 20 segundos.
+
+296
+00:10:47,650 --> 00:10:50,250
+El agua encuentra el grumo, el calcio se
+
+297
+00:10:50,270 --> 00:10:52,930
+disuelve y en la grieta crecen cristales.
+
+298
+00:11:07,850 --> 00:11:09,990
+La grieta se estrecha.
+
+299
+00:11:10,010 --> 00:11:11,402
+Cada vez más.
+
+300
+00:11:11,422 --> 00:11:14,061
+Y listo: el agua ya no pasa.
+
+301
+00:11:14,081 --> 00:11:16,719
+La piedra se ha curado sola.
+
+302
+00:11:17,339 --> 00:11:20,843
+Quizá algún día nuestras casas también duren
+
+303
+00:11:20,863 --> 00:11:22,164
+miles de años.
+
+304
+00:11:22,184 --> 00:11:25,247
+Yo, Gur, he vivido toda la vida en una
+
+305
+00:11:25,267 --> 00:11:25,981
+cueva.
+
+306
+00:11:26,001 --> 00:11:28,477
+Una casa así no la rechazaría.
+
+307
+00:11:29,097 --> 00:11:30,554
+Y una pregunta para ti.
+
+308
+00:11:30,574 --> 00:11:33,181
+¿Cuántos años tiene la casa en la que vives?
+
+309
+00:11:33,201 --> 00:11:35,698
+Escribe un solo número en los comentarios.
+
+310
+00:11:35,718 --> 00:11:37,285
+Y suscríbete a PastSpark.

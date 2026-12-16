@@ -82,3 +82,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-ree
 4. Праздничный декабрь: «Rockin' Around the Christmas Tree», «Holly Jolly Christmas» (пик), «Hot Cocoa Swing» (Peaceful Reveries, самый быстрый рост) — праздник/конфетти в кадре. → «Колизей: сколько дней длился праздник?» (конфетти, календарь 1→100). Трендовое аудио через API не добавить — только вручную; классика часто закрыта для бизнес-аккаунтов.
 5. ChatGPT Wrapped (растёт) — для нас не берём: «Wrapped»-шаблоны у нас провалились (30–46 просмотров).
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026
+
+## 2026-12-16
+1. «December Really Said…» (justtrip.it, original audio) — 1.8M Reels, пик; итоги/«а декабрь такой…» (SocialPilot, 14.12).
+2. Рождественские треки на подъёме: «Hot Cocoa Swing», «December Magic» (Peaceful Reveries), «Driving Home for Christmas» — через API аудио не добавить; на бизнес-аккаунтах классика может быть недоступна (SocialPilot 14.12).
+3. «ChatGPT Wrapped» / итоги года — рост (98K). Wrapped-карточки у нас уже проваливались (30 просмотров) → не копируем.
+4. Скрытое сообщение / угадай слово по буквам (формат «-A messages», mean.ceo 09.12) → использован: «Строителям не заплатили» — слово из 10 букв открывается по буквам.
+5. RU: хук-вопрос с неожиданной цифрой + участие зрителя (vc.ru) → «Сколько дней шло письмо?» (9? 30? 90?) и «Посчитай фаланги на своей руке» (зритель делает действие).
+Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026, vc.ru/marketing/3051666

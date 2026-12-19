@@ -75,6 +75,14 @@ Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-ree
 5. Аудио недели: Deck The Halls (Jazz), Yellow (Coldplay, растёт), Vogue (Madonna, растёт), Ring Ring Ring — через API не добавить, только вручную в приложении.
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026
 
+## 2026-12-19
+1. «All I want for Christmas is…» — липсинк праздничной песни → поворот про деньги (Later, 18.12). → «Краска дороже золота» (деньги-поворот в истории).
+2. «Yearly recap» (Superfriend – SOFY) — скрапбук-итоги года, страницы перелистываются (Later, 18.12).
+3. «If you don't fail…» — монтаж пути к цели (Later, 18.12).
+4. Внутренний тренд аккаунта: кинематографичный AI-ролик о динозаврах — 80 945 просмотров (18.12). → «Мамонты и пирамиды» (доисторика, зрелищные животные).
+5. «What languages do you speak» — вопрос → быстрые неожиданные ответы (Later, 11.12) — структура «вопрос с 0 с → раскрытие». Аудио через API не добавить — только вручную в приложении.
+Sources: later.com/blog/instagram-reels-trends, статистика Windsor 19.12
+
 ## 2026-12-15
 1. «December Really Said…» (justtrip.it original audio, пик 1.8M) — «декабрь такой: …» — короткие факт-подписи поверх клипа (SocialPilot, обновл. 14.12). → во всех трёх рилсах крупная плашка-вопрос с 0 с.
 2. Hidden-message / text-reveal («-A messages», mean.ceo Dec 2026) — тайна раскрывается в конце. → «Что внутри этого камня?» (Антикитерский механизм, ответ одним словом в конце).

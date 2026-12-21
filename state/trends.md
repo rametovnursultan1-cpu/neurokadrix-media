@@ -3,6 +3,15 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-21
+1. «ChatGPT Wrapped» — итоги года, ≈98 тыс. Reels, растёт (SocialPilot, 14.12). Узнаваемый чужой шаблон не копируем (Wrapped 12.12 = 52 просмотра).
+2. «December Really Said…» — хаос декабря, ≈1,8 млн, пик (SocialPilot). → «За одну ночь исчезли годы»: 31 декабря 7208 → 1 января 1700.
+3. Праздничные раскрытия и огни: Hot Cocoa Swing, December Magic растут (SocialPilot); «The switch to Christmas», «Then and now» — было/стало (Chatfuel, 01–07.12). → календарь 7208 → 1700, ветки, фейерверк.
+4. «A girl's version of GTA 6» — ролик как «миссия» с итогом в конце (Chatfuel). → «Голубь против самолётов»: миссия на 32 км, результат в финале.
+5. RU/KZ-сегмент: свежих недельных данных поиск не дал (только общие гайды) — опора на свою статистику: животные, предметы, счёт.
+Аудио через API не добавить — вручную в приложении.
+Sources: socialpilot.co/blog/instagram-reels-trends, chatfuel.com/blog/instagram-reels-trends-2026-12-01
+
 ## 2026-12-05
 1. «5 stages of being…» — пять клипов от уверенности к панике (Later, 13.11). → использован: «5 стадий конца года».
 2. Итоги года / «I feel like I haven't done much this year» + year-end recap (Later 20.11; mean.ceo Dec 2026). → использован в «5 стадий конца года» (год загружен на 93%).

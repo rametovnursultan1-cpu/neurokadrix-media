@@ -3,6 +3,14 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-22
+1. Текстовые ролики, понятные без звука (text-led storytelling, «hidden message / text-reveal») — mean.ceo, Reels Trends December 2026. → все 3 рилса сегодня без голоса: история крупными титрами, ответ-раскрытие в конце.
+2. «Then vs now» / «было — стало» — там же. → «Ботинку 5 500 лет»: древний ботинок и «размер как у нас сейчас».
+3. Знакомые форматы, где зритель угадывает развязку (predictable punchline) — там же. → «Оксфорд старше ацтеков: миф или правда?», «Клеопатра ближе к пирамидам или к Луне: 1 или 2?».
+4. Длина 15–30 с с быстрой развязкой — там же. → сегодняшние 27 с (наши прошлые 39–52 с).
+5. RU/KZ-сегмент: свежих недельных данных опять нет; по своей статистике бытовые предметы и еда (ластик 1 595, морковь 1 443, зажигалка 1 839) сильнее «учебной» древности (Царская дорога 380).
+Аудио через API не добавить — вручную в приложении.
+
 ## 2026-12-21
 1. «ChatGPT Wrapped» — итоги года, ≈98 тыс. Reels, растёт (SocialPilot, 14.12). Узнаваемый чужой шаблон не копируем (Wrapped 12.12 = 52 просмотра).
 2. «December Really Said…» — хаос декабря, ≈1,8 млн, пик (SocialPilot). → «За одну ночь исчезли годы»: 31 декабря 7208 → 1 января 1700.

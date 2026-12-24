@@ -10,7 +10,7 @@ ev = json.load(open(os.path.join(HERE, 'events.json'))); DUR = ev['dur']; EV = e
 KEY = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 MODE = sys.argv[3] if len(sys.argv) > 3 else 'jazz'
 N = int((DUR + 2) * SR)
-mus = np.zeros((N, 2)); fol = np.zeros((N, 2)); vox = np.zeros((N, 2))
+mus = np.zeros((N, 2)); fol = np.zeros((N, 2)); vox = np.zeros((N, 2)); tun = np.zeros((N, 2)); tmask = np.zeros(N)
 rng = np.random.default_rng(4)
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 vact = np.zeros(N); sil = np.ones(N)
@@ -113,9 +113,18 @@ for e in EV:
     elif ty == 'lock': d = .08; S.add(fol, np.sin(2 * np.pi * 2400 * S.t_(d)) * S.env_exp(d, .02) * .25, t, 1, rng.uniform(-.5, .5))
     elif ty == 'beep': d = .12; S.add(fol, np.sin(2 * np.pi * 1000 * S.t_(d)) * np.minimum(1, (d - S.t_(d)) / .02) * .2, t, 1, 0)
     elif ty == 'step': S.add(fol, S.thump(1, 120), t, .35, 0)
+    elif ty == 'tune':  # public-domain melodies: jingle (Jingle Bells chorus, 1857), silent (Silent Night, 1818)
+        TUNES = {'jingle': (.27, [(76,1),(76,1),(76,2),(76,1),(76,1),(76,2),(76,1),(79,1),(72,1.5),(74,.5),(76,4),(77,1),(77,1),(77,1.5),(77,.5),(77,1),(76,1),(76,1),(76,.5),(76,.5),(76,1),(74,1),(74,1),(76,1),(74,2),(79,2)]),
+                 'silent': (.36, [(67,1.5),(69,.5),(67,1),(64,3),(67,1.5),(69,.5),(67,1),(64,3),(74,2),(74,1),(71,3),(72,2),(72,1),(67,3)])}
+        u, notes = TUNES[e.get('tune', 'jingle')]; tc = t; harm = e.get('inst', 'harm') == 'harm'
+        for m, d in notes:
+            dd = d * u; f = hz(m); tt = S.t_(dd + .15)
+            if harm: x = S.bp(sum(np.sin(2 * np.pi * f * k * tt * (1 + .004 * np.sin(2 * np.pi * 5 * tt))) / k ** 1.2 for k in range(1, 7)), 300, 4000) * np.minimum(1, tt / .03) * np.minimum(1, np.maximum(0, (dd + .1 - tt) / .1))
+            else: x = (np.sin(2 * np.pi * f * tt) + .3 * np.sin(2 * np.pi * f * 2 * tt)) * np.minimum(1, tt / .08) * np.minimum(1, np.maximum(0, (dd + .1 - tt) / .15))
+            S.add(tun, S.norm(x) * .22, tc, 1, 0); a0 = int(tc * SR); tmask[a0:a0 + len(tt)] = 1; tc += dd
 
-duck = (1 - .6 * vd)[:, None]
-out = (mus * .45 * duck + fol * .75) * sil[:, None] + vox
+duck = ((1 - .6 * vd) * (1 - .75 * uniform_filter1d(tmask, int(.3 * SR))))[:, None]
+out = (mus * .45 * duck + fol * .75) * sil[:, None] + vox + tun * (1 - .45 * vd)[:, None]
 m_ = vact[:len(out)] > 0
 rms = lambda x: 20 * np.log10(np.sqrt((x[m_] ** 2).mean()) + 1e-9)
 print('voice', round(rms(vox), 1), 'music', round(rms(mus * .45 * duck), 1), 'foley', round(rms(fol * .75), 1))

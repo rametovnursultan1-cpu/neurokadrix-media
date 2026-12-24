@@ -1,0 +1,54 @@
+// Voiced New Year reel: how the military started "tracking Santa" (NPR 19.12.2014 «NORAD's Santa Tracker Began With A Typo And A Good Sport»; Smithsonian NASM).
+// December 1955, Colorado Springs: a newspaper ad (Sears) printed a "call Santa" number with a misprint — it rang the red hotline on Col. Harry Shoup's desk at the
+// Continental Air Defense Command (now NORAD). He thought it was a joke, then the child started crying; he ho-ho'd and asked if the boy had been good.
+// Calls kept coming, he had airmen answer as Santa; on Christmas Eve an airman drew a sleigh and eight reindeer on the tracking board.
+import { DURS, LINES } from './data.js';
+import { W, H, TAU, init, ctx, clamp, lerp, seg, eo, eio, hash, timeline, pop, sky, dust, floor, title, sub, chip, man, AMBER, CREAM, INK, RED } from '../hist-common/hist.js';
+import { rr, txt, stamp, bubble, snowfall, wrap, baseEvents } from '../hist-common/kit.js';
+import { glow, bokeh, cam, shake, GOLD, BULB } from '../xmas-common/xk.js';
+init(document.getElementById('c').getContext('2d'));
+const { T, DUR } = timeline(DURS, .28); const E = i => T[i] + DURS[i];
+const OLIVE = '#5A6A3A';
+function desk(t) { sky(t, '#0E0C12', '#1A1620', '#0A080C'); glow(540, 700, 800, 'rgba(255,220,160,A)', .18); ctx.fillStyle = '#4A2E1A'; ctx.fillRect(0, 1250, W, 700); ctx.fillStyle = '#5A3820'; ctx.fillRect(0, 1250, W, 30); }
+function phone(x, y, s, t, ring = 0, lift = 0) { ctx.save(); const sh = ring ? Math.sin(t * 60) * 8 * ring : 0; ctx.translate(x + sh, y); ctx.scale(s, s); glow(0, -60, 320, 'rgba(255,40,40,A)', .35 * (ring ? .6 + .4 * Math.sin(t * 20) : .3));
+  ctx.fillStyle = '#C8201E'; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-170, 60); ctx.lineTo(-120, -90); ctx.lineTo(120, -90); ctx.lineTo(170, 60); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#F2E6D0'; ctx.beginPath(); ctx.arc(0, -10, 70, 0, TAU); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#C8201E'; for (let i = 0; i < 10; i++) { const a = -Math.PI * .3 + i * .5; ctx.beginPath(); ctx.arc(Math.cos(a) * 48, -10 + Math.sin(a) * 48, 11, 0, TAU); ctx.fill(); } ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(0, -10, 16, 0, TAU); ctx.fill();
+  ctx.save(); ctx.translate(0, -110 - lift * 260); ctx.rotate(-lift * .5); rr(-190, -36, 380, 56, 26, '#D8221E', INK, 6); rr(-200, -30, 80, 70, 24, '#D8221E', INK, 6); rr(120, -30, 80, 70, 24, '#D8221E', INK, 6); ctx.restore();
+  if (lift > .2) { ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(150, 40); ctx.bezierCurveTo(260, 60, 200, -200 - lift * 200, 120, -120 - lift * 260); ctx.stroke(); }
+  ctx.restore(); if (ring) for (let i = 0; i < 3; i++) { const u = (t * 2.5 + i / 3) % 1; ctx.save(); ctx.globalAlpha = 1 - u; ctx.strokeStyle = '#FFD45A'; ctx.lineWidth = 8; for (const sd of [-1, 1]) { ctx.beginPath(); ctx.arc(x, y - 60 * s, (220 + u * 160) * s, sd > 0 ? -.5 : Math.PI - .5, sd > 0 ? .3 : Math.PI + .3); ctx.stroke(); } ctx.restore(); } }
+function colonel(x, y, s, t, o = {}) { const m = man(x, y, s, t, { col: OLIVE, sleeve: '#4A5A2E', belt: '#2A2A1A', expr: o.expr ?? 'flat', look: o.look ?? 1, dir: o.dir ?? 1, arms: o.arms }); const [hx, hy] = m.head; rr(hx - s * .55, hy - s * .62, s * 1.1, s * .3, s * .08, '#4A5A2E', INK, 4); rr(hx - s * .58, hy - s * .38, s * 1.16, s * .1, 4, '#2A2A1A', null); ctx.fillStyle = GOLD; ctx.beginPath(); ctx.arc(hx, hy - s * .5, s * .07, 0, TAU); ctx.fill(); return m; }
+function radarRoom(t) { sky(t, '#04100C', '#082018', '#020806'); rr(90, 420, 900, 900, 30, '#03140E', '#2AFF8A', 6); ctx.save(); ctx.beginPath(); ctx.roundRect(96, 426, 888, 888, 26); ctx.clip(); ctx.strokeStyle = 'rgba(42,255,138,.25)'; ctx.lineWidth = 2; for (let i = 1; i < 6; i++) { ctx.beginPath(); ctx.arc(540, 870, i * 90, 0, TAU); ctx.stroke(); }
+  ctx.fillStyle = 'rgba(42,255,138,.18)'; ctx.beginPath(); ctx.moveTo(250, 640); ctx.bezierCurveTo(420, 520, 760, 560, 840, 700); ctx.bezierCurveTo(880, 900, 700, 1050, 560, 1120); ctx.bezierCurveTo(430, 1000, 300, 900, 250, 640); ctx.fill();
+  const a = t * 2.2; const g = ctx.createConicGradient ? ctx.createConicGradient(a, 540, 870) : null; if (g) { g.addColorStop(0, 'rgba(42,255,138,.5)'); g.addColorStop(.12, 'rgba(42,255,138,0)'); g.addColorStop(1, 'rgba(42,255,138,0)'); ctx.fillStyle = g; ctx.fillRect(96, 426, 888, 888); } ctx.strokeStyle = '#2AFF8A'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(540, 870); ctx.lineTo(540 + Math.cos(a) * 600, 870 + Math.sin(a) * 600); ctx.stroke(); ctx.restore(); }
+function adPage(t, hl) { rr(110, 420, 860, 1080, 8, '#F2EAD6', '#8A8070', 4); txt('РЕКЛАМА МАГАЗИНА', 540, 500, 40, '#8A2A1A'); ctx.fillStyle = INK; ctx.fillRect(150, 540, 780, 4);
+  // santa face
+  ctx.fillStyle = '#E8302A'; ctx.beginPath(); ctx.moveTo(400, 760); ctx.lineTo(560, 600); ctx.lineTo(690, 760); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#FFF'; ctx.beginPath(); ctx.arc(565, 600, 26, 0, TAU); ctx.fill(); ctx.fillStyle = '#F2C8A8'; ctx.beginPath(); ctx.arc(545, 820, 90, 0, TAU); ctx.fill(); ctx.fillStyle = '#FFF'; ctx.beginPath(); ctx.arc(545, 880, 100, 0, Math.PI); ctx.fill(); rr(400, 740, 290, 40, 20, '#FFF', null);
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(515, 805, 9, 0, TAU); ctx.arc(575, 805, 9, 0, TAU); ctx.fill();
+  txt('ПОЗВОНИ', 540, 1090, 92, '#C8201E'); txt('САНТЕ!', 540, 1190, 92, '#C8201E'); const num = ['☎', ' ', 'X', 'X', '-', 'X', 'X', 'X', 'X']; num.forEach((c, i) => txt(c, 250 + i * 66, 1330, 74, INK)); if (hl > 0) { ctx.strokeStyle = RED; ctx.lineWidth = 10; ctx.beginPath(); ctx.ellipse(250 + 6 * 66, 1330, 50 * hl, 60 * hl, 0, 0, TAU); ctx.stroke(); } }
+function scene(t) {
+  if (t < T[1] - .1) { const lift = eo(seg(t, 1.0, 1.5)); const [sx, sy] = shake(t, .0, 16); ctx.save(); cam(1.0 + .12 * eo(seg(t, 0, 1.2)), 540, 1150, sx, sy); desk(t); phone(540, 1200, 1.6, t, lift < .1 ? 1 : 0, lift); ctx.restore();
+    title(t, -.3, 'РЕБЁНОК ПОЗВОНИЛ', 'ВОЕННЫМ', 260, { pa: 88, pb: 130 }); bubble(720, 620, -1, pop(t, 1.5), 'ЭТО\nСАНТА?', INK, 64); chip(540, 1760, 'СЕКРЕТНАЯ ГОРЯЧАЯ ЛИНИЯ', pop(t, 2.2), RED, 50); return; }
+  if (t < T[2] - .1) { radarRoom(t); for (let i = 0; i < 5; i++) { const bx = 300 + hash(i) * 480, by = 620 + hash(i * 3) * 460, a = (t * 2.2) % TAU, ang = (Math.atan2(by - 870, bx - 540) + TAU) % TAU, d = (a - ang + TAU) % TAU; ctx.fillStyle = `rgba(120,255,180,${clamp(1 - d / 2)})`; ctx.beginPath(); ctx.arc(bx, by, 10, 0, TAU); ctx.fill(); }
+    colonel(240, 1820, 170, t, { look: 1, arms: [.3, -.2] }); colonel(840, 1820, 170, t, { look: -1, dir: -1, arms: [.3, -.2] }); chip(540, 150, 'КОЛОРАДО · 1955', pop(t, T[1]), CREAM, 54); title(t, T[1] + .1, 'ШТАБ', 'ПРОТИВОВОЗДУШНОЙ ОБОРОНЫ', 290, { pa: 120, pb: 64 }); return; }
+  if (t < T[3] - .1) { const u = seg(t, T[2], E(2)); sky(t, '#2A1A10', '#4A2A16', '#1A0E08'); dust(t, 30, '255,220,170'); ctx.save(); cam(lerp(.9, 1.0, eo(seg(t, T[2], T[2] + 1))) + .12 * eio(seg(t, T[2] + 3.5, E(2))), 540, 1330); adPage(t, eo(seg(t, T[2] + 3.4, T[2] + 4.2))); ctx.restore();
+    title(t, T[2] + .1, 'ОПЕЧАТКА', 'В РЕКЛАМЕ', 220, { pa: 110, pb: 110 }); if (t > T[2] + 4.6) { phone(830, 1700, .55, t, 1, 0); chip(380, 1720, 'НОМЕР ВОЕННЫХ!', pop(t, T[2] + 4.6), RED, 56); } return; }
+  if (t < T[4] - .1) { desk(t); const m = colonel(330, 1700, 230, t, { expr: t < T[3] + 2.2 ? 'angry' : 'worried', look: 1, arms: [2.6, -.2] }); rr(m.handF[0] - 30, m.handF[1] - 70, 60, 150, 26, '#D8221E', INK, 5); phone(800, 1450, .7, t, 0, .8);
+    chip(540, 150, 'ПОЛКОВНИК ГАРРИ ШУП', pop(t, T[3]), CREAM, 54); bubble(700, 700, -1, pop(t, T[3] + .5), '?!', RED, 110);
+    if (t > T[3] + 2.2) { const k = pop(t, T[3] + 2.2); ctx.save(); ctx.translate(760, 1050); ctx.scale(k, k); ctx.fillStyle = '#FFF8EA'; ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(0, 0, 150, 0, TAU); ctx.fill(); ctx.stroke(); man(0, 120, 90, t, { col: '#3A7AD8', expr: 'worried', look: -1 }); for (let i = 0; i < 2; i++) { const u2 = ((t * 1.5) + i * .5) % 1; ctx.fillStyle = '#5AB8FF'; ctx.beginPath(); ctx.ellipse(-20 + i * 40, -20 + u2 * 60, 8, 12, 0, 0, TAU); ctx.fill(); } ctx.restore(); }
+    sub(t, T[3] + 2.4, E(3), 'А РЕБЁНОК ЗАПЛАКАЛ', [2], 1850, 80); return; }
+  if (t < T[5] - .1) { desk(t); bokeh(t, 10, .25); const m = colonel(380, 1720, 240, t, { expr: 'joy', look: 1, arms: [2.6, -.4] }); rr(m.handF[0] - 30, m.handF[1] - 70, 60, 150, 26, '#D8221E', INK, 5);
+    const k = pop(t, T[4] + .4); if (k) { ctx.save(); ctx.translate(720, 640); ctx.rotate(-.06); ctx.scale(k, k); txt('ХО-ХО-ХО!', 0, 0, 120, '#FF5A4A', { stroke: INK }); ctx.restore(); } title(t, T[4] + .1, 'ПОЛКОВНИК', 'СТАЛ САНТОЙ', 260, { pa: 96, pb: 110 });
+    bubble(760, 1000, -1, pop(t, T[4] + 2.0), 'ТЫ ХОРОШО\nСЕБЯ ВЁЛ?', INK, 52); return; }
+  if (t < T[6] - .1) { radarRoom(t); for (let i = 0; i < 4; i++) { const x = 160 + i * 253, ring = ((t * 3 + i * .7) % 2) < 1; colonel(x, 1820, 130, t, { expr: 'joy', look: 0, arms: [2.6, -.2] }); phone(x, 1440, .32, t, ring ? 1 : 0, 0); }
+    title(t, T[5] + .1, 'СОЛДАТЫ ОТВЕЧАЛИ', 'ЗА САНТУ', 250, { pa: 88, pb: 120 }); chip(540, 1380, 'ЗВОНКИ НЕ ПРЕКРАЩАЛИСЬ', pop(t, T[5] + 1.2), AMBER, 50); return; }
+  const u = seg(t, T[6], E(6)); radarRoom(t); const p = eo(seg(t, T[6] + .6, E(6) - .4)); ctx.save(); ctx.setLineDash([14, 12]); ctx.strokeStyle = '#FFD45A'; ctx.lineWidth = 5; ctx.beginPath(); for (let i = 0; i <= 40 * p; i++) { const q = i / 40; ctx.lineTo(lerp(160, 760, q), 720 + Math.sin(q * 5) * 120 + q * 200); } ctx.stroke(); ctx.restore();
+  const sx2 = lerp(160, 760, p), sy2 = 720 + Math.sin(p * 5) * 120 + p * 200; ctx.save(); ctx.translate(sx2, sy2); glow(0, 0, 140, 'rgba(255,220,120,A)', .6); ctx.fillStyle = '#FFD45A'; ctx.beginPath(); ctx.moveTo(-60, -14); ctx.lineTo(30, -14); ctx.quadraticCurveTo(50, -14, 44, 18); ctx.lineTo(-50, 18); ctx.closePath(); ctx.fill(); for (let i = 0; i < 8; i++) { ctx.beginPath(); ctx.arc(70 + (i >> 1) * 40, (i % 2 ? 12 : -12), 9, 0, TAU); ctx.fill(); } ctx.restore();
+  title(t, T[6] + .1, 'ВОЕННЫЕ СЛЕДЯТ', 'ЗА САНТОЙ', 250, { pa: 92, pb: 120 }); chip(540, 1420, 'С 1955 ГОДА', pop(t, T[6] + 2.4), GOLD, 64); snowfall(t, 30, .4);
+  colonel(540, 1850, 150, t, { expr: 'joy', look: 0, arms: [2.6, -2.6] });
+}
+const { EV, ev } = baseEvents(LINES, T);
+ev(.0, 'alarm'); ev(.5, 'alarm'); ev(1.0, 'snap'); ev(1.5, 'pop'); ev(2.2, 'pop'); ev(T[1] + .2, 'scan'); ev(T[2] + 3.4, 'strike'); ev(T[2] + 4.6, 'alarm'); ev(T[3] + .5, 'pop'); ev(T[4] + .4, 'ding'); ev(T[4] + 2.0, 'pop');
+for (let i = 0; i < 5; i++) ev(T[5] + .3 + i * .7, 'beep'); ev(T[6] + .6, 'scan'); ev(T[6] + 2.4, 'ding');
+EV.sort((a, b) => a.t - b.t);
+const render = wrap(scene, T, DUR); window.DUR = DUR; window.EV = EV; window.render = render;
+Promise.all([document.fonts.load('900 60px Montserrat')]).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });

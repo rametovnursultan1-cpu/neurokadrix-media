@@ -139,3 +139,11 @@ Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-ree
 4. Зрелищная доисторика и AI-кино (у нас: фильм владельца про динозавров 129 тыс.) → «Самый древний рисунок» (пещера, факел, охота).
 5. Короче = лучше: Reels 30–45 с с ответом в конце (mean.ceo Dec 2026) → 39–48 с.
 Sources: socialpilot.co/blog/instagram-reels-trends, blog.mean.ceo/instagram-reels-trends-december-2026, later.com/blog/instagram-reels-trends
+
+## 2026-12-24
+1. Новогодняя неделя: еда к столу и зимние темы (салаты, ёлка, каток) — сезонный пик интереса в RU/KZ ленте → «Оливье: что клали вместо колбасы?» и «Первые коньки».
+2. «Вопрос + 3 варианта на экране с 1 с» по-прежнему главный хук квиз-рилсов (SocialPilot, mean.ceo Dec 2026) → «1? 5? 20?», «1 ДЕРЕВО / 2 КОСТЬ / 3 ЖЕЛЕЗО».
+3. Животные-герои с абсурдной историей стабильно делятся (у нас: медведь-рядовой 1 416, голубь) → «Кот-мэр Аляски».
+4. Короткие 25–35 с, ответ в последние 5 с (metricool / mean.ceo 2026) → все три 26–28 с.
+5. Угадай слово по буквам (Wordle-подобные плитки) — механика участия → оливье «6 букв».
+Sources: blog.mean.ceo/instagram-reels-trends-december-2026, socialpilot.co/blog/instagram-reels-trends, metricool.com/instagram-trends

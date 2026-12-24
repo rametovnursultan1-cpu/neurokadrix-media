@@ -46,8 +46,9 @@ function windowNight(x, y, w, h, t, curtain = 0, inside = false) { rr(x - 14, y 
   if (curtain > 0) for (const sd of [-1, 1]) { const cw = (w / 2 + 40) * curtain, x0 = sd < 0 ? x - 40 : x + w + 40 - cw; ctx.fillStyle = '#8A1E2A'; ctx.fillRect(x0, y - 40, cw, h + 80); ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 6; for (let i = 1; i < 6; i++) { ctx.beginPath(); ctx.moveTo(x0 + cw * i / 6, y - 40); ctx.lineTo(x0 + cw * i / 6, y + h + 40); ctx.stroke(); } } }
 function roomBase(t, warm = 1) { wallpaper(t, '#3A1E1A', 'rgba(255,200,140,.07)'); const g = ctx.createLinearGradient(0, 1450, 0, H); g.addColorStop(0, '#5A3420'); g.addColorStop(1, '#2A160C'); ctx.fillStyle = g; ctx.fillRect(0, 1450, W, H - 1450); ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 4; for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.moveTo(i * 140 - 100, H); ctx.lineTo(540 + (i * 140 - 640) * .35, 1450); ctx.stroke(); } }
 function forest(t) { sky(t, '#0A1430', '#1A2A5A', '#4A5A8A'); for (let l = 0; l < 3; l++) for (let i = 0; i < 9; i++) { const x = ((i * 150 + l * 70 + hash(i + l * 9) * 60 - t * (8 + l * 10)) % 1350 + 1350) % 1350 - 120, s = (.3 + l * .18) * (.75 + .5 * hash(i * 3 + l)); ctx.save(); ctx.globalAlpha = .45 + l * .27; fir(x, 1360 + l * 80 + hash(i * 7 + l) * 40, s, t, { lights: 0, deco: 0, snow: true }); ctx.restore(); } floor(1500, '#E8EEF6', '#B8C6D8'); snowfall(t, 90, .8); }
-function newspaper(x, y, s, rot, k, t) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s * k, s * k); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(-380, -500, 780, 1020); rr(-400, -520, 800, 1040, 6, '#F2EAD6', '#8A8070', 4);
+function newspaper(x, y, s, rot, k, t, hl = 0) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s * k, s * k); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(-380, -500, 780, 1020); rr(-400, -520, 800, 1040, 6, '#F2EAD6', '#8A8070', 4);
   txt('ПРАВДА', 0, -430, 110, '#B81E1E'); ctx.fillStyle = INK; ctx.fillRect(-360, -360, 720, 6); txt('28 ДЕКАБРЯ 1935', 0, -325, 34, INK); ctx.fillRect(-360, -295, 720, 3);
+  if (hl > 0) { ctx.fillStyle = 'rgba(255,220,60,.65)'; ctx.fillRect(-340, 72, 680 * hl, 74); }
   ['ДАВАЙТЕ', 'ОРГАНИЗУЕМ', 'К НОВОМУ ГОДУ', 'ДЕТЯМ', 'ХОРОШУЮ ЁЛКУ!'].forEach((l, i) => txt(l, 0, -220 + i * 82, i === 4 ? 78 : 66, i === 4 ? '#B81E1E' : INK));
   ctx.fillStyle = 'rgba(40,30,20,.45)'; for (let i = 0; i < 9; i++) { ctx.fillRect(-360, 250 + i * 28, 340, 12); ctx.fillRect(20, 250 + i * 28, 340, 12); } txt('П. ПОСТЫШЕВ', 200, 480, 34, INK); ctx.restore(); }
 function cal(x, y, yr, s = 1, hl = false) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-120, -110, 240, 220, 20, CREAM, INK, 8); rr(-120, -110, 240, 64, 20, hl ? '#2AA84A' : RED, INK, 8); txt(String(yr), 0, 30, 70, INK); ctx.restore(); }
@@ -56,11 +57,10 @@ function kid(x, y, s, t, col, ph) { const b = Math.abs(Math.sin(t * 5 + ph)) * 3
 function scene(t) {
   if (t < T[1] - .1) { const [sx, sy] = shake(t, .55); ctx.save(); cam(1 + .1 * eo(seg(t, 0, DURS[0])), 540, 1100, sx, sy); roomBase(t); windowNight(90, 520, 300, 420, t); fir(640, 1600, 1.0, t, { lights: 1, deco: 1, star: 8 }); bokeh(t, 10, .22); ctx.restore();
     stamp(600, 1020, 'ЗАПРЕЩЕНО', pop(t, .5, .25), RED, 120, -.14, 'rgba(255,243,220,.92)');
-    title(t, -.3, 'ЁЛКУ ЗАПРЕТИЛИ.', 'НА СКОЛЬКО ЛЕТ?', 250, { pa: 96, pb: 110 });
-    [['1?', 230, 1.0], ['7?', 540, 1.4], ['20?', 850, 1.8]].forEach(([s, x, t0]) => { const k = pop(t, t0); if (!k) return; ctx.save(); ctx.translate(x, 1560); ctx.scale(k, k); rr(-130, -70, 260, 140, 36, CREAM, INK, 9); txt(s, 0, 4, 72, INK); ctx.restore(); });
-    sub(t, 2.3, E(0), 'ПИШИ ЧИСЛО ДО ОТВЕТА', [1], 1790, 70); return; }
+    title(t, -.3, 'В СССР ЁЛКУ', 'ЗАПРЕТИЛИ', 250, { pa: 110, pb: 130 });
+    chip(540, 1640, 'ЗАПРЕТ ДЛИЛСЯ ГОДАМИ', pop(t, 1.0), AMBER, 54); return; }
   if (t < T[2] - .1) { const u = seg(t, T[1], E(1)); ctx.save(); cam(lerp(1.08, 1.0, eio(u)), 540, 1000); roomBase(t); windowNight(760, 480, 240, 360, t); glow(540, 1000, 900, 'rgba(255,180,90,A)', .25); fir(540, 1580, .95, t, { lights: 0, deco: 1, candles: true, star: 8 }); kid(220, 1700, 150, t, '#3A7AD8', 0); kid(860, 1700, 150, t, '#D84A8A', 1.5); ctx.restore(); dust(t, 30, '255,220,160');
-    chip(540, 150, 'РОССИЯ · ДО 1917 ГОДА', pop(t, T[1]), CREAM, 50); title(t, T[1] + .1, 'РОЖДЕСТВЕНСКАЯ', 'ЁЛКА СО СВЕЧАМИ', 320, { pa: 92, pb: 84 }); return; }
+    chip(540, 150, 'РОССИЯ · ДО 1917 ГОДА', pop(t, T[1]), CREAM, 50); title(t, T[1] + .1, 'РОЖДЕСТВЕНСКАЯ', 'ЁЛКА СО СВЕЧАМИ', 320, { pa: 92, pb: 84 }); sub(t, T[1] + 1.2, E(1), 'И ЗВЕЗДА НА МАКУШКЕ', [2], 1860, 72); return; }
   if (t < T[3] - .1) { forest(t); const lumber = man(lerp(-100, 330, eo(seg(t, T[2], T[2] + 1.2))), 1620, 170, t, { col: '#5A6A3A', expr: 'flat', look: 1, walk: t * 6, arms: [1.2, .2] });
     const ax = lumber.handF; ctx.save(); ctx.translate(ax[0], ax[1]); ctx.rotate(-.6 + .3 * Math.sin(t * 6)); ctx.fillStyle = '#7A4A1E'; ctx.fillRect(-6, -110, 12, 120); ctx.fillStyle = '#9AA4B0'; ctx.beginPath(); ctx.moveTo(6, -110); ctx.lineTo(50, -120); ctx.lineTo(50, -60); ctx.lineTo(6, -75); ctx.closePath(); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.stroke(); ctx.restore();
     // ban sign
@@ -82,25 +82,25 @@ function scene(t) {
       chip(540, 1700, 'ОКНА ЗАВЕШИВАЛИ', pop(t, T[3] + DURS[3] * .5), AMBER, 56); }
     title(t, T[3] + .1, 'А ДОМА —', 'ТАЙКОМ', 300, { pa: 104, pb: 130 }); return; }
   if (t < T[5] - .1) { sky(t, '#2A1A10', '#4A2A16', '#1A0E08'); dust(t, 40, '255,220,170'); const u = seg(t, T[4], T[4] + .9);
-    newspaper(540, 1020, lerp(.35, .95, eo(u)), lerp(-2.6, -.04, eo(u)), 1, t); chip(540, 220, 'ВЫШЛО ПИСЬМО В ГАЗЕТЕ', pop(t, T[4] + .2), CREAM, 50);
+    const zz = lerp(.35, .95, eo(u)) + .12 * eio(seg(t, T[4] + .9, E(4))); newspaper(540, 1020, zz, lerp(-2.6, -.04, eo(u)), 1, t, seg(t, T[4] + 4.6, T[4] + 5.6)); chip(540, 220, 'ВЫШЛО ПИСЬМО В ГАЗЕТЕ', pop(t, T[4] + .2), CREAM, 50);
     sub(t, T[4] + 1.6, E(4), 'И ЁЛКУ ВЕРНУЛИ', [2], 1800, 92); return; }
   if (t < T[6] - .1) { const u = seg(t, T[5], E(5)); sky(t, '#0A1030', '#1A2050', '#2A1A40'); for (let i = 0; i < 5; i++) firework(180 + i * 180, 380 + 120 * hash(i * 3), seg(t, T[5] + .6 + i * .45, T[5] + 1.8 + i * .45), 150, BULB[i]);
     ctx.save(); cam(lerp(1.15, 1.0, eio(u)), 540, 900); floor(1560, '#3A2A4A', '#1A1226'); glow(540, 1000, 800, 'rgba(255,120,90,A)', .25 * eo(seg(t, T[5] + .6, T[5] + 1.6))); fir(540, 1640, 1.05, t, { lights: eo(seg(t, T[5] + .4, T[5] + 1.4)), deco: seg(t, T[5] + .2, T[5] + 1.6), morph: seg(t, T[5] + 1.8, T[5] + 2.6), snow: false });
     for (let i = 0; i < 6; i++) kid(120 + i * 168 + (i > 2 ? 0 : 0), 1840, 105, t, BULB[i % 5], i); ctx.restore(); bokeh(t, 12, .2);
     chip(540, 150, 'ХАРЬКОВ · 31.12.1935', pop(t, T[5]), CREAM, 52); title(t, T[5] + .1, 'ПЕРВАЯ', 'НОВОГОДНЯЯ ЁЛКА', 290, { pa: 104, pb: 88 });
     chip(540, 470, 'ЗВЕЗДА ТЕПЕРЬ КРАСНАЯ', pop(t, T[5] + 2.6), '#FF6A5A', 48); return; }
-  if (t < T[7] - .1) { sky(t, '#0A1430', '#16224A', '#0A1028'); snowfall(t, 60, .5); bokeh(t, 8, .18); chip(540, 140, 'ОТВЕТ', pop(t, T[6]), RED, 60);
+  if (t < T[7] - .1) { sky(t, '#0A1430', '#16224A', '#0A1028'); snowfall(t, 60, .5); bokeh(t, 8, .18); chip(540, 140, 'ЁЛКА В ПОДПОЛЬЕ', pop(t, T[6]), RED, 56);
     const n = Math.round(YRS * eo(seg(t, T[6] + .2, T[6] + 1.4))); title(t, T[6] + .1, '≈ ' + n, 'ЛЕТ', 410, { pa: 230, pb: 120, ca: AMBER, cb: CREAM });
     const y = 880, x0 = 170, x1 = 910, k = eo(seg(t, T[6] + 1.4, T[6] + 2.4)); cal(x0, y, MID, .9 * pop(t, T[6] + 1.3)); if (k > 0) { ctx.strokeStyle = CREAM; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x0 + 120, y); ctx.lineTo(lerp(x0 + 120, x1 - 120, k), y); ctx.stroke(); for (let i = 1; i < YRS; i++) { const xi = lerp(x0 + 120, x1 - 120, i / YRS); if (xi < lerp(x0 + 120, x1 - 120, k)) { ctx.fillStyle = CREAM; ctx.beginPath(); ctx.arc(xi, y, 12, 0, TAU); ctx.fill(); } } }
     if (k > .97) cal(x1, y, BACK, .9, true); fir(540, 1700, .6, t, { lights: 1, deco: 1, star: 5 });
     chip(540, 1090, `В РАЗНЫХ ГОРОДАХ — ОТ ${YLO} ДО ${YHI} ЛЕТ`, pop(t, T[6] + 2.6), AMBER, 44); return; }
   sky(t, '#0A1030', '#1A2050', '#2A1A40'); for (let i = 0; i < 4; i++) firework(200 + i * 230, 600 + 150 * hash(i), ((t - T[7]) * .7 + i * .25) % 1, 170, BULB[i]); floor(1600, '#3A2A4A', '#1A1226'); fir(540, 1680, .95, t, { lights: 1, deco: 1, star: 5 }); snowfall(t, 70, .7); bokeh(t, 12, .25);
-  title(t, T[7], 'А ТЫ', 'УГАДАЛ?', 300, { pa: 120, pb: 150 }); sub(t, T[7] + .4, DUR, 'ПИШИ СВОЁ ЧИСЛО ↓', [2], 1800, 90);
+  title(t, T[7], 'С НАСТУПАЮЩИМ', 'НОВЫМ ГОДОМ!', 300, { pa: 104, pb: 112 });
 }
-const { EV: E0, ev } = baseEvents(LINES, T); const EV = E0.filter(e => e.type !== 'voice');
-ev(.02, 'whoosh'); ev(.5, 'stamp'); [1.0, 1.4, 1.8].forEach(x => ev(x, 'pop')); ev(T[1] + .3, 'ding'); ev(T[2] + 1.2, 'stamp'); ev(T[2] + 1.8, 'pop'); ev(T[2] + 2.3, 'pop');
+const { EV: E0, ev } = baseEvents(LINES, T); const EV = E0;
+ev(.02, 'whoosh'); ev(.5, 'stamp'); ev(1.0, 'pop'); ev(T[1] + .3, 'ding'); ev(T[2] + 1.2, 'stamp'); ev(T[2] + 1.8, 'pop'); ev(T[2] + 2.3, 'pop');
 for (let i = 0; i < 6; i++) ev(T[3] + .2 + i * .3, 'step'); ev(T[3] + DURS[3] * .55, 'slide'); ev(T[4] + .05, 'whoosh'); ev(T[4] + .9, 'snap'); ev(T[4] + 1.6, 'ding');
-ev(T[5] + .4, 'neon'); for (let i = 0; i < 5; i++) ev(T[5] + .6 + i * .45, 'flash'); ev(T[5] + 2.2, 'ding'); for (let i = 0; i < 8; i++) ev(T[6] + .2 + i * .15, 'tick'); ev(T[6] + 1.4, 'correct'); ev(T[6] + 2.6, 'pop'); ev(T[7] + .4, 'pop');
+ev(T[5] + .4, 'neon'); for (let i = 0; i < 5; i++) ev(T[5] + .6 + i * .45, 'flash'); ev(T[5] + 2.2, 'ding'); for (let i = 0; i < 8; i++) ev(T[6] + .2 + i * .15, 'tick'); ev(T[6] + 1.4, 'correct'); ev(T[6] + 2.6, 'pop'); ev(T[7] + .1, 'flash');
 EV.sort((a, b) => a.t - b.t);
 const render = wrap(scene, T, DUR); window.DUR = DUR; window.EV = EV; window.render = render;
 Promise.all([document.fonts.load('900 60px Montserrat')]).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });

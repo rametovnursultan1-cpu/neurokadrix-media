@@ -19,7 +19,12 @@ function santa(x, y, s, t, o = {}) { const P = o.parts ?? { coat: 1, beard: 1, b
   ctx.fillStyle = '#F2F2F2'; ctx.beginPath(); ctx.arc(-165, -155, 30, 0, TAU); ctx.fill(); ctx.beginPath(); ctx.arc(ax + 5, ay - 15 * wv + 15 * (1 - wv), 30, 0, TAU); ctx.fill();
   // head
   ctx.fillStyle = SKIN; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(0, -420, 88, 0, TAU); ctx.fill(); ctx.stroke();
-  if (P.beard > 0) { ctx.save(); ctx.globalAlpha = P.beard; ctx.fillStyle = FUR; ctx.beginPath(); ctx.moveTo(-95, -420); for (let i = 0; i <= 10; i++) { const a = Math.PI * (i / 10), r = 100 + 22 * Math.sin(i * 2.1); ctx.lineTo(Math.cos(Math.PI - a) * r * .98, -400 + Math.sin(a) * r * 1.25); } ctx.closePath(); ctx.fill(); ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 4; ctx.stroke(); ctx.beginPath(); ctx.ellipse(-30, -395, 40, 18, .2, 0, TAU); ctx.ellipse(30, -395, 40, 18, -.2, 0, TAU); ctx.fill(); ctx.restore(); }
+  if (P.beard > 0) { ctx.save(); ctx.globalAlpha = P.beard; ctx.fillStyle = FUR; ctx.strokeStyle = '#C8CCD6'; ctx.lineWidth = 5;
+    const outer = () => { ctx.beginPath(); ctx.moveTo(-90, -445); ctx.bezierCurveTo(-112, -330, -62, -255, 0, -246); ctx.bezierCurveTo(62, -255, 112, -330, 90, -445); ctx.bezierCurveTo(55, -400, -55, -400, -90, -445); ctx.closePath(); };
+    for (let i = 0; i <= 8; i++) { const u = i / 8, a = Math.PI * (1.05 - u * 1.1), bx = Math.cos(a) * 82, by = -345 + Math.sin(a) * 92; ctx.beginPath(); ctx.arc(bx, by, 30, 0, TAU); ctx.fill(); ctx.stroke(); }
+    outer(); ctx.fill(); ctx.strokeStyle = 'rgba(160,168,184,.5)'; ctx.lineWidth = 3; for (const dx of [-40, 0, 40]) { ctx.beginPath(); ctx.moveTo(dx * .9, -370); ctx.quadraticCurveTo(dx * 1.1, -320, dx * .6, -280); ctx.stroke(); }
+    ctx.fillStyle = FUR; ctx.strokeStyle = '#C8CCD6'; ctx.lineWidth = 4; for (const sd of [-1, 1]) { ctx.beginPath(); ctx.ellipse(sd * 30, -392, 38, 17, sd * -.25, 0, TAU); ctx.fill(); ctx.stroke(); }
+    ctx.restore(); }
   ctx.fillStyle = '#E88A7A'; ctx.beginPath(); ctx.arc(0, -410, 16, 0, TAU); ctx.fill(); const bl = (t + x * .01) % 3.4 < .12; ctx.fillStyle = INK; for (const ex of [-32, 32]) { ctx.beginPath(); ctx.ellipse(ex, -440, 9, bl ? 2 : 11, 0, 0, TAU); ctx.fill(); } ctx.fillStyle = 'rgba(255,120,120,.35)'; ctx.beginPath(); ctx.arc(-55, -415, 16, 0, TAU); ctx.arc(55, -415, 16, 0, TAU); ctx.fill();
   // hat
   ctx.fillStyle = col; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-90, -480); ctx.quadraticCurveTo(-20, -640, 120, -560); ctx.lineTo(90, -480); ctx.closePath(); ctx.fill(); ctx.stroke(); rr(-100, -505, 200, 46, 23, FUR, INK, 5); ctx.fillStyle = FUR; ctx.beginPath(); ctx.arc(126, -556, 26, 0, TAU); ctx.fill(); ctx.stroke(); ctx.restore(); }

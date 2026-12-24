@@ -55,6 +55,23 @@ if MODE == 'synth':
         for q in range(4): kick(tb + q * B, .55 if q % 2 == 0 else .35)
         b += 1
     pad([57, 64, 69, 72], DUR - 2.2, 3.0, .14)
+if MODE == 'xmas':  # festive waltz: celesta melody, pizz bass, soft chords, sleigh bells (original tune)
+    WB = .42; wbar = 3 * WB
+    def cel(m, t, v=.5, d=1.4):
+        f = hz(m + KEY); tt = S.t_(d); x = (np.sin(2 * np.pi * f * tt) + .35 * np.sin(2 * np.pi * f * 4 * tt) * np.exp(-tt * 9) + .12 * np.sin(2 * np.pi * f * 2.76 * tt)) * S.env_exp(d, .45); S.add(mus, x * v, t, .55, rng.uniform(-.3, .3))
+    def jingle(t, v=.5):
+        d = .18; x = S.hp(S.noise(d), 6500) * S.env_exp(d, .05) * (1 + .6 * np.sin(2 * np.pi * 38 * S.t_(d))); S.add(mus, x * v * .25, t, 1, .25)
+    xp = [[48, 52, 55, 60], [45, 48, 52, 57], [41, 45, 48, 53], [43, 47, 50, 55]]
+    mel = [[76, 79, 84], [81, 76, 72], [77, 81, 84], [83, 79, 74], [76, 79, 84], [84, 81, 76], [77, 74, 71], [72, 76, 79]]
+    while t0 + b * wbar < DUR - 1.4:
+        tb = t0 + b * wbar; c = xp[b % 4]
+        bass(c[0] - 12, tb, .7)
+        for q in (1, 2): chord(c[1:], tb + q * WB, .5, .09)
+        for q, m in enumerate(mel[b % 8]): cel(m, tb + q * WB, .38 if q else .48)
+        for q in range(6): jingle(tb + q * WB / 2, .9 if q % 2 == 0 else .5)
+        b += 1
+    for i, m in enumerate([72, 76, 79, 84, 88]): cel(m, DUR - 1.8 + i * .07, .45, 2.2)
+    chord([48, 52, 55, 60], DUR - 1.8, 2.5, .2); bass(36, DUR - 1.8, .9)
 while MODE == 'jazz' and t0 + b * bar < DUR - 1.2:
     tb = t0 + b * bar; c, walk = prog[b % 4]
     chord(c, tb + .05, 1.6, .22); chord(c, tb + 2.5 * B, .7, .12)

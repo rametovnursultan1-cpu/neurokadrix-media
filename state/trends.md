@@ -3,6 +3,15 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-25 (YouTube Shorts)
+1. Быстрые объяснялки «один вопрос — один ответ — один вывод», понятные без звука в первую секунду (mean.ceo, YouTube Shorts Trends Dec 2026). → все 3 ролика: крупный титр-утверждение с 0 с и субтитры-ключевые слова.
+2. Рождественская неделя: праздничные ролики собирают десятки миллионов («Two types of people at Christmas» 52 млн за 11 с) — свой голос или сезонный звук (mean.ceo). → все 3 — про праздники: Сатурналии, первая электрическая гирлянда, 1 января в СССР.
+3. Концовка: у познавательных Shorts — короткий вывод, без «смотри полное видео / подпишись» (это роняет удержание) (Social Media Examiner). → финал 1 фраза + бесшовная петля.
+4. Начинать с самого неожиданного элемента, без жаргона; цепочка «но / и поэтому» (Social Media Examiner). → хуки «Господа прислуживали рабам», «Ёлки горели», «1 января — на работу».
+5. Видимое доказательство / процесс в кадре сильнее слов (mean.ceo) — совпадает с нашими лучшими «за 20 секунд». → счётчики-процессы в каждом ролике.
+RU/KZ-сегмент: свежих недельных данных поиск не дал — опора на свою статистику.
+Sources: blog.mean.ceo/youtube-shorts-trends-december-2026, socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views
+
 ## 2026-12-22
 1. Текстовые ролики, понятные без звука (text-led storytelling, «hidden message / text-reveal») — mean.ceo, Reels Trends December 2026. → все 3 рилса сегодня без голоса: история крупными титрами, ответ-раскрытие в конце.
 2. «Then vs now» / «было — стало» — там же. → «Ботинку 5 500 лет»: древний ботинок и «размер как у нас сейчас».

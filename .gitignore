@@ -6,3 +6,16 @@ studio/films/h_shoe/vo/
 studio/films/h_bauble/vo/
 studio/films/h_jeans/vo/
 studio/films/h_gum/vo/
+studio/films/h_satur/vo/
+studio/films/h_satur/stills/
+studio/films/h_satur/*.mp4
+studio/films/h_satur/events.json
+studio/films/h_lights/vo/
+studio/films/h_lights/stills/
+studio/films/h_lights/*.mp4
+studio/films/h_lights/events.json
+studio/films/h_jan1/vo/
+studio/films/h_jan1/stills/
+studio/films/h_jan1/*.mp4
+studio/films/h_jan1/events.json
+studio/films/aral/vo/

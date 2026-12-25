@@ -19,3 +19,6 @@ studio/films/h_jan1/stills/
 studio/films/h_jan1/*.mp4
 studio/films/h_jan1/events.json
 studio/films/aral/vo/
+studio/films/aral/out/
+studio/films/aral/stills/
+studio/films/aral/events.json

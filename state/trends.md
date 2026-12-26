@@ -3,6 +3,14 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-26 (YouTube Shorts)
+1. Финальная неделя года: ролики про Новый год / календарь / традиции разных стран на пике до 31.12 (YouTube «2026 trends», mean.ceo Dec 2026). → все 3 сегодня новогодние: 445-дневный год Цезаря (откуда 1 января), первая рождественская открытка 1843, 108 ударов колокола в Японии.
+2. Алгоритм Shorts смотрит на «посмотрели vs пролистнули» в первую секунду (vidIQ 2026, dev.to Shorts algorithm 2026) → крупный меняющийся объект + звук-удар на 0 с.
+3. Петля/пересмотр поднимает удержание выше 100 % (vidIQ; наш «Tiny World» 142 %, «Короткая война» 162 % при малой выборке) → бесшовная петля в каждом ролике.
+4. Короче лучше: среднее время просмотра у нас 17–31 с → цель 25–35 с.
+RU/KZ-сегмент: свежих недельных данных поиск не дал — опора на свою статистику.
+Sources: blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends, blog.mean.ceo/youtube-shorts-trends-december-2026, vidiq.com/blog/post/get-more-views-youtube-shorts
+
 ## 2026-12-25 (YouTube Shorts)
 1. Быстрые объяснялки «один вопрос — один ответ — один вывод», понятные без звука в первую секунду (mean.ceo, YouTube Shorts Trends Dec 2026). → все 3 ролика: крупный титр-утверждение с 0 с и субтитры-ключевые слова.
 2. Рождественская неделя: праздничные ролики собирают десятки миллионов («Two types of people at Christmas» 52 млн за 11 с) — свой голос или сезонный звук (mean.ceo). → все 3 — про праздники: Сатурналии, первая электрическая гирлянда, 1 января в СССР.

@@ -3,6 +3,13 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-27 (YouTube Shorts)
+1. Последняя неделя года: на пике ролики «как встречали Новый год раньше / в других странах» (mean.ceo, Viral YouTube Video Trends Dec 2026; YouTube 2026 trends) → все 3: Новый год в Вавилоне, шар в Нью-Йорке, Хогманай в Шотландии.
+2. Удержание = частая смена картинки и видимый процесс; «пустые» секунды убивают досмотр (metricool, 799 718 видео) → по две сцены на фразу.
+3. Петля/пересмотр по-прежнему главный рычаг Shorts → в финале возвращается кадр и титр хука.
+RU/KZ-сегмент: свежих недельных данных поиск не дал — опора на свою статистику.
+Sources: blog.mean.ceo/viral-youtube-video-trends-december-2026, metricool.com/youtube-trends, blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends
+
 ## 2026-12-26 (YouTube Shorts)
 1. Финальная неделя года: ролики про Новый год / календарь / традиции разных стран на пике до 31.12 (YouTube «2026 trends», mean.ceo Dec 2026). → все 3 сегодня новогодние: 445-дневный год Цезаря (откуда 1 января), первая рождественская открытка 1843, 108 ударов колокола в Японии.
 2. Алгоритм Shorts смотрит на «посмотрели vs пролистнули» в первую секунду (vidIQ 2026, dev.to Shorts algorithm 2026) → крупный меняющийся объект + звук-удар на 0 с.

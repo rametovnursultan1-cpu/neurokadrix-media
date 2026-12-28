@@ -3,6 +3,13 @@
 Each run: web-search current Reels trends (formats, hooks, topics, trending audio, what's going viral in Russian-speaking / Kazakhstan Instagram this week). Note 3–5 trends here with the date and source, and say which one today's reels used.
 Trending audio can't be attached via the API — if a trend depends on audio, tell the owner which track to add in the app.
 
+## 2026-12-28 (YouTube Shorts)
+1. Последняя неделя года + январь: зимние «как раньше» истории и праздники других стран (mean.ceo Viral YouTube Video Trends Dec 2026; YouTube 2026 trends) → Ледяной дом 1740, ярмарка на льду Темзы 1814, китайский Новый год (до 17.02.2027).
+2. Большинство смотрит Shorts без звука; удержание держат крупные пословные субтитры (metricool «YouTube Trends 2026», 799 718 видео: короткие форматы и частая смена картинки) → караоке-субтитры во всех трёх.
+3. Петля/пересмотр — по-прежнему главный рычаг: финал возвращает кадр 0 (wrapLoop), стык проверен (разница кадров < 1,3 из 255).
+RU/KZ-сегмент: свежих недельных данных поиск не дал — опора на свою статистику.
+Sources: blog.mean.ceo/viral-youtube-video-trends-december-2026, metricool.com/youtube-trends, blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends
+
 ## 2026-12-27 (YouTube Shorts)
 1. Последняя неделя года: на пике ролики «как встречали Новый год раньше / в других странах» (mean.ceo, Viral YouTube Video Trends Dec 2026; YouTube 2026 trends) → все 3: Новый год в Вавилоне, шар в Нью-Йорке, Хогманай в Шотландии.
 2. Удержание = частая смена картинки и видимый процесс; «пустые» секунды убивают досмотр (metricool, 799 718 видео) → по две сцены на фразу.

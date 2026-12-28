@@ -1,3 +1,52 @@
-[{"file": "h_icehouse.mp4", "folder": "youtube", "name": "2026-12-30 Императрица заперла молодожёнов в доме изо льда.mp4"},
- {"file": "h_frost.mp4", "folder": "youtube", "name": "2026-12-30 По замёрзшей Темзе провели слона.mp4"},
- {"file": "h_nian.mp4", "folder": "youtube", "name": "2026-12-31 Китайский Новый год начинается с чудовища.mp4"}]
+[
+ {
+  "file": "h_icehouse.mp4",
+  "folder": "youtube",
+  "name": "2026-12-30 Императрица заперла молодожёнов в доме изо льда.mp4"
+ },
+ {
+  "file": "h_frost.mp4",
+  "folder": "youtube",
+  "name": "2026-12-30 По замёрзшей Темзе провели слона.mp4"
+ },
+ {
+  "file": "h_nian.mp4",
+  "folder": "youtube",
+  "name": "2026-12-31 Китайский Новый год начинается с чудовища.mp4"
+ },
+ {
+  "file": "horde.mp4",
+  "folder": "youtube",
+  "name": "2026-12-28 Один день воина Золотой Орды.mp4"
+ },
+ {
+  "file": "thumb_A.jpg",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда обложка A.jpg"
+ },
+ {
+  "file": "thumb_B.jpg",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда обложка B.jpg"
+ },
+ {
+  "file": "thumb_C.jpg",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда обложка C.jpg"
+ },
+ {
+  "file": "horde_ru.srt",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда субтитры ru.srt"
+ },
+ {
+  "file": "horde_kk.srt",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда субтитры kk.srt"
+ },
+ {
+  "file": "horde_en.srt",
+  "folder": "youtube",
+  "name": "2026-12-28 Орда субтитры en.srt"
+ }
+]

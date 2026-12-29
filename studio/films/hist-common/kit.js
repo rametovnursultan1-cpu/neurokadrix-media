@@ -23,3 +23,5 @@ export function karaoke(t, LINES, T, DURS, o = {}) { const from = o.from ?? 1, y
   ctx.save(); ctx.font = `900 ${px}px Montserrat`; const sp = px * .28, ws = c.map(j => ctx.measureText(words[j]).width), tw = ws.reduce((a, b) => a + b, 0) + sp * (c.length - 1), sc = Math.min(1, 960 / (tw + 60));
   ctx.translate(540, y); ctx.scale(sc * (.9 + .1 * k), sc * (.9 + .1 * k)); ctx.globalAlpha = .4 + .6 * k; rr(-tw / 2 - 34, -px * .78, tw + 68, px * 1.56, px * .5, 'rgba(12,8,16,.78)', null);
   let x = -tw / 2; c.forEach((j, n) => { txt(words[j], x + ws[n] / 2, 4, px, j === wi ? AMBER : CREAM); x += ws[n] + sp; }); ctx.restore(); }
+// flashFwd (29.12): open-loop teaser — inside [a, b] the hook cuts to the climax frame `fn(t)` with a white flash at both cuts; returns true while it draws.
+export function flashFwd(t, a, b, fn) { if (t < a || t >= b) return false; ctx.save(); fn(t); ctx.restore(); const e = Math.min(t - a, b - t); if (e < .08) { ctx.fillStyle = `rgba(255,255,255,${.85 * (1 - e / .08)})`; ctx.fillRect(0, 0, W, H); } return true; }
